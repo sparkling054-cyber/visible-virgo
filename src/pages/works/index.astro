@@ -400,10 +400,10 @@ const works = [
   description="錦乃の制作作品群一覧。江戸城や熊本城などの和風城復元再現、城下町や武家屋敷、神社仏閣、庭園、和風の町並みなど和風建築から現代、ファンタジー、キャラクター立体物に至るまで幅広いリアルな作品をご覧いただけます。"
 >
 
-<section class="bg-[#faf8f3] min-h-screen">
+<main class="works-page min-h-screen">
 
 
-  <section class="relative h-[820px] overflow-hidden">
+  <section class="works-hero relative overflow-hidden">
 
     <picture>
 
@@ -422,12 +422,16 @@ const works = [
       />
 
     </picture>
-
+    <div class="works-hero-copy">
+      <p>WORKS <span>— NISHIKINO LAB</span></p>
+      <span class="works-hero-note">CREATIONS & WORLDS</span>
+    </div>
+    <a class="works-scroll" href="#works-collection" aria-label="作品一覧へ">SCROLL <span></span></a>
   </section>
 
 
 
-  <section class="relative overflow-hidden">
+  <section class="works-content relative overflow-hidden">
 
     <img
       src="/images/washi-bg1.png"
@@ -452,21 +456,21 @@ const works = [
 
         <p
           class="tracking-[0.45em] text-sm text-white"
-          style="font-family:'Cormorant Garamond',serif;"
+          style=""
         >
           WORKS
         </p>
 
         <h1
           class="mt-5 text-3xl md:text-5xl text-white"
-          style="font-family:'Shippori Mincho',serif;"
+          style=""
         >
           作品紹介
         </h1>
 
         <p
           class="mt-10 max-w-3xl text-lg leading-10 text-white"
-          style="font-family:'Shippori Mincho',serif;"
+          style=""
         >
           制作したものを纏めた専用ページです。日本の城郭や和風建築、
           和風の町並み、神社、庭園など実在する建物や歴史考証から再現・復元した景観、
@@ -481,7 +485,8 @@ const works = [
 
 
     <section
-      class="relative min-h-screen overflow-hidden py-32"
+      id="works-collection"
+      class="works-collection relative min-h-screen overflow-hidden py-32"
     >
 
       <div
@@ -519,7 +524,7 @@ const works = [
 
                   <h2
                     class="works-title"
-                    style="font-family:'Cormorant Garamond',serif;"
+                    style=""
                   >
                     {work.title}
                   </h2>
@@ -539,7 +544,7 @@ const works = [
 
   </section>
 
-</section>
+</main>
 
 
 <style>
@@ -671,11 +676,7 @@ const works = [
 
   margin: 0;
 
-  font-family:
-    "Noto Sans JP",
-    "Hiragino Kaku Gothic ProN",
-    "Yu Gothic",
-    sans-serif;
+  font-family: var(--font-ui);
 
   font-size: clamp(0.7rem, 0.9vw, 1rem);
 
@@ -715,11 +716,7 @@ const works = [
   border: 1px solid rgba(255, 255, 255, 0.08);
 
 
-  font-family:
-    "Noto Sans JP",
-    "Hiragino Kaku Gothic ProN",
-    "Yu Gothic",
-    sans-serif !important;
+  font-family: var(--font-ui) !important;
 
   font-size: clamp(0.8rem, 1vw, 1.1rem);
 
@@ -782,126 +779,43 @@ const works = [
 
 }
 
+
+
+/* Editorial redesign — WORKS */
+.works-page { background:#fffdf9; color:#342b2a; }
+.works-page .works-hero { height:min(76vh,760px); min-height:540px; background:#e9e1d8; isolation:isolate; }
+.works-page .works-bg { object-position:center 48%; }
+.works-page .works-hero-shade { position:absolute; inset:0; z-index:1; background:linear-gradient(90deg,rgba(34,25,24,.55),rgba(34,25,24,.12) 62%,rgba(34,25,24,.03)),linear-gradient(0deg,rgba(30,24,22,.22),transparent 45%); }
+.works-page .works-hero-copy { position:absolute; z-index:2; left:max(7vw,28px); top:50%; transform:translateY(-43%); color:#fff; max-width:760px; }
+.works-page .works-hero-copy>p { margin:0 0 25px; font:600 11px/1.5 var(--font-ui); letter-spacing:.32em; color:#f7d8d7; }
+.works-page .works-hero-copy>p span { margin-left:14px; color:rgba(255,255,255,.78); letter-spacing:.2em; }
+.works-page .works-hero-copy h1 { margin:0; color:#fff; font-family:var(--font-heading); font-size:clamp(2.5rem,6vw,5.6rem); line-height:1.32; letter-spacing:.06em; text-shadow:0 3px 24px rgba(0,0,0,.18); }
+.works-page .works-hero-note { display:block; margin-top:30px; color:rgba(255,255,255,.85); font:500 10px var(--font-ui); letter-spacing:.34em; }
+.works-page .works-scroll { position:absolute; z-index:3; right:5vw; bottom:42px; display:flex; align-items:center; gap:16px; color:white; font:500 9px var(--font-ui); letter-spacing:.24em; }
+.works-page .works-scroll span { width:54px; height:1px; background:rgba(255,255,255,.8); }
+.works-page .works-content { background:radial-gradient(ellipse at 8% 12%,rgba(244,223,225,.36),transparent 34rem),radial-gradient(ellipse at 92% 66%,rgba(242,226,195,.28),transparent 30rem),#fffdf9; }
+.works-page .works-content>img { opacity:.09; mix-blend-mode:multiply; }
+.works-page .works-content>div.absolute { background:rgba(255,253,249,.5); }
+.works-page .works-content section.py-20 { padding:clamp(54px,8vw,100px) 24px 34px; }
+.works-page .works-content section.py-20>div { max-width:920px; padding:0; border:0; border-radius:0; background:transparent; box-shadow:none; backdrop-filter:none; }
+.works-page .works-content section.py-20 p:first-child { color:#bd6471; font:600 10px var(--font-ui); letter-spacing:.34em; }
+.works-page .works-content section.py-20 h1 { color:#342b2a; font-size:clamp(2rem,4vw,3.3rem); letter-spacing:.04em; }
+.works-page .works-content section.py-20 p.text-lg { margin-top:22px; color:#756b68; font-size:15px; line-height:2.15; }
+.works-page .works-collection { padding:40px 0 120px; }
+.works-page .works-collection>div { max-width:1500px; padding-inline:clamp(20px,5vw,76px); }
+.works-page .works-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; }
+.works-page .works-card { aspect-ratio:auto; overflow:hidden; border:1px solid rgba(91,65,57,.10); border-radius:17px; background:rgba(255,255,255,.88); box-shadow:0 10px 30px rgba(91,65,57,.07); backdrop-filter:none; transform:none; transition:transform .4s ease,box-shadow .4s ease; }
+.works-page .works-card:hover { transform:translateY(-6px); box-shadow:0 20px 42px rgba(91,65,57,.13); }
+.works-page .works-image-wrap { position:relative; aspect-ratio:4/3; height:auto; }
+.works-page .works-image { position:absolute; inset:0; }
+.works-page .works-body { position:relative; inset:auto; min-height:104px; padding:16px 17px 18px; background:#fff; }
+.works-page .works-category { position:static; color:#bd6471; text-shadow:none; font-size:10px; letter-spacing:.1em; }
+.works-page .works-title { position:static; display:block; max-width:none; margin-top:7px; padding:0; border:0; border-radius:0; background:none; color:#342b2a; text-shadow:none; font-family:var(--font-heading)!important; font-size:clamp(13px,1.1vw,16px); font-weight:600; line-height:1.55; }
+@media(max-width:1050px){.works-page .works-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}}
+@media(max-width:639px){.works-page .works-hero{height:68vh;min-height:480px;}.works-page .works-hero-copy{left:25px;right:22px;}.works-page .works-hero-copy>p{font-size:9px;letter-spacing:.22em;}.works-page .works-hero-copy h1{font-size:clamp(2.25rem,10vw,3.2rem);}.works-page .works-scroll{right:22px;bottom:25px;}.works-page .works-content section.py-20{padding:55px 24px 28px;}.works-page .works-content section.py-20 p.text-lg{font-size:13px;line-height:2;}.works-page .works-collection{padding:28px 0 72px;}.works-page .works-collection>div{padding-inline:16px;}.works-page .works-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important;}.works-page .works-card{aspect-ratio:auto!important;border-radius:13px;}.works-page .works-image-wrap{aspect-ratio:1/1;}.works-page .works-body{min-height:84px;padding:11px 11px 13px;}.works-page .works-title{font-size:12px!important;line-height:1.45!important;}.works-page .works-category{font-size:9px;}}
 </style>
 
 
-<script>
-
-
-  function applyWorksMobileStyle() {
-    const grid = document.querySelector(".works-grid");
-
-    if (!grid) return;
-
-    if (window.innerWidth <= 639) {
-
-      /* 2列 */
-      grid.style.setProperty(
-        "grid-template-columns",
-        "repeat(2, minmax(0, 1fr))",
-        "important"
-      );
-
-      /* スマホ用カード間隔 */
-      grid.style.setProperty(
-        "gap",
-        "16px",
-        "important"
-      );
-
-      const cards = grid.querySelectorAll(".works-card");
-
-      cards.forEach((card) => {
-
-        /* 正方形を維持 */
-        card.style.setProperty(
-          "aspect-ratio",
-          "1 / 1",
-          "important"
-        );
-
-        /* タイトル */
-        const title = card.querySelector(".works-title");
-
-        if (title) {
-          title.style.setProperty(
-            "font-size",
-            "12px",
-            "important"
-          );
-
-          title.style.setProperty(
-            "line-height",
-            "1.35",
-            "important"
-          );
-
-          title.style.setProperty(
-            "top",
-            "0.65rem",
-            "important"
-          );
-
-          title.style.setProperty(
-            "left",
-            "0.65rem",
-            "important"
-          );
-
-          title.style.setProperty(
-            "max-width",
-            "calc(100% - 1.3rem)",
-            "important"
-          );
-
-          title.style.setProperty(
-            "padding",
-            "0.3rem 0.45rem",
-            "important"
-          );
-        }
-
-        /* カテゴリ */
-        const category = card.querySelector(".works-category");
-
-        if (category) {
-          category.style.setProperty(
-            "font-size",
-            "11px",
-            "important"
-          );
-
-          category.style.setProperty(
-            "line-height",
-            "1.3",
-            "important"
-          );
-
-          category.style.setProperty(
-            "left",
-            "0.65rem",
-            "important"
-          );
-
-          category.style.setProperty(
-            "bottom",
-            "0.65rem",
-            "important"
-          );
-        }
-
-      });
-
-    }
-  }
-
-  applyWorksMobileStyle();
-
-  window.addEventListener(
-    "resize",
-    applyWorksMobileStyle
-  );
-</script>
 
 
 </Layout>

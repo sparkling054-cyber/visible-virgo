@@ -1,155 +1,61 @@
 ---
 const navigation = [
-  { name: "ACTIVITY", href: "/activity/" },
-  { name: "WORKS", href: "/works/" },
-  { name: "ACHIEVEMENTS", href: "/achievements/" },
-  { name: "CONTACT", href: "/contact/" },
+  { label: "HOME", href: "/" },
+  { label: "ACTIVITY", href: "/activity/" },
+  { label: "WORKS", href: "/works/" },
+  { label: "PROFILE", href: "/profile/" },
+  { label: "ACHIEVEMENTS", href: "/achievements/" },
+  { label: "CONTACT", href: "/contact/" },
 ];
-
 const socials = [
-  {
-    name: "YouTube",
-    href: "https://www.youtube.com/@nishikinolab",
-    icon: "/images/youtube.webp",
-  },
-  {
-    name: "X",
-    href: "https://x.com/nishikinolab",
-    icon: "/images/x.webp",
-  },
-  {
-    name: "Planet Minecraft",
-    href: "https://www.planetminecraft.com/member/nishikinolab/",
-    icon: "/images/planetminecraft.webp",
-  },
-  {
-    name: "Pixiv(building archive)",
-    href: "https://www.pixiv.net/users/72809287/illustrations",
-    icon: "/images/pixiv.webp",
-  },
+  { label: "YouTube", href: "https://www.youtube.com/@nishikinolab" },
+  { label: "X", href: "https://x.com/nishikinolab" },
+  { label: "Pixiv", href: "https://www.pixiv.net/users/72809287/illustrations" },
+  { label: "Planet Minecraft", href: "https://www.planetminecraft.com/member/nishikinolab/" },
 ];
-
 ---
-
-<footer
-  class="relative overflow-hidden text-neutral-800"
->
-
-  <!-- SECTION DIVIDER -->
-  <div class="section-divider" aria-hidden="true"></div>
-
-  <!-- Background -->
-  <img
-    src="/images/white-bg.png"
-    alt=""
-    class="
-      absolute
-      inset-0
-      h-full
-      w-full
-      object-cover
-      pointer-events-none
-      select-none
-    "
-    draggable="false"
-  />
-
-  <div
-    class="
-      relative
-      mx-auto
-      max-w-7xl
-      px-3
-      py-8
-      sm:px-6
-      sm:py-20
-      lg:px-8
-      lg:py-24
-    "
-  >
-
-    <!-- 下部 -->
-
-    <div
-      class="
-        mt-12
-        sm:mt-2
-        lg:mt-4
-        border-t
-        border-neutral-300
-        pt-6
-        sm:pt-10
-      "
-    >
-
-      <div
-        class="
-          flex
-          flex-col
-          items-center
-          justify-between
-          gap-4
-          sm:gap-6
-          md:flex-row
-        "
-      >
-
-        <div>
-
-          <h3
-            class="
-              text-2xl
-              sm:text-3xl
-            "
-            style="font-family:'Cormorant Garamond',serif;"
-          >
-            錦乃（にしきの）
-          </h3>
-
-          <p
-            class="
-              mt-1
-              text-xs
-              sm:text-sm
-              text-neutral-500
-            "
-          >
-            Official Website
-          </p>
-
-        </div>
-
-        <p
-          class="
-            text-xs
-            sm:text-sm
-            text-neutral-500
-          "
-        >
-          ✼ since Feb 26, 2012 ✼ © {new Date().getFullYear()} Nishikino All Rights Reserved.
-        </p>
-
+<footer class="site-footer">
+  <div class="footer-pattern" aria-hidden="true"></div>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div>
+        <p class="footer-name">錦乃</p>
+        <p class="footer-caption">NISHIKINO LAB · OFFICIAL WEBSITE</p>
       </div>
-
     </div>
-
+    <p class="footer-message">Minecraft1.1の頃から和風建築に魅せられて。<br />『写真のように見える』そんな瞬間を、Minecraftでかたちに。</p>
+    <div class="footer-links">
+      {navigation.map((item) => <a href={item.href}>{item.label}</a>)}
+    </div>
+    <div class="footer-socials">
+      {socials.map((item) => <a href={item.href} target="_blank" rel="noopener noreferrer">{item.label}<span aria-hidden="true">↗</span></a>)}
+    </div>
   </div>
-<style>
-
-.section-divider {
-  position: relative;
-  z-index: 20;
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(
-    to right,
-    transparent 0%,
-    rgba(253, 164, 175, 0.45) 25%,
-    rgba(252, 211, 77, 0.45) 50%,
-    rgba(125, 211, 252, 0.45) 75%,
-    transparent 100%
-  );
-}
-
-</style>
+  <div class="footer-bottom">
+    <span>© {new Date().getFullYear()} Nishikino. All Rights Reserved.</span>
+    <span>Made with care in Japan</span>
+  </div>
 </footer>
+<style>
+.site-footer { position: relative; overflow: hidden; padding: 5rem max(1.5rem, calc((100vw - 1320px)/2)) 1.5rem; background: #352b2b; color: #fffaf4; }
+.footer-pattern { position: absolute; inset: 0; opacity: .08; pointer-events: none; background-image: radial-gradient(circle at 1px 1px, #f4dfe1 1px, transparent 0); background-size: 18px 18px; mask-image: linear-gradient(90deg, black, transparent 55%); }
+.footer-main, .footer-bottom { position: relative; z-index: 1; }
+.footer-main { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem 4rem; padding-bottom: 3.5rem; }
+.footer-brand { display: flex; align-items: center; gap: 1rem; }
+.footer-monogram { display: grid; place-items: center; width: 54px; height: 54px; border: 1px solid rgba(246,213,190,.55); border-radius: 50%; color: #f2c8c0; font-family: var(--font-heading); font-size: 1.5rem; }
+.footer-name { margin: 0; font-family: var(--font-heading); font-size: 1.55rem; letter-spacing: .16em; }
+.footer-caption { margin: .3rem 0 0; color: #d0bcb2; font-family: var(--font-ui); font-size: .57rem; letter-spacing: .17em; }
+.footer-message { margin: 0; align-self: center; color: #eadbd2; font-family: var(--font-hand); font-size: 1.15rem; line-height: 1.9; }
+.footer-links { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-content: start; }
+.footer-links a, .footer-socials a { color: #e4d7cf; font-family: var(--font-ui); font-size: .67rem; letter-spacing: .12em; transition: color .2s ease; }
+.footer-links a:hover, .footer-socials a:hover { color: #f3b9bc; }
+.footer-socials { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-content: start; }
+.footer-socials span { margin-left: .35rem; color: #d9a5a1; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.16); color: #bdaea7; font-family: var(--font-ui); font-size: .62rem; letter-spacing: .04em; }
+@media(max-width:700px) {
+ .site-footer { padding: 3.5rem 1.25rem 1.2rem; }
+ .footer-main { grid-template-columns: 1fr; gap: 1.7rem; padding-bottom: 2.4rem; }
+ .footer-message { font-size: 1rem; }
+ .footer-bottom { flex-direction: column; font-size: .58rem; }
+}
+</style>

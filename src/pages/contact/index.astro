@@ -35,12 +35,9 @@ const categories = [
 >
 
 
-
+<main class="contact-page">
 <section
-  class="
-    relative
-    overflow-hidden
-    h-[820px]
+  class="contact-hero relative overflow-hidden h-[820px]
     sm:h-[820px]
     max-sm:min-h-screen
   "
@@ -49,8 +46,8 @@ const categories = [
   <!-- PC / Tablet -->
 
   <img
-    src="/images/contact-bg.webp"
-    alt="茶室の背景"
+    src="/images/contact-m.webp"
+    alt="江戸の町並みを再現した風景"
     class="
       contact-image
       absolute inset-0
@@ -83,6 +80,12 @@ const categories = [
   />
 
   <div class="absolute inset-0 bg-black/10"></div>
+  <div class="contact-hero-shade" aria-hidden="true"></div>
+  <div class="contact-hero-copy">
+    <p>CONTACT <span>— NISHIKINO LAB</span></p>
+    <h1>新しい出会いを、<br />ここから。</h1>
+    <span>LET'S CREATE SOMETHING TOGETHER</span>
+  </div>
 
 
   <!-- Scroll -->
@@ -169,7 +172,7 @@ CONTACT
     sm:text-4xl
     lg:text-5xl
   "
-  style="font-family:'Cormorant Garamond',serif;"
+  style=""
 >
 古都の街並みへようこそ。
 </h1>
@@ -186,7 +189,7 @@ CONTACT
     sm:text-base
     sm:leading-8
   "
-  style="font-family:'Shippori Mincho',serif;"
+  style=""
 >
 
 「こんなこと、一緒にできませんか？」
@@ -245,7 +248,7 @@ class="
   sm:text-3xl
   lg:text-4xl
 "
-style="font-family:'Cormorant Garamond',serif;"
+style=""
 >
 ご相談いただける内容
 </h2>
@@ -344,7 +347,7 @@ lg:text-3xl
 max-sm:mt-2
 max-sm:text-base
 "
-style="font-family:'Cormorant Garamond',serif;"
+style=""
 >
 {item.title}
 </h3>
@@ -368,7 +371,7 @@ max-sm:mt-3
 max-sm:text-[11px]
 max-sm:leading-5
 "
-style="font-family:'Shippori Mincho',serif;"
+style=""
 >
 {item.text}
 </p>
@@ -437,7 +440,7 @@ text-neutral-900
 sm:text-3xl
 lg:text-4xl
 "
-style="font-family:'Cormorant Garamond',serif;"
+style=""
 >
 こんなお話を歓迎しています。
 </h2>
@@ -617,7 +620,7 @@ text-neutral-900
 sm:text-3xl
 lg:text-4xl
 "
-style="font-family:'Cormorant Garamond',serif;"
+style=""
 >
 一緒に、<br class="sm:hidden" />
 面白い景色を作りませんか。
@@ -636,7 +639,7 @@ sm:mt-8
 sm:text-base
 sm:leading-8
 "
-style="font-family:'Shippori Mincho',serif;"
+style=""
 >
 
 歴史でも、
@@ -766,7 +769,7 @@ text-neutral-900
 sm:text-3xl
 lg:text-4xl
 "
-style="font-family:'Cormorant Garamond',serif;"
+style=""
 >
 よくあるご相談
 </h2>
@@ -1025,6 +1028,8 @@ max-sm:leading-5
 
 
 
+</main>
+
 <style>
 
 .contact-image{
@@ -1094,44 +1099,29 @@ scale(.98);
 
 
 
-
-transition:
-
-opacity .9s cubic-bezier(.22,1,.36,1),
-
-transform .9s cubic-bezier(.22,1,.36,1);
-
-
-will-change:
-transform,
-opacity;
-
-
-65%{
-
-opacity:1;
-
-transform:
-translateY(-10px)
-scale(1.02);
-
-}
-
-
-
-100%{
-
-opacity:1;
-
-transform:
-translateY(0)
-scale(1);
-
-}
-
-
-}
-
+/* Editorial redesign — CONTACT */
+.contact-page { background:#fffdf9; color:#342b2a; }
+.contact-page .contact-hero { height:min(72vh,720px); min-height:510px; isolation:isolate; }
+.contact-page .contact-image { object-position:center 48%; }
+.contact-page .contact-hero-shade { position:absolute; inset:0; z-index:1; background:linear-gradient(90deg,rgba(31,24,22,.48),rgba(31,24,22,.12) 65%,rgba(31,24,22,.02)),linear-gradient(0deg,rgba(31,24,22,.18),transparent 48%); pointer-events:none; }
+.contact-page .contact-hero-copy { position:absolute; z-index:2; left:max(7vw,28px); top:50%; transform:translateY(-42%); color:#fff; }
+.contact-page .contact-hero-copy p { margin:0 0 24px; color:#f7d8d7; font:600 10px var(--font-ui); letter-spacing:.32em; }
+.contact-page .contact-hero-copy p span { margin-left:14px; color:rgba(255,255,255,.8); }
+.contact-page .contact-hero-copy h1 { margin:0; color:#fff; font-size:clamp(2.6rem,6vw,5.2rem); line-height:1.35; letter-spacing:.06em; text-shadow:0 3px 22px rgba(0,0,0,.18); }
+.contact-page .contact-hero-copy>span { display:block; margin-top:28px; color:rgba(255,255,255,.84); font:500 9px var(--font-ui); letter-spacing:.3em; }
+.contact-page section.bg-\[\#faf8f3\],.contact-page section.bg-\[\#f7f5ef\] { background:radial-gradient(ellipse at 8% 15%,rgba(244,223,225,.30),transparent 32rem),radial-gradient(ellipse at 92% 70%,rgba(242,226,195,.22),transparent 30rem),#fffdf9; }
+.contact-page section.bg-white { background:#fff!important; }
+.contact-page h1,.contact-page h2,.contact-page h3 { color:#342b2a; }
+.contact-page p.text-neutral-700 { color:#756b68; }
+.contact-page .contact-reveal.rounded-\[1\.25rem\],.contact-page .contact-reveal.rounded-\[1\.5rem\] { border:1px solid rgba(91,65,57,.10); background:rgba(255,255,255,.78); box-shadow:0 12px 34px rgba(91,65,57,.06); backdrop-filter:blur(14px); }
+.contact-page article.contact-reveal { border-radius:18px; }
+.contact-page .contact-reveal h3 { font-family:var(--font-heading); }
+.contact-page a.contact-reveal { border-color:rgba(189,100,113,.55); color:#8f4c58; box-shadow:0 12px 28px rgba(91,65,57,.08); }
+.contact-page a.contact-reveal:hover { background:#bd6471; border-color:#bd6471; color:#fff; }
+.contact-page section.bg-\[\#f7f5ef\] { background:linear-gradient(135deg,#f8efed,#fffdf9 58%,#f7f0e5)!important; }
+.contact-page .contact-reveal { opacity:0; transform:translateY(22px); transition:opacity .8s ease,transform .8s ease,box-shadow .35s ease; }
+.contact-page .contact-reveal.contact-show { opacity:1; transform:translateY(0); }
+@media(max-width:639px){.contact-page .contact-hero{height:66vh;min-height:460px;}.contact-page .contact-hero-copy{left:24px;right:20px;}.contact-page .contact-hero-copy p{font-size:9px;letter-spacing:.2em;}.contact-page .contact-hero-copy h1{font-size:clamp(2.25rem,10vw,3.1rem);}.contact-page section.py-24,.contact-page section.py-28{padding-top:58px;padding-bottom:58px;}.contact-page section.py-32{padding-top:68px;padding-bottom:68px;}}
 </style>
 
 
