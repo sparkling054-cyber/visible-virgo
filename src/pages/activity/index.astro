@@ -1,58 +1,142 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+
 const submitted = Astro.url.searchParams.get("submitted") === "1";
 const failed = Astro.url.searchParams.get("error") === "1";
 ---
+
 <Layout
-  title="活動・企画（ACTIVITY）｜錦乃公式サイト"
+  title="活動・企画（ACTIVITY）｜錦乃公式サイトNISHIKINOLAB"
   description="錦乃の動画・制作企画や、視聴者の皆様からのアイデア・リクエストを紹介するページです。"
 >
   <div class="activity-page">
+    <!-- HERO -->
     <section class="activity-hero">
-      <img src="/images/about-bg.webp" alt="" fetchpriority="high" />
+      <picture class="activity-hero-picture">
+        <img
+          src="/images/2026-11-30_14.17.34.png"
+          alt=""
+          fetchpriority="high"
+        />
+      </picture>
+
       <div class="activity-hero-content">
         <p class="eyebrow">ACTIVITY & PROJECTS</p>
-        <h1>見てみたい、やってみたい<br />そんなアイデアを一緒に</h1>
-        <p>動画や作品につながる企画、皆さんからのリクエストをお待ちしています。</p>
+
+        <h1>
+          見てみたい、やってみたい<br />
+          そんなアイデアを一緒に
+        </h1>
+
+        <p class="activity-hero-description">
+          動画や作品につながる企画、皆さんからのリクエストをお待ちしています。
+        </p>
+      </div>
+
+      <p class="hero-side-note" aria-hidden="true">
+        JAPAN · ARCHITECTURE · DIGITAL CREATION
+      </p>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span></span>
+        <p>PICTURE - 波鯖和風エリア 鉄火凪ノ町鈴名駅 - SCROLL TO EXPLORE</p>
       </div>
     </section>
 
+    <!-- INTRO -->
     <section class="activity-intro">
       <div class="activity-wrap">
         <p class="eyebrow">A PLACE FOR IDEAS</p>
-        <h2>次の「面白そう」を、<br />ここから見つけよう。</h2>
-        <p class="lead">このページでは、これから形にしていきたい企画や、皆さんから寄せられたアイデアをもとに、新しいコンテンツを考えていきます。</p>
-        <p>「こんな建物を見てみたい」「この場所をMinecraftで再現してほしい」「こんな企画を動画で見てみたい」など、まだまとまっていないアイデアでも大丈夫です。いただいた内容は公開せず、錦乃が確認するために使用します。</p>
+
+        <h2>
+          次の「面白そう」を、<br />
+          ここから見つけよう。
+        </h2>
+
+        <p class="lead">
+          このページでは、皆さんからのリクエストやアイデアを募集しています。
+        </p>
+
+        <p>
+          「こんな建物を見てみたい」「この場所をMinecraftで再現してほしい」「こんな企画を動画で見てみたい」「こういうのを解説してほしい、作り方出してほしい」など、ちょっとした思いつきでも大歓迎です。
+
+いただいたアイデアはひとつひとつ確認し、今後の動画や作品づくりの反映いたします。また、送っていただいた内容がサイト上に公開されることはありません、ご安心ください。
+        </p>
       </div>
     </section>
 
+    <!-- IDEA CATEGORIES -->
     <section class="idea-section">
       <div class="activity-wrap">
         <div class="idea-heading">
           <p class="eyebrow">WHAT YOU CAN SEND</p>
           <h2>こんなアイデアを歓迎しています。</h2>
         </div>
+
         <div class="idea-grid">
-          <article><span>01</span><h3>作品のリクエスト</h3><p>建物・城郭・街並み・庭園など、Minecraftで見てみたいもの。</p></article>
-          <article><span>02</span><h3>動画・配信の企画</h3><p>実写やMinecraftを使った企画、検証、紹介してほしいテーマ。</p></article>
-          <article><span>03</span><h3>自由なアイデア</h3><p>ジャンルを問わず、面白そうだと思ったことや一緒に見てみたい景色。</p></article>
+          <article>
+            <span>01</span>
+            <h3>作品のリクエスト</h3>
+            <p>建物・城郭・街並み・庭園など、Minecraftで見てみたいもの。</p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <h3>動画・配信の企画</h3>
+            <p>実写やMinecraftを使った企画、検証、紹介してほしいテーマ。</p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <h3>自由なアイデア</h3>
+            <p>ジャンルを問わず、面白そうだと思ったことや一緒に見てみたい景色。</p>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- SUBMISSION -->
     <section class="submission-section" id="submit">
       <div class="activity-wrap submission-grid">
         <div class="submission-copy">
           <p class="eyebrow">SEND YOUR IDEA</p>
-          <h2>あなたのアイデアを<br />聞かせてください。</h2>
-          <p>いただいた内容は非公開で管理し、今後の企画・制作の参考にさせていただきます。すべてのご提案を実施できるわけではありませんが、ひとつひとつ大切に確認します。</p>
-          <p class="small-note">※写真・画像の添付機能は現在準備中です。参考URLがあれば、メッセージ欄に記載してください。</p>
+
+          <h2>
+            あなたのアイデアを<br />
+            聞かせてください。
+          </h2>
+
+          <p>
+            いただいた内容は非公開で管理し、今後の企画・制作の参考にさせていただきます。すべてのご提案を実施できるわけではありませんが、ひとつひとつ大切に確認します。
+          </p>
+
+          <p class="small-note">
+            ※写真・画像の添付機能は現在準備中です。参考URLがあれば、メッセージ欄に記載してください。
+          </p>
         </div>
+
         <form class="idea-form" action="/api/activity" method="POST">
-          {submitted && <p class="form-alert success" role="status">アイデアを受け付けました。送ってくださってありがとうございます！</p>}
-          {failed && <p class="form-alert error" role="alert">送信できませんでした。入力内容をご確認のうえ、もう一度お試しください。</p>}
-          <div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off" /></label></div>
-          <label>アイデアの種類 <span>必須</span>
+          {submitted && (
+            <p class="form-alert success" role="status">
+              アイデアを受け付けました。送ってくださってありがとうございます！
+            </p>
+          )}
+
+          {failed && (
+            <p class="form-alert error" role="alert">
+              送信できませんでした。入力内容をご確認のうえ、もう一度お試しください。
+            </p>
+          )}
+
+          <div class="honeypot" aria-hidden="true">
+            <label>
+              Website
+              <input name="website" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <label>
+            アイデアの種類 <span>必須</span>
             <select name="category" required>
               <option value="">選択してください</option>
               <option value="作品・建築のリクエスト">作品・建築のリクエスト</option>
@@ -61,78 +145,556 @@ const failed = Astro.url.searchParams.get("error") === "1";
               <option value="その他のアイデア">その他のアイデア</option>
             </select>
           </label>
-          <label>アイデアのタイトル <span>必須</span>
-            <input name="title" type="text" maxlength="100" placeholder="例：江戸時代の町並みを歩いてみたい" required />
+
+          <label>
+            アイデアのタイトル <span>必須</span>
+            <input
+              name="title"
+              type="text"
+              maxlength="100"
+              placeholder="例：江戸時代の町並みを歩いてみたい"
+              required
+            />
           </label>
-          <label>内容・詳しいアイデア <span>必須</span>
-            <textarea name="message" rows="6" maxlength="3000" placeholder="どんなものを見てみたいか、どんな企画が面白そうか、自由に書いてください。" required></textarea>
+
+          <label>
+            内容・詳しいアイデア <span>必須</span>
+            <textarea
+              name="message"
+              rows="6"
+              maxlength="3000"
+              placeholder="どんなものを見てみたいか、どんな企画が面白そうか、自由に書いてください。"
+              required
+            ></textarea>
           </label>
-          <label>参考URL <small>任意</small>
-            <input name="reference" type="url" maxlength="500" placeholder="https://..." />
+
+          <label>
+            参考URL <small>任意</small>
+            <input
+              name="reference"
+              type="url"
+              maxlength="500"
+              placeholder="https://..."
+            />
           </label>
-          <label>お名前・ニックネーム <small>任意</small>
-            <input name="name" type="text" maxlength="50" placeholder="匿名でも送信できます" />
+
+          <label>
+            お名前・ニックネーム <small>任意</small>
+            <input
+              name="name"
+              type="text"
+              maxlength="50"
+              placeholder="匿名でも送信できます"
+            />
           </label>
-          <label>返信先メールアドレス <small>任意</small>
-            <input name="email" type="email" maxlength="254" placeholder="返信が必要な場合のみ" />
+
+          <label>
+            返信先メールアドレス <small>任意</small>
+            <input
+              name="email"
+              type="email"
+              maxlength="254"
+              placeholder="返信が必要な場合のみ"
+            />
           </label>
-          <button type="submit">アイデアを送信する <span aria-hidden="true">↗</span></button>
-          <p class="form-footnote">送信内容は企画検討のためにのみ使用し、サイト上に公開することはありません。</p>
+
+          <button type="submit">
+            アイデアを送信する
+            <span aria-hidden="true">↗</span>
+          </button>
+
+          <p class="form-footnote">
+            送信内容は企画検討のためにのみ使用し、サイト上に公開することはありません。
+          </p>
         </form>
       </div>
     </section>
   </div>
+
   <style>
-    .activity-page { padding-top: 82px; background: var(--paper); }
-    .activity-hero { position: relative; min-height: 540px; display: flex; align-items: end; overflow: hidden; background: #51433f; color: white; }
-    .activity-hero > img, .activity-hero-overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .activity-hero > img { object-fit: cover; object-position: center 48%; }
-    .activity-hero-overlay { background: linear-gradient(90deg,rgba(35,27,25,.76),rgba(35,27,25,.22)),linear-gradient(0deg,rgba(35,27,25,.35),transparent 70%); }
-    .activity-hero-content { position: relative; width: min(100% - 3rem,1160px); margin: 0 auto; padding: 8rem 0 5rem; }
-    .activity-hero .eyebrow { color: #f4d5cc; }
-    .activity-hero h1 { margin: 1.2rem 0; color: white; font-size: clamp(2.3rem,5vw,4.2rem); line-height: 1.5; }
-    .activity-hero-content > p:last-child { color: rgba(255,255,255,.85); font-size: .95rem; line-height: 2; }
-    .activity-wrap { width: min(100% - 3rem,1160px); margin: auto; }
-    .activity-intro { padding: 6rem 0; background: #fffdf9; }
-    .activity-intro h2, .submission-copy h2 { margin: 1.2rem 0; font-size: clamp(2rem,4vw,3.2rem); line-height: 1.5; }
-    .activity-intro .lead { max-width: 760px; margin: 1.5rem 0; color: var(--ink); font-size: 1.08rem; line-height: 2; }
-    .activity-intro .lead + p { max-width: 760px; color: var(--muted); line-height: 2.1; }
-    .idea-section { padding: 5.5rem 0; background: #f8f1e9; }
-    .idea-heading h2 { margin: 1rem 0 2rem; font-size: clamp(1.7rem,3vw,2.5rem); }
-    .idea-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.2rem; }
-    .idea-grid article { padding: 2rem; border: 1px solid rgba(189,100,113,.16); border-radius: 1.2rem; background: rgba(255,255,255,.75); }
-    .idea-grid article span { color: var(--rose); font-family: var(--font-ui); font-size: .7rem; letter-spacing: .15em; }
-    .idea-grid h3 { margin: 1rem 0 .6rem; font-size: 1.3rem; }
-    .idea-grid p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 2; }
-    .submission-section { padding: 6rem 0; background: #fff; }
-    .submission-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem,7vw,6rem); align-items: start; }
-    .submission-copy { position: sticky; top: 120px; }
-    .submission-copy > p:not(.eyebrow) { color: var(--muted); line-height: 2.1; }
-    .submission-copy .small-note { margin-top: 1.5rem; color: #9a8179; font-size: .78rem; }
-    .idea-form { padding: clamp(1.4rem,4vw,2.5rem); border: 1px solid var(--line); border-radius: 1.4rem; background: #fffdf9; box-shadow: var(--shadow-soft); }
-    .idea-form label { display: block; margin-bottom: 1.25rem; color: var(--ink); font-family: var(--font-ui); font-size: .8rem; font-weight: 600; }
-    .idea-form label > span { margin-left: .5rem; color: var(--vermilion); font-size: .65rem; }
-    .idea-form label > small { margin-left: .5rem; color: #9b8b84; font-size: .65rem; font-weight: 400; }
-    .idea-form input, .idea-form textarea, .idea-form select { display: block; width: 100%; margin-top: .55rem; padding: .85rem 1rem; border: 1px solid rgba(91,65,57,.2); border-radius: .65rem; background: white; color: var(--ink); font-family: var(--font-body); font-size: .88rem; outline: none; }
-    .idea-form input:focus, .idea-form textarea:focus, .idea-form select:focus { border-color: var(--rose); box-shadow: 0 0 0 3px rgba(189,100,113,.1); }
-    .idea-form textarea { resize: vertical; line-height: 1.8; }
-    .idea-form button { display: inline-flex; align-items: center; justify-content: center; gap: 1rem; min-height: 52px; padding: 0 1.5rem; border: 0; background: #493b39; color: white; font-family: var(--font-ui); font-size: .8rem; letter-spacing: .08em; cursor: pointer; transition: background .2s ease; }
-    .idea-form button:hover { background: var(--vermilion); }
-    .form-footnote { margin: 1rem 0 0; color: #958680; font-size: .72rem; line-height: 1.8; }
-    .form-alert { margin: 0 0 1.3rem; padding: 1rem; border-radius: .7rem; font-size: .82rem; line-height: 1.8; }
-    .form-alert.success { background: #edf5ed; color: #3f6747; }
-    .form-alert.error { background: #fbefed; color: #9c4b43; }
-    .honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-    @media(max-width:760px) {
-      .activity-page { padding-top: 68px; }
-      .activity-hero { min-height: 470px; }
-      .activity-hero-content, .activity-wrap { width: min(100% - 2.5rem,1160px); }
-      .activity-hero-content { padding: 7rem 0 3.5rem; }
-      .activity-intro, .submission-section { padding: 4rem 0; }
-      .idea-section { padding: 4rem 0; }
-      .idea-grid, .submission-grid { grid-template-columns: 1fr; }
-      .submission-copy { position: static; }
-      .idea-grid article { padding: 1.5rem; }
+    /* ========================================
+       PAGE
+    ======================================== */
+
+    .activity-page {
+      padding-top: 82px;
+      background: var(--paper);
+    }
+
+    .activity-wrap {
+      width: min(100% - 3rem, 1160px);
+      margin: 0 auto;
+    }
+
+    /* ========================================
+       HERO
+       HOMEと共通のサイズ・レイアウト
+    ======================================== */
+
+    .activity-hero {
+      position: relative;
+      min-height: clamp(590px, calc(100svh - 82px), 850px);
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+      isolation: isolate;
+      color: #fff;
+      background: #51433f;
+    }
+
+    .activity-hero-picture,
+    .activity-hero-picture img,
+    .activity-hero-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .activity-hero-picture {
+      z-index: -2;
+      display: block;
+    }
+
+    .activity-hero-picture img {
+      object-fit: cover;
+      object-position: center 48%;
+    }
+
+    .activity-hero-overlay {
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(35, 27, 25, 0.66),
+          rgba(35, 27, 25, 0.16) 75%
+        ),
+        linear-gradient(
+          0deg,
+          rgba(35, 27, 25, 0.36),
+          transparent 70%
+        );
+    }
+
+    .activity-hero-content {
+      position: relative;
+      z-index: 1;
+      width: min(100% - 3rem, 1160px);
+      margin: 0 auto;
+      padding: 8rem 0 5.5rem;
+    }
+
+    .activity-hero .eyebrow {
+      color: #f4d5cc;
+    }
+
+    .activity-hero h1 {
+      margin: 1.2rem 0;
+      color: #fff;
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+    }
+
+    .activity-hero-description {
+      max-width: 680px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.95rem;
+      line-height: 2;
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero micro text - right */
+
+    .hero-side-note {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      right: 2rem;
+      margin: 0;
+      transform: translateY(-50%);
+      writing-mode: vertical-rl;
+      color: rgba(255, 255, 255, 0.72);
+      font-family: var(--font-ui);
+      font-size: 0.58rem;
+      letter-spacing: 0.24em;
+      line-height: 1.8;
+      pointer-events: none;
+    }
+
+    /* Hero micro text - bottom */
+
+    .hero-scroll {
+      position: absolute;
+      z-index: 2;
+      bottom: 1.7rem;
+      left: max(1.5rem, calc((100vw - 1240px) / 2));
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: rgba(255, 255, 255, 0.8);
+      pointer-events: none;
+    }
+
+    .hero-scroll span {
+      display: block;
+      width: 2.7rem;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .hero-scroll p {
+      margin: 0;
+      font-family: var(--font-ui);
+      font-size: 0.58rem;
+      letter-spacing: 0.18em;
+    }
+
+    /* ========================================
+       INTRO
+    ======================================== */
+
+    .activity-intro {
+      padding: 6rem 0;
+      background: #fffdf9;
+    }
+
+    .activity-intro h2,
+    .submission-copy h2 {
+      margin: 1.2rem 0;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+    }
+
+    .activity-intro .lead {
+      max-width: 760px;
+      margin: 1.5rem 0;
+      color: var(--ink);
+      font-size: 1.08rem;
+      line-height: 2;
+    }
+
+    .activity-intro .lead + p {
+      max-width: 760px;
+      color: var(--muted);
+      line-height: 2.1;
+    }
+
+    /* ========================================
+       IDEA CATEGORIES
+    ======================================== */
+
+    .idea-section {
+      padding: 5.5rem 0;
+      background: #f8f1e9;
+    }
+
+    .idea-heading h2 {
+      margin: 1rem 0 2rem;
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+    }
+
+    .idea-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+
+    .idea-grid article {
+      padding: 2rem;
+      border: 1px solid rgba(189, 100, 113, 0.16);
+      border-radius: 1.2rem;
+      background: rgba(255, 255, 255, 0.75);
+      transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+    }
+
+    .idea-grid article:hover {
+      transform: translateY(-4px);
+      border-color: rgba(189, 100, 113, 0.3);
+      background: #fff;
+    }
+
+    .idea-grid article span {
+      color: var(--rose);
+      font-family: var(--font-ui);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+    }
+
+    .idea-grid h3 {
+      margin: 1rem 0 0.6rem;
+      font-size: 1.3rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+
+    .idea-grid p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 2;
+    }
+
+    /* ========================================
+       SUBMISSION
+    ======================================== */
+
+    .submission-section {
+      padding: 6rem 0;
+      background: #fff;
+    }
+
+    .submission-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: clamp(2rem, 7vw, 6rem);
+      align-items: start;
+    }
+
+    .submission-copy {
+      position: sticky;
+      top: 120px;
+    }
+
+    .submission-copy > p:not(.eyebrow) {
+      color: var(--muted);
+      line-height: 2.1;
+    }
+
+    .submission-copy .small-note {
+      margin-top: 1.5rem;
+      color: #9a8179;
+      font-size: 0.78rem;
+    }
+
+    /* ========================================
+       FORM
+    ======================================== */
+
+    .idea-form {
+      padding: clamp(1.4rem, 4vw, 2.5rem);
+      border: 1px solid var(--line);
+      border-radius: 1.4rem;
+      background: #fffdf9;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .idea-form label {
+      display: block;
+      margin-bottom: 1.25rem;
+      color: var(--ink);
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .idea-form label > span {
+      margin-left: 0.5rem;
+      color: var(--vermilion);
+      font-size: 0.65rem;
+    }
+
+    .idea-form label > small {
+      margin-left: 0.5rem;
+      color: #9b8b84;
+      font-size: 0.65rem;
+      font-weight: 400;
+    }
+
+    .idea-form input,
+    .idea-form textarea,
+    .idea-form select {
+      display: block;
+      width: 100%;
+      margin-top: 0.55rem;
+      padding: 0.85rem 1rem;
+      border: 1px solid rgba(91, 65, 57, 0.2);
+      border-radius: 0.65rem;
+      background: #fff;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      outline: none;
+      transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .idea-form input:focus,
+    .idea-form textarea:focus,
+    .idea-form select:focus {
+      border-color: var(--rose);
+      box-shadow: 0 0 0 3px rgba(189, 100, 113, 0.1);
+    }
+
+    .idea-form textarea {
+      resize: vertical;
+      line-height: 1.8;
+    }
+
+    .idea-form button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      min-height: 52px;
+      padding: 0 1.5rem;
+      border: 0;
+      background: #493b39;
+      color: #fff;
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .idea-form button:hover {
+      background: var(--vermilion);
+    }
+
+    .idea-form button span {
+      transition: transform 0.2s ease;
+    }
+
+    .idea-form button:hover span {
+      transform: translate(2px, -2px);
+    }
+
+    .form-footnote {
+      margin: 1rem 0 0;
+      color: #958680;
+      font-size: 0.72rem;
+      line-height: 1.8;
+    }
+
+    /* Form status */
+
+    .form-alert {
+      margin: 0 0 1.3rem;
+      padding: 1rem;
+      border-radius: 0.7rem;
+      font-size: 0.82rem;
+      line-height: 1.8;
+    }
+
+    .form-alert.success {
+      background: #edf5ed;
+      color: #3f6747;
+    }
+
+    .form-alert.error {
+      background: #fbefed;
+      color: #9c4b43;
+    }
+
+    /* Spam prevention */
+
+    .honeypot {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    /* ========================================
+       RESPONSIVE
+    ======================================== */
+
+    @media (max-width: 760px) {
+      .activity-page {
+        padding-top: 68px;
+      }
+
+      .activity-hero {
+        min-height: min(760px, calc(100svh - 68px));
+      }
+
+      .activity-hero-picture img {
+        object-position: center 45%;
+      }
+
+      .activity-hero-content,
+      .activity-wrap {
+        width: min(100% - 2.5rem, 1160px);
+      }
+
+      .activity-hero-content {
+        padding: 7rem 0 4.5rem;
+      }
+
+      .activity-hero h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+        line-height: 1.55;
+      }
+
+      .activity-hero-description {
+        max-width: 90%;
+        font-size: 0.85rem;
+      }
+
+      .hero-side-note {
+        right: 0.85rem;
+        font-size: 0.5rem;
+        letter-spacing: 0.18em;
+      }
+
+      .hero-scroll {
+        bottom: 1.3rem;
+        left: 1.25rem;
+        gap: 0.6rem;
+      }
+
+      .hero-scroll span {
+        width: 2rem;
+      }
+
+      .hero-scroll p {
+        font-size: 0.5rem;
+      }
+
+      .activity-intro,
+      .submission-section {
+        padding: 4rem 0;
+      }
+
+      .idea-section {
+        padding: 4rem 0;
+      }
+
+      .idea-grid,
+      .submission-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .submission-copy {
+        position: static;
+      }
+
+      .idea-grid article {
+        padding: 1.5rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .idea-grid article,
+      .idea-form input,
+      .idea-form textarea,
+      .idea-form select,
+      .idea-form button,
+      .idea-form button span {
+        transition: none;
+      }
     }
   </style>
 </Layout>

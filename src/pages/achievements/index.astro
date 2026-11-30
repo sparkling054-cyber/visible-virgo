@@ -4,16 +4,16 @@ import Layout from "../../layouts/Layout.astro";
 ---
 
 <Layout
-  title="連携・プロジェクト・メディア掲載実績（ACHIEVEMENTS）｜錦乃公式サイト Minecraft和風建築"
-  description="錦乃の作品が国内外のメディアで紹介された実績や、外部プロジェクトへの参加、企業・クリエイターなどとの連携に関する実績を紹介しています。小江戸川越の蔵造りの町並み、江戸城復元プロジェクト、アマテラス鯖の無限城建築企画など、実際に実現した取り組みを掲載しています。"
+  title="連携・プロジェクト・メディア掲載実績（ACHIEVEMENTS）｜錦乃公式サイトNISHIKINOLAB"
+  description="作品が国内外のメディアで紹介された実績や、外部プロジェクトへの参加、企業・クリエイターなどとの連携に関する実績を紹介しています。小江戸川越の蔵造りの町並み、江戸城復元プロジェクト、アマテラス鯖の無限城建築企画など、実際に実現した取り組みを掲載しています。"
 >
   <main class="achievements-page">
 
     <!-- HERO -->
     <section class="achievement-hero">
-      <picture>
+      <picture class="achievement-hero-picture">
         <source
-          media="(max-width: 639px)"
+          media="(max-width: 760px)"
           srcset="/images/achievements-bg.webp"
         />
         <img
@@ -23,6 +23,8 @@ import Layout from "../../layouts/Layout.astro";
           draggable="false"
         />
       </picture>
+
+
 
       <div class="achievement-hero-copy">
         <p class="eyebrow">
@@ -35,11 +37,16 @@ import Layout from "../../layouts/Layout.astro";
         </span>
       </div>
 
+      <!-- HOME共通のマイクロテキスト -->
+      <p class="hero-side-note" aria-hidden="true">
+        COLLABORATION · PROJECTS · MEDIA FEATURES
+      </p>
+
       <div class="hero-scroll" aria-hidden="true">
-        <span>SCROLL</span>
-        <i></i>
+       <i></i>
+        <span>PICTURE - 北海道松前城本丸御門+松前城天守閣 - SCROLL TO EXPLORE</span>
+       
       </div>
-      
     </section>
 
     <!-- INTRODUCTION -->
@@ -48,6 +55,11 @@ import Layout from "../../layouts/Layout.astro";
 
       <div class="section-inner">
         <p class="section-label">EXTERNAL FEATURES & PROJECTS</p>
+
+        <h2>
+          作品から広がる、<br />
+          連携と取り組みの記録。
+        </h2>
 
         <p class="intro-description">
           制作した作品が国内外のニュースサイトやメディアで紹介されたほか、
@@ -81,7 +93,7 @@ import Layout from "../../layouts/Layout.astro";
           <!-- 01 KAWAGOE -->
           <article class="achievement-card">
 
-            <div class="achievement-media">
+            <div class="achievement-media achievement-media-x">
               <blockquote class="twitter-tweet">
                 <a href="https://x.com/nishikinolab/status/1904832266984976533"></a>
               </blockquote>
@@ -323,6 +335,10 @@ import Layout from "../../layouts/Layout.astro";
 
         <p class="section-label">NEXT CHAPTER</p>
 
+        <h2>
+          これからも、新しい景色を。
+        </h2>
+
         <p>
           城郭・歴史的建築・町並みの再現を中心に、
           これからも新しい作品制作や発信活動を続けていきます。
@@ -385,25 +401,24 @@ import Layout from "../../layouts/Layout.astro";
       margin-inline: auto;
     }
 
-    .achievements-page .mobile-only {
-      display: none;
-    }
-
-    /* HERO */
+    /* =========================================
+       HERO — HOME COMMON SIZE
+    ========================================= */
 
     .achievement-hero {
       position: relative;
-      min-height: 620px;
-      height: min(76vh, 780px);
+      min-height: clamp(590px, calc(100svh - 82px), 850px);
       overflow: hidden;
       isolation: isolate;
-      background: #ded4ca;
+      color: #fff;
+      background: #4a3a36;
     }
 
-    .achievement-hero picture {
+    .achievement-hero-picture {
       position: absolute;
       inset: 0;
       z-index: -2;
+      display: block;
     }
 
     .achievement-hero-bg {
@@ -429,21 +444,22 @@ import Layout from "../../layouts/Layout.astro";
           rgba(35, 27, 25, .23),
           transparent 48%
         );
+      pointer-events: none;
     }
 
     .achievement-hero-copy {
       position: absolute;
-      left: max(8vw, calc((100vw - 1120px) / 2));
       top: 50%;
+      left: max(8vw, calc((100vw - 1120px) / 2));
       width: min(760px, 84%);
       transform: translateY(-43%);
       color: #fff;
     }
 
     .achievement-hero-copy .eyebrow {
-      margin: 0 0 30px;
+      margin: 0 0 28px;
       color: #f4d7d9;
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 10px;
       font-weight: 600;
       letter-spacing: .32em;
@@ -451,51 +467,77 @@ import Layout from "../../layouts/Layout.astro";
 
     .achievement-hero-copy .eyebrow span {
       margin-left: 12px;
-      color: rgba(255,255,255,.8);
+      color: rgba(255, 255, 255, .8);
     }
 
     .achievement-hero-copy h1 {
       margin: 0;
       color: #fff;
-      font-family: var(--font-heading);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
       font-size: clamp(42px, 6.3vw, 82px);
       font-weight: 500;
       line-height: 1.35;
       letter-spacing: .07em;
-      text-shadow: 0 3px 25px rgba(0,0,0,.17);
+      text-shadow: 0 3px 25px rgba(0, 0, 0, .17);
     }
 
     .achievement-hero-copy .hero-caption {
       display: block;
       margin-top: 28px;
-      color: rgba(255,255,255,.85);
-      font-family: var(--font-ui);
+      color: rgba(255, 255, 255, .85);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 9px;
       letter-spacing: .32em;
     }
 
+    /* HOME共通：右端の縦組みマイクロテキスト */
+
+    .hero-side-note {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      right: 2rem;
+      margin: 0;
+      color: rgba(255, 255, 255, .72);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: .58rem;
+      font-weight: 400;
+      letter-spacing: .24em;
+      line-height: 1.8;
+      writing-mode: vertical-rl;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    /* HOME共通：左下の横組みマイクロテキスト */
+
     .hero-scroll {
       position: absolute;
-      right: 7%;
-      bottom: 0;
+      z-index: 2;
+      bottom: 1.7rem;
+      left: max(1.5rem, calc((100vw - 1240px) / 2));
       display: flex;
       align-items: center;
-      gap: 16px;
-      color: rgba(255,255,255,.8);
-      font-family: var(--font-ui);
-      font-size: 9px;
-      letter-spacing: .22em;
-      writing-mode: vertical-rl;
+      gap: .8rem;
+      margin: 0;
+      color: rgba(255, 255, 255, .8);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: .58rem;
+      font-weight: 400;
+      letter-spacing: .18em;
+      pointer-events: none;
     }
 
     .hero-scroll i {
       display: block;
-      width: 1px;
-      height: 65px;
-      background: rgba(255,255,255,.7);
+      width: 2.7rem;
+      height: 1px;
+      background: rgba(255, 255, 255, .75);
     }
 
-    /* INTRODUCTION */
+    /* =========================================
+       INTRODUCTION
+    ========================================= */
 
     .achievement-intro {
       position: relative;
@@ -524,7 +566,7 @@ import Layout from "../../layouts/Layout.astro";
       background: linear-gradient(
         90deg,
         transparent,
-        rgba(189,113,128,.35),
+        rgba(189, 113, 128, .35),
         transparent
       );
       content: "";
@@ -536,7 +578,7 @@ import Layout from "../../layouts/Layout.astro";
       right: -100px;
       width: 420px;
       height: 420px;
-      border: 1px solid rgba(189,113,128,.12);
+      border: 1px solid rgba(189, 113, 128, .12);
       border-radius: 50%;
       transform: translateY(-50%);
       pointer-events: none;
@@ -546,7 +588,7 @@ import Layout from "../../layouts/Layout.astro";
     .intro-decoration::after {
       position: absolute;
       inset: 35px;
-      border: 1px solid rgba(189,113,128,.09);
+      border: 1px solid rgba(189, 113, 128, .09);
       border-radius: 50%;
       content: "";
     }
@@ -563,7 +605,7 @@ import Layout from "../../layouts/Layout.astro";
     .section-label {
       margin: 0;
       color: var(--rose);
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 10px;
       font-weight: 600;
       letter-spacing: .34em;
@@ -572,7 +614,7 @@ import Layout from "../../layouts/Layout.astro";
     .achievement-intro h2 {
       margin: 28px 0 0;
       color: var(--ink);
-      font-family: var(--font-heading);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
       font-size: clamp(30px, 4.5vw, 49px);
       font-weight: 500;
       line-height: 1.7;
@@ -583,7 +625,7 @@ import Layout from "../../layouts/Layout.astro";
       max-width: 650px;
       margin: 30px 0 0;
       color: var(--ink-soft);
-      font-family: var(--font-body);
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
       font-size: 14px;
       line-height: 2.25;
       letter-spacing: .035em;
@@ -597,16 +639,24 @@ import Layout from "../../layouts/Layout.astro";
       padding-top: 17px;
       border-top: 1px solid var(--line);
       color: #a89a95;
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 9px;
       letter-spacing: .2em;
     }
 
-    /* ACHIEVEMENT LIST */
+    /* =========================================
+       ACHIEVEMENT LIST
+    ========================================= */
 
     .achievement-list {
       padding: 100px 0 130px;
-      background: #faf7f2;
+      background:
+        radial-gradient(
+          ellipse at 10% 0%,
+          rgba(239, 210, 216, .15),
+          transparent 34rem
+        ),
+        #faf7f2;
     }
 
     .list-heading {
@@ -619,7 +669,7 @@ import Layout from "../../layouts/Layout.astro";
     .list-heading h2 {
       margin: 15px 0 0;
       color: var(--ink);
-      font-family: var(--font-heading);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
       font-size: clamp(26px, 3.5vw, 38px);
       font-weight: 500;
       letter-spacing: .06em;
@@ -628,7 +678,7 @@ import Layout from "../../layouts/Layout.astro";
     .list-count {
       margin: 0 0 3px;
       color: var(--rose);
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 28px;
       letter-spacing: .04em;
     }
@@ -650,10 +700,10 @@ import Layout from "../../layouts/Layout.astro";
     .achievement-card {
       min-width: 0;
       overflow: hidden;
-      border: 1px solid rgba(83,62,56,.1);
+      border: 1px solid rgba(83, 62, 56, .1);
       border-radius: 17px;
-      background: rgba(255,255,255,.94);
-      box-shadow: 0 12px 34px rgba(83,62,56,.055);
+      background: rgba(255, 255, 255, .94);
+      box-shadow: 0 12px 34px rgba(83, 62, 56, .055);
       transition:
         transform .35s ease,
         box-shadow .35s ease;
@@ -661,10 +711,12 @@ import Layout from "../../layouts/Layout.astro";
 
     .achievement-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 20px 45px rgba(83,62,56,.1);
+      box-shadow: 0 20px 45px rgba(83, 62, 56, .1);
     }
 
-    /* MEDIA */
+    /* =========================================
+       MEDIA
+    ========================================= */
 
     .achievement-media {
       position: relative;
@@ -684,7 +736,7 @@ import Layout from "../../layouts/Layout.astro";
       aspect-ratio: 16 / 9;
     }
 
-    .achievement-media:has(.twitter-tweet) {
+    .achievement-media-x {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -700,7 +752,9 @@ import Layout from "../../layouts/Layout.astro";
       margin: 0 auto !important;
     }
 
-    /* CARD CONTENT */
+    /* =========================================
+       CARD CONTENT
+    ========================================= */
 
     .card-content {
       padding: 25px 23px 27px;
@@ -716,7 +770,7 @@ import Layout from "../../layouts/Layout.astro";
 
     .card-meta time {
       color: var(--rose);
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 10px;
       font-weight: 600;
       letter-spacing: .13em;
@@ -724,7 +778,7 @@ import Layout from "../../layouts/Layout.astro";
 
     .card-meta span {
       color: #a69a95;
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 8px;
       letter-spacing: .17em;
     }
@@ -732,7 +786,7 @@ import Layout from "../../layouts/Layout.astro";
     .achievement-card h3 {
       margin: 19px 0 0;
       color: var(--ink);
-      font-family: var(--font-heading);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
       font-size: 19px;
       font-weight: 500;
       line-height: 1.7;
@@ -742,7 +796,7 @@ import Layout from "../../layouts/Layout.astro";
     .card-lead {
       margin: 10px 0 0;
       color: #8b7e79;
-      font-family: var(--font-body);
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
       font-size: 11px;
       line-height: 1.8;
     }
@@ -754,7 +808,9 @@ import Layout from "../../layouts/Layout.astro";
       background: var(--line);
     }
 
-    /* DETAILS */
+    /* =========================================
+       DETAILS
+    ========================================= */
 
     .achievement-details {
       color: var(--ink-soft);
@@ -766,7 +822,7 @@ import Layout from "../../layouts/Layout.astro";
       justify-content: space-between;
       gap: 12px;
       color: var(--rose-dark);
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 11px;
       font-weight: 600;
       letter-spacing: .08em;
@@ -783,7 +839,7 @@ import Layout from "../../layouts/Layout.astro";
       width: 23px;
       height: 23px;
       place-items: center;
-      border: 1px solid rgba(189,113,128,.35);
+      border: 1px solid rgba(189, 113, 128, .35);
       border-radius: 50%;
       font-size: 13px;
       font-weight: 400;
@@ -797,7 +853,7 @@ import Layout from "../../layouts/Layout.astro";
     .details-content {
       padding-top: 17px;
       color: #756966;
-      font-family: var(--font-body);
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
       font-size: 11px;
       line-height: 2.1;
       letter-spacing: .015em;
@@ -814,13 +870,16 @@ import Layout from "../../layouts/Layout.astro";
         opacity: 0;
         transform: translateY(-5px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
       }
     }
 
-    /* LINKS */
+    /* =========================================
+       LINKS
+    ========================================= */
 
     .card-links {
       display: flex;
@@ -835,10 +894,10 @@ import Layout from "../../layouts/Layout.astro";
       gap: 8px;
       min-height: 34px;
       padding: 8px 13px;
-      border: 1px solid rgba(189,113,128,.38);
+      border: 1px solid rgba(189, 113, 128, .38);
       border-radius: 999px;
       color: var(--rose-dark);
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 10px;
       font-weight: 600;
       letter-spacing: .025em;
@@ -858,7 +917,9 @@ import Layout from "../../layouts/Layout.astro";
       color: #fff;
     }
 
-    /* NEXT CHAPTER */
+    /* =========================================
+       NEXT CHAPTER
+    ========================================= */
 
     .next-chapter {
       position: relative;
@@ -867,7 +928,7 @@ import Layout from "../../layouts/Layout.astro";
       background:
         radial-gradient(
           ellipse at 50% 100%,
-          rgba(239,210,216,.25),
+          rgba(239, 210, 216, .25),
           transparent 65%
         ),
         var(--paper);
@@ -877,17 +938,17 @@ import Layout from "../../layouts/Layout.astro";
       width: min(760px, 100%);
       margin-inline: auto;
       padding: 65px 50px;
-      border: 1px solid rgba(83,62,56,.1);
+      border: 1px solid rgba(83, 62, 56, .1);
       border-radius: 20px;
-      background: rgba(255,255,255,.8);
-      box-shadow: 0 15px 45px rgba(83,62,56,.055);
+      background: rgba(255, 255, 255, .8);
+      box-shadow: 0 15px 45px rgba(83, 62, 56, .055);
       text-align: center;
     }
 
     .next-chapter h2 {
       margin: 22px 0 0;
       color: var(--ink);
-      font-family: var(--font-heading);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
       font-size: clamp(24px, 3.5vw, 36px);
       font-weight: 500;
       line-height: 1.8;
@@ -897,7 +958,7 @@ import Layout from "../../layouts/Layout.astro";
     .next-chapter-inner > p:not(.section-label) {
       margin: 22px 0 0;
       color: var(--ink-soft);
-      font-family: var(--font-body);
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
       font-size: 13px;
       line-height: 2.2;
     }
@@ -910,10 +971,10 @@ import Layout from "../../layouts/Layout.astro";
       min-width: 180px;
       margin-top: 35px;
       padding: 14px 22px;
-      border: 1px solid rgba(189,113,128,.5);
+      border: 1px solid rgba(189, 113, 128, .5);
       border-radius: 999px;
       color: var(--rose-dark);
-      font-family: var(--font-ui);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
       font-size: 11px;
       font-weight: 600;
       letter-spacing: .1em;
@@ -931,7 +992,9 @@ import Layout from "../../layouts/Layout.astro";
       color: #fff;
     }
 
-    /* TABLET */
+    /* =========================================
+       TABLET
+    ========================================= */
 
     @media (max-width: 1000px) {
       .achievement-grid {
@@ -949,44 +1012,22 @@ import Layout from "../../layouts/Layout.astro";
       }
     }
 
-    /* MOBILE */
+    /* =========================================
+       MOBILE
+    ========================================= */
 
-    @media (max-width: 639px) {
-      .achievements-page .section-inner {
-        width: calc(100% - 42px);
-      }
-
-      .achievements-page .mobile-only {
-        display: initial;
-      }
-
+    @media (max-width: 760px) {
       .achievement-hero {
-        height: 66vh;
-        min-height: 460px;
-        max-height: 650px;
+        min-height: min(760px, calc(100svh - 68px));
       }
 
       .achievement-hero-bg {
-        object-position: center;
-      }
-
-      .achievement-hero-shade {
-        background:
-          linear-gradient(
-            90deg,
-            rgba(35,27,25,.47),
-            rgba(35,27,25,.12)
-          ),
-          linear-gradient(
-            0deg,
-            rgba(35,27,25,.2),
-            transparent 55%
-          );
+        object-position: center 45%;
       }
 
       .achievement-hero-copy {
         left: 25px;
-        right: 20px;
+        right: 48px;
         width: auto;
       }
 
@@ -1011,13 +1052,20 @@ import Layout from "../../layouts/Layout.astro";
         letter-spacing: .22em;
       }
 
+      .hero-side-note {
+        right: 1rem;
+        font-size: .5rem;
+        letter-spacing: .18em;
+      }
+
       .hero-scroll {
-        right: 22px;
-        font-size: 8px;
+        bottom: 1.3rem;
+        left: 1.25rem;
+        font-size: .52rem;
       }
 
       .hero-scroll i {
-        height: 42px;
+        width: 2rem;
       }
 
       .achievement-intro {
@@ -1090,7 +1138,7 @@ import Layout from "../../layouts/Layout.astro";
         min-height: 0;
       }
 
-      .achievement-media:has(.twitter-tweet) {
+      .achievement-media-x {
         min-height: 280px;
         padding: 8px;
       }
@@ -1143,7 +1191,9 @@ import Layout from "../../layouts/Layout.astro";
       }
     }
 
-    /* REDUCED MOTION */
+    /* =========================================
+       REDUCED MOTION
+    ========================================= */
 
     @media (prefers-reduced-motion: reduce) {
       .achievements-page *,
