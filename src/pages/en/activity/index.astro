@@ -1,0 +1,700 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+
+const submitted = Astro.url.searchParams.get("submitted") === "1";
+const failed = Astro.url.searchParams.get("error") === "1";
+---
+
+<Layout
+  title="Activities & Projects (ACTIVITY) | Nishikino Official Website"
+  description="A place to share video and creative projects, and submit ideas and requests to Nishikino."
+>
+  <div class="activity-page">
+    <!-- HERO -->
+    <section class="activity-hero">
+      <picture class="activity-hero-picture">
+        <img
+          src="/images/2026-11-30_14.17.34.png"
+          alt=""
+          fetchpriority="high"
+        />
+      </picture>
+
+      <div class="activity-hero-content">
+        <p class="eyebrow">ACTIVITY & PROJECTS</p>
+
+        <h1>
+          Something you’d love to see or try<br />
+          Let’s make those ideas happen together
+        </h1>
+
+        <p class="activity-hero-description">
+          We welcome ideas and requests for videos, projects, and creative work.
+        </p>
+      </div>
+
+      <p class="hero-side-note" aria-hidden="true">
+        JAPAN · ARCHITECTURE · DIGITAL CREATION
+      </p>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span></span>
+        <p>PICTURE - Namisaba Japanese-style district, Suzuna Station - SCROLL TO EXPLORE</p>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="activity-intro">
+      <div class="activity-wrap">
+        <p class="eyebrow">A PLACE FOR IDEAS</p>
+
+        <h2>
+          Find your next “that sounds fun”<br />
+          idea right here.
+        </h2>
+
+        <p class="lead">
+          We are welcoming your requests and ideas on this page.
+        </p>
+
+        <p>
+          Whether it is a building you would like to see, a place you want recreated in Minecraft, a video idea, or a topic you would like explained, even a small suggestion is welcome.
+
+Every idea is reviewed and may inform future videos and creations. Your submission will never be published on this website.
+        </p>
+      </div>
+    </section>
+
+    <!-- IDEA CATEGORIES -->
+    <section class="idea-section">
+      <div class="activity-wrap">
+        <div class="idea-heading">
+          <p class="eyebrow">WHAT YOU CAN SEND</p>
+          <h2>Ideas we would love to hear</h2>
+        </div>
+
+        <div class="idea-grid">
+          <article>
+            <span>01</span>
+            <h3>Work requests</h3>
+            <p>Buildings, castles, streets, gardens, and other things you would like to see in Minecraft.</p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <h3>Video or streaming idea</h3>
+            <p>Video concepts, experiments, or topics you would like us to introduce, using live-action footage or Minecraft.</p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <h3>Anything else</h3>
+            <p>Anything that sounds interesting, or a view you would like to explore together.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBMISSION -->
+    <section class="submission-section" id="submit">
+      <div class="activity-wrap submission-grid">
+        <div class="submission-copy">
+          <p class="eyebrow">SEND YOUR IDEA</p>
+
+          <h2>
+            Share your ideas<br />
+            with us.
+          </h2>
+
+          <p>
+            Submissions are kept private and considered for future projects and creations. We may not be able to carry out every suggestion, but each one will be carefully reviewed.
+          </p>
+
+          <p class="small-note">
+            Image attachments are not available yet. If you have a reference URL, please include it in your message.
+          </p>
+        </div>
+
+        <form class="idea-form" action="/api/activity?locale=en" method="POST">
+          {submitted && (
+            <p class="form-alert success" role="status">
+              Your idea has been received. Thank you for sharing it!
+            </p>
+          )}
+
+          {failed && (
+            <p class="form-alert error" role="alert">
+              We could not send your idea. Please check the fields and try again.
+            </p>
+          )}
+
+          <div class="honeypot" aria-hidden="true">
+            <label>
+              Website
+              <input name="website" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <label>
+            Idea category <span>Required</span>
+            <select name="category" required>
+              <option value="">Please select</option>
+              <option value="Work or building request">Work or building request</option>
+              <option value="Video or streaming idea">Video or streaming idea</option>
+              <option value="Topic to research or introduce">Topic to research or introduce</option>
+              <option value="Other idea">Other idea</option>
+            </select>
+          </label>
+
+          <label>
+            Idea title <span>Required</span>
+            <input
+              name="title"
+              type="text"
+              maxlength="100"
+              placeholder="e.g. I would love to explore an Edo-period townscape"
+              required
+            />
+          </label>
+
+          <label>
+            Details of your idea <span>Required</span>
+            <textarea
+              name="message"
+              rows="6"
+              maxlength="3000"
+              placeholder="Tell us what you would like to see or what kind of project sounds interesting."
+              required
+            ></textarea>
+          </label>
+
+          <label>
+            Reference URL <small>Optional</small>
+            <input
+              name="reference"
+              type="url"
+              maxlength="500"
+              placeholder="https://..."
+            />
+          </label>
+
+          <label>
+            Name or nickname <small>Optional</small>
+            <input
+              name="name"
+              type="text"
+              maxlength="50"
+              placeholder="You can submit anonymously"
+            />
+          </label>
+
+          <label>
+            Email address for replies <small>Optional</small>
+            <input
+              name="email"
+              type="email"
+              maxlength="254"
+              placeholder="Only if you would like a reply"
+            />
+          </label>
+
+          <button type="submit">
+            Submit idea
+            <span aria-hidden="true">↗</span>
+          </button>
+
+          <p class="form-footnote">
+            Your submission will only be used to consider future projects and will not be published on this website.
+          </p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <style>
+    /* ========================================
+       PAGE
+    ======================================== */
+
+    .activity-page {
+      padding-top: 82px;
+      background: var(--paper);
+    }
+
+    .activity-wrap {
+      width: min(100% - 3rem, 1160px);
+      margin: 0 auto;
+    }
+
+    /* ========================================
+       HERO
+       HOMEと共通のサイズ・レイアウト
+    ======================================== */
+
+    .activity-hero {
+      position: relative;
+      min-height: clamp(590px, calc(100svh - 82px), 850px);
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+      isolation: isolate;
+      color: #fff;
+      background: #51433f;
+    }
+
+    .activity-hero-picture,
+    .activity-hero-picture img,
+    .activity-hero-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .activity-hero-picture {
+      z-index: -2;
+      display: block;
+    }
+
+    .activity-hero-picture img {
+      object-fit: cover;
+      object-position: center 48%;
+    }
+
+    .activity-hero-overlay {
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(35, 27, 25, 0.66),
+          rgba(35, 27, 25, 0.16) 75%
+        ),
+        linear-gradient(
+          0deg,
+          rgba(35, 27, 25, 0.36),
+          transparent 70%
+        );
+    }
+
+    .activity-hero-content {
+      position: relative;
+      z-index: 1;
+      width: min(100% - 3rem, 1160px);
+      margin: 0 auto;
+      padding: 8rem 0 5.5rem;
+    }
+
+    .activity-hero .eyebrow {
+      color: #f4d5cc;
+    }
+
+    .activity-hero h1 {
+      margin: 1.2rem 0;
+      color: #fff;
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+    }
+
+    .activity-hero-description {
+      max-width: 680px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.95rem;
+      line-height: 2;
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero micro text - right */
+
+    .hero-side-note {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      right: 2rem;
+      margin: 0;
+      transform: translateY(-50%);
+      writing-mode: vertical-rl;
+      color: rgba(255, 255, 255, 0.72);
+      font-family: var(--font-ui);
+      font-size: 0.58rem;
+      letter-spacing: 0.24em;
+      line-height: 1.8;
+      pointer-events: none;
+    }
+
+    /* Hero micro text - bottom */
+
+    .hero-scroll {
+      position: absolute;
+      z-index: 2;
+      bottom: 1.7rem;
+      left: max(1.5rem, calc((100vw - 1240px) / 2));
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: rgba(255, 255, 255, 0.8);
+      pointer-events: none;
+    }
+
+    .hero-scroll span {
+      display: block;
+      width: 2.7rem;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .hero-scroll p {
+      margin: 0;
+      font-family: var(--font-ui);
+      font-size: 0.58rem;
+      letter-spacing: 0.18em;
+    }
+
+    /* ========================================
+       INTRO
+    ======================================== */
+
+    .activity-intro {
+      padding: 6rem 0;
+      background: #fffdf9;
+    }
+
+    .activity-intro h2,
+    .submission-copy h2 {
+      margin: 1.2rem 0;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+    }
+
+    .activity-intro .lead {
+      max-width: 760px;
+      margin: 1.5rem 0;
+      color: var(--ink);
+      font-size: 1.08rem;
+      line-height: 2;
+    }
+
+    .activity-intro .lead + p {
+      max-width: 760px;
+      color: var(--muted);
+      line-height: 2.1;
+    }
+
+    /* ========================================
+       IDEA CATEGORIES
+    ======================================== */
+
+    .idea-section {
+      padding: 5.5rem 0;
+      background: #f8f1e9;
+    }
+
+    .idea-heading h2 {
+      margin: 1rem 0 2rem;
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+    }
+
+    .idea-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+
+    .idea-grid article {
+      padding: 2rem;
+      border: 1px solid rgba(189, 100, 113, 0.16);
+      border-radius: 1.2rem;
+      background: rgba(255, 255, 255, 0.75);
+      transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+    }
+
+    .idea-grid article:hover {
+      transform: translateY(-4px);
+      border-color: rgba(189, 100, 113, 0.3);
+      background: #fff;
+    }
+
+    .idea-grid article span {
+      color: var(--rose);
+      font-family: var(--font-ui);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+    }
+
+    .idea-grid h3 {
+      margin: 1rem 0 0.6rem;
+      font-size: 1.3rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+
+    .idea-grid p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 2;
+    }
+
+    /* ========================================
+       SUBMISSION
+    ======================================== */
+
+    .submission-section {
+      padding: 6rem 0;
+      background: #fff;
+    }
+
+    .submission-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: clamp(2rem, 7vw, 6rem);
+      align-items: start;
+    }
+
+    .submission-copy {
+      position: sticky;
+      top: 120px;
+    }
+
+    .submission-copy > p:not(.eyebrow) {
+      color: var(--muted);
+      line-height: 2.1;
+    }
+
+    .submission-copy .small-note {
+      margin-top: 1.5rem;
+      color: #9a8179;
+      font-size: 0.78rem;
+    }
+
+    /* ========================================
+       FORM
+    ======================================== */
+
+    .idea-form {
+      padding: clamp(1.4rem, 4vw, 2.5rem);
+      border: 1px solid var(--line);
+      border-radius: 1.4rem;
+      background: #fffdf9;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .idea-form label {
+      display: block;
+      margin-bottom: 1.25rem;
+      color: var(--ink);
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .idea-form label > span {
+      margin-left: 0.5rem;
+      color: var(--vermilion);
+      font-size: 0.65rem;
+    }
+
+    .idea-form label > small {
+      margin-left: 0.5rem;
+      color: #9b8b84;
+      font-size: 0.65rem;
+      font-weight: 400;
+    }
+
+    .idea-form input,
+    .idea-form textarea,
+    .idea-form select {
+      display: block;
+      width: 100%;
+      margin-top: 0.55rem;
+      padding: 0.85rem 1rem;
+      border: 1px solid rgba(91, 65, 57, 0.2);
+      border-radius: 0.65rem;
+      background: #fff;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      outline: none;
+      transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .idea-form input:focus,
+    .idea-form textarea:focus,
+    .idea-form select:focus {
+      border-color: var(--rose);
+      box-shadow: 0 0 0 3px rgba(189, 100, 113, 0.1);
+    }
+
+    .idea-form textarea {
+      resize: vertical;
+      line-height: 1.8;
+    }
+
+    .idea-form button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      min-height: 52px;
+      padding: 0 1.5rem;
+      border: 0;
+      background: #493b39;
+      color: #fff;
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .idea-form button:hover {
+      background: var(--vermilion);
+    }
+
+    .idea-form button span {
+      transition: transform 0.2s ease;
+    }
+
+    .idea-form button:hover span {
+      transform: translate(2px, -2px);
+    }
+
+    .form-footnote {
+      margin: 1rem 0 0;
+      color: #958680;
+      font-size: 0.72rem;
+      line-height: 1.8;
+    }
+
+    /* Form status */
+
+    .form-alert {
+      margin: 0 0 1.3rem;
+      padding: 1rem;
+      border-radius: 0.7rem;
+      font-size: 0.82rem;
+      line-height: 1.8;
+    }
+
+    .form-alert.success {
+      background: #edf5ed;
+      color: #3f6747;
+    }
+
+    .form-alert.error {
+      background: #fbefed;
+      color: #9c4b43;
+    }
+
+    /* Spam prevention */
+
+    .honeypot {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    /* ========================================
+       RESPONSIVE
+    ======================================== */
+
+    @media (max-width: 760px) {
+      .activity-page {
+        padding-top: 68px;
+      }
+
+      .activity-hero {
+        min-height: min(760px, calc(100svh - 68px));
+      }
+
+      .activity-hero-picture img {
+        object-position: center 45%;
+      }
+
+      .activity-hero-content,
+      .activity-wrap {
+        width: min(100% - 2.5rem, 1160px);
+      }
+
+      .activity-hero-content {
+        padding: 7rem 0 4.5rem;
+      }
+
+      .activity-hero h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+        line-height: 1.55;
+      }
+
+      .activity-hero-description {
+        max-width: 90%;
+        font-size: 0.85rem;
+      }
+
+      .hero-side-note {
+        right: 0.85rem;
+        font-size: 0.5rem;
+        letter-spacing: 0.18em;
+      }
+
+      .hero-scroll {
+        bottom: 1.3rem;
+        left: 1.25rem;
+        gap: 0.6rem;
+      }
+
+      .hero-scroll span {
+        width: 2rem;
+      }
+
+      .hero-scroll p {
+        font-size: 0.5rem;
+      }
+
+      .activity-intro,
+      .submission-section {
+        padding: 4rem 0;
+      }
+
+      .idea-section {
+        padding: 4rem 0;
+      }
+
+      .idea-grid,
+      .submission-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .submission-copy {
+        position: static;
+      }
+
+      .idea-grid article {
+        padding: 1.5rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .idea-grid article,
+      .idea-form input,
+      .idea-form textarea,
+      .idea-form select,
+      .idea-form button,
+      .idea-form button span {
+        transition: none;
+      }
+    }
+  </style>
+</Layout>

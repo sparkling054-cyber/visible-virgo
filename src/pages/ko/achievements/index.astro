@@ -1,1136 +1,1209 @@
+
 ---
 import Layout from "../../../layouts/Layout.astro";
 ---
 
 <Layout
-  title="錦乃｜ACHIEVEMENTS｜게재・활동 실적"
-  description="지금까지 제작한 작품의 보도 및 활동 기록을 정리한 페이지입니다. 고에도 가와고에의 전통 거리, 에도성 복원 프로젝트, 대규모 무한성 건축 기획 등을 비롯해 일본과 해외의 미디어 및 YouTube에서 소개된 작품과 활동의 발자취를 소개합니다.
-"
+  title="협업·프로젝트·미디어 소개 실적 (ACHIEVEMENTS) | 니시키노 공식 웹사이트"
+  description="작품의 국내외 미디어 소개, 외부 프로젝트 참여, 기업 및 크리에이터와의 협업 실적을 소개합니다. 고에도 가와고에 전통 거리, 에도성 복원 프로젝트, 아마테라스 서버 무한성 건축 기획 등 실제로 진행된 사례를 담았습니다."
 >
+  <main class="achievements-page">
 
-
-<section class="bg-[#faf8f3] min-h-screen">
-
-
-<section class="relative h-[820px] overflow-hidden">
-
-  <picture>
-    <source
-      media="(max-width: 639px)"
-      srcset="/images/achievements-bg-mobile.webp"
-    />
-
-    <img
-      src="/images/achievements-bg.webp"
-      alt="활동 실적"
-      class="achievement-hero-bg absolute inset-0 h-full w-full object-cover select-none pointer-events-none"
-      draggable="false"
-    />
-  </picture>
-
-</section>
+    <!-- HERO -->
+    <section class="achievement-hero">
+      <picture class="achievement-hero-picture">
+        <source
+          media="(max-width: 760px)"
+          srcset="/images/achievements-bg.webp"
+        />
+        <img
+          src="/images/matumae.webp"
+          alt="니시키노의 실적"
+          class="achievement-hero-bg"
+          draggable="false"
+        />
+      </picture>
 
 
 
-  <div class="relative overflow-hidden">
-
-    <!-- Large Washi Background -->
-
-    <img
-      src="/images/washi-bg1.png"
-      alt=""
-      class="absolute inset-0 h-full w-full object-cover pointer-events-none select-none"
-      draggable="false"
-    />
-
-
-
-    <section
-      class="
-        relative
-        overflow-hidden
-        py-14
-        sm:py-16
-        lg:py-20
-      "
-    >
-
-      <div
-        class="
-          relative
-          mx-auto
-          max-w-7xl
-          px-5
-          sm:px-8
-          lg:px-10
-        "
-      >
-
-        <p
-          class="
-            text-[10px]
-            tracking-[0.4em]
-            text-rose-500/80
-          "
-        >
+      <div class="achievement-hero-copy">
+        <p class="eyebrow">
           ACHIEVEMENTS
+          <span>— NISHIKINO LAB</span>
         </p>
 
-
-        <h1
-          class="
-            mt-3
-            text-4xl
-            leading-tight
-            text-white
-          "
-          style=""
-        >
-          걸어온 발자취
-        </h1>
-
-
-        <p
-          class="
-            mt-6
-            max-w-3xl
-            text-sm
-            leading-7
-            text-white/90
-          "
-          style=""
-        >
-          제가 제작한 작품들이 일본과 해외의 뉴스 사이트,
-          SNS, YouTube 등을 통해 소개되면서
-          많은 분들에게 제 작품을 알릴 기회가 늘어났습니다.
-
-          <br /><br />
-
-          이 페이지에서는
-          지금까지의 게재 실적과 활동을
-          시간순으로 정리했습니다.
-        </p>
-
+        <span class="hero-caption">
+          FEATURES / PROJECTS / MEDIA
+        </span>
       </div>
 
+      <!-- HOME共通のマイクロテキスト -->
+      <p class="hero-side-note" aria-hidden="true">
+        COLLABORATION · PROJECTS · MEDIA FEATURES
+      </p>
+
+      <div class="hero-scroll" aria-hidden="true">
+       <i></i>
+        <span>PICTURE - 홋카이도 마쓰마에성 혼마루 문과 천수각 - SCROLL TO EXPLORE</span>
+       
+      </div>
     </section>
 
+    <!-- INTRODUCTION -->
+    <section class="achievement-intro">
+      <div class="intro-decoration" aria-hidden="true"></div>
 
+      <div class="section-inner">
+        <p class="section-label">EXTERNAL FEATURES & PROJECTS</p>
 
-    <section
-      class="
-        relative
-        min-h-screen
-        overflow-hidden
-        py-10
-        sm:py-12
-        lg:py-16
-      "
-    >
+        <h2>
+          작품에서 확장되는<br />
+          협업과 프로젝트의 기록.
+        </h2>
 
-      <div
-        class="
-          relative
-          mx-auto
-          max-w-7xl
-          px-5
-          sm:px-8
-          lg:px-10
-        "
-      >
+        <p class="intro-description">
+          제작한 작품이 일본과 해외 뉴스 사이트 및 미디어에 소개되었으며,
+          외부 대규모 건축 기획에도 참여하는 등 다양한 활동을 진행했습니다.
+          <br /><br />
+          이곳에서는 미디어 소개와 외부 프로젝트 참여 등
+          실제로 이루어진 협업과 프로젝트를 소개합니다.
+        </p>
 
-        <div
-          class="
-            grid
-            items-start
-            gap-5
-            md:grid-cols-2
-            xl:grid-cols-3
-            sm:gap-6
-          "
-        >
+        <div class="intro-bottom">
+          <span>EST. NISHIKINO LAB</span>
+          <span>01 — 03</span>
+        </div>
+      </div>
+    </section>
 
+    <!-- ACHIEVEMENT LIST -->
+    <section class="achievement-list">
+      <div class="section-inner">
 
+        <div class="list-heading">
+          <div>
+            <p class="section-label">FEATURES & PROJECTS</p>
+            <h2>협업·미디어 소개·프로젝트 실적</h2>
+          </div>
+          <p class="list-count">03 <span>RECORDS</span></p>
+        </div>
 
-          <article
-            class="
-              overflow-hidden
-              rounded-[1.25rem]
-              border
-              border-white/60
-              bg-white/90
-              backdrop-blur-sm
-              transition
-              duration-500
-              hover:-translate-y-1
-              hover:shadow-xl
-              sm:rounded-[1.5rem]
-            "
-          >
+        <div class="achievement-grid">
 
-            <div class="achievement-media">
+          <!-- 01 KAWAGOE -->
+          <article class="achievement-card">
 
+            <div class="achievement-media achievement-media-x">
               <blockquote class="twitter-tweet">
                 <a href="https://x.com/nishikinolab/status/1904832266984976533"></a>
               </blockquote>
-
             </div>
 
+            <div class="card-content">
 
-            <div class="p-5 sm:p-6">
+              <div class="card-meta">
+                <time datetime="2025-04-11">2025.04.11</time>
+                <span>MEDIA FEATURE</span>
+              </div>
 
-              <p
-                class="
-                  text-[10px]
-                  tracking-[0.3em]
-                  text-neutral-500
-                "
-                style=""
-              >
-                2025 / 04 / 11
+              <h3>
+                고에도 가와고에 이치반가이<br />
+                전통 창고 거리
+              </h3>
+
+              <p class="card-lead">
+                국내외 미디어에 소개된 작품
               </p>
 
+              <div class="card-divider"></div>
 
-              <h2
-                class="
-                  mt-2
-                  text-xl
-                  leading-tight
-                  text-neutral-900
-                "
-                style=""
-              >
-                고에도 가와고에 이치반가<br />
-                쿠라즈쿠리 거리
-              </h2>
+              <details class="achievement-details">
+                <summary>
+                  <span>자세히 보기</span>
+                  <span class="details-icon">＋</span>
+                </summary>
 
-
-              <p
-                class="
-                  mt-2
-                  text-xs
-                  text-neutral-500
-                "
-              >
-                전 세계에 소개된 첫 번째 작품
-              </p>
-
-
-              <details class="achievement-details mt-5">
-
-                <summary>더 읽기</summary>
-
-                <div
-                  class="
-                    mt-5
-                    text-xs
-                    leading-6
-                    text-neutral-700
-                  "
-                  style=""
-                >
-
-                  사이타마현 가와고에시 사이와이초에 위치한
-                  <strong>
-                    고에도 가와고에 이치반가 상점가 쿠라즈쿠리 거리
-                  </strong>
-                  를 실제 모습을 바탕으로 재현한 작품입니다.
+                <div class="details-content">
+                  사이타마현 가와고에시 사이와이초의
+                  <strong>고에도 가와고에 이치반가이 상점가 전통 창고 거리를</strong>
+                  실제 모습을 바탕으로 재현한 작품입니다.
 
                   <br /><br />
 
-                  메이지 시대부터 이어져 온 거리의 모습과 건축 양식은 물론,
-                  지붕・격자・기와・돌바닥에 이르기까지 세부적인 부분을 제작했으며,
-                  공개한 작품은 일본의 뉴스 사이트
-                  「ねとらぼ」를 비롯해
-                  일본과 해외의 다양한 미디어에 소개되었습니다.
-
+                  메이지 시대부터 이어진 거리와 건축 양식,
+                  지붕, 격자, 기와, 돌길까지 세부적으로 제작했으며,
+                  공개한 작품은 일본 뉴스 사이트
+                  ‘네토라보’를 비롯해
+                  일본과 해외의 여러 미디어에 소개되었습니다.
                 </div>
-
               </details>
 
-
-              <div class="mt-6 flex flex-wrap gap-2">
-
+              <div class="card-links">
                 <a
                   href="https://nlab.itmedia.co.jp/cont/articles/3398021/"
                   target="_blank"
-                  class="
-                    rounded-full
-                    border
-                    border-neutral-300
-                    px-4
-                    py-2
-                    text-xs
-                    text-neutral-800
-                    transition
-                    hover:bg-neutral-900
-                    hover:text-white
-                  "
+                  rel="noopener noreferrer"
                 >
                   뉴스 기사
+                  <span>↗</span>
                 </a>
-
 
                 <a
                   href="https://x.com/nishikinolab/status/1904832266984976533"
                   target="_blank"
-                  class="
-                    rounded-full
-                    border
-                    border-neutral-300
-                    px-4
-                    py-2
-                    text-xs
-                    text-neutral-800
-                    transition
-                    hover:bg-neutral-900
-                    hover:text-white
-                  "
+                  rel="noopener noreferrer"
                 >
                   X 게시물
+                  <span>↗</span>
                 </a>
-
               </div>
 
             </div>
-
           </article>
 
-
-
-          <article
-            class="
-              overflow-hidden
-              rounded-[1.25rem]
-              border
-              border-white/60
-              bg-white/90
-              backdrop-blur-sm
-              transition
-              duration-500
-              hover:-translate-y-1
-              hover:shadow-xl
-              sm:rounded-[1.5rem]
-            "
-          >
+          <!-- 02 EDO CASTLE -->
+          <article class="achievement-card">
 
             <div class="achievement-media">
-
               <iframe
-                class="aspect-video w-full"
                 src="https://www.youtube.com/embed/vALpinxBdxM"
-                title="에도성 복원 프로젝트"
+                title="에도성복원 프로젝트"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen
               ></iframe>
-
             </div>
 
+            <div class="card-content">
 
-            <div class="p-5 sm:p-6">
+              <div class="card-meta">
+                <time datetime="2025-06-24">2025.06.24</time>
+                <span>MEDIA FEATURE</span>
+              </div>
 
-              <p
-                class="
-                  text-[10px]
-                  tracking-[0.3em]
-                  text-neutral-500
-                "
-                style=""
-              >
-                2025 / 06 / 24
-              </p>
-
-
-              <h2
-                class="
-                  mt-2
-                  text-xl
-                  leading-tight
-                  text-neutral-900
-                "
-                style=""
-              >
+              <h3>
                 에도성<br />
                 복원 프로젝트
-              </h2>
+              </h3>
 
-
-              <p
-                class="
-                  mt-2
-                  text-xs
-                  text-neutral-500
-                "
-              >
-                일본과 해외에서 두 번째로 소개된 대형 미디어 게재
+              <p class="card-lead">
+                제작 프로젝트가 국내외 미디어에 소개
               </p>
 
+              <div class="card-divider"></div>
 
-              <details class="achievement-details mt-5">
+              <details class="achievement-details">
+                <summary>
+                  <span>자세히 보기</span>
+                  <span class="details-icon">＋</span>
+                </summary>
 
-                <summary>더 읽기</summary>
-
-                <div
-                  class="
-                    mt-5
-                    text-xs
-                    leading-6
-                    text-neutral-700
-                  "
-                  style=""
-                >
-
-                  도쿄도 지요다구 지요다 일대에 자리했던
+                <div class="details-content">
+                  도쿄도 지요다구 일대에 자리했던
                   <strong>에도성</strong>
-                  을
-                  역사 자료・고지도・옛 사진・발굴 성과・문헌 등을 바탕으로
-                  디지털 공간에 복원하고 있는 장기 프로젝트입니다.
+                  에도성을 역사 자료, 옛 지도와 사진, 발굴 성과 및 문헌을 바탕으로
+                  디지털 공간에서 복원하는 장기 프로젝트입니다.
 
                   <br /><br />
 
-                  제작 범위는 황거 히가시교엔에만 한정되지 않고,
-                  혼마루・니노마루・산노마루・니시노마루・후키아게 정원,
-                  외곽과 성하 마을까지 포함한 광대한 에도성 공간을 대상으로 하고 있습니다.
+                  제작 범위는 고쿄 히가시교엔에만 한정되지 않고,
+                  혼마루, 니노마루, 산노마루, 니시노마루, 후키아게 교엔과
+                  외곽 및 성하 마을까지 포함한 광대한 에도성 공간을 대상으로 합니다.
 
                   <br /><br />
 
                   제작 과정을 소개한 YouTube 영상은
-                  일본의 뉴스 사이트 「ねとらぼ」를 비롯해
-                  일본과 해외의 여러 미디어에 소개되었습니다.
-
+                  일본 뉴스 사이트 ‘네토라보’를 비롯해
+                  국내외 미디어에 소개되었습니다.
                 </div>
-
               </details>
 
-
-              <div class="mt-6 flex flex-wrap gap-2">
-
+              <div class="card-links">
                 <a
                   href="https://nlab.itmedia.co.jp/cont/articles/3431502/"
                   target="_blank"
-                  class="
-                    rounded-full
-                    border
-                    border-neutral-300
-                    px-4
-                    py-2
-                    text-xs
-                    text-neutral-800
-                    transition
-                    hover:bg-neutral-900
-                    hover:text-white
-                  "
+                  rel="noopener noreferrer"
                 >
                   뉴스 기사
+                  <span>↗</span>
                 </a>
-
 
                 <a
                   href="https://www.youtube.com/watch?v=vALpinxBdxM"
                   target="_blank"
-                  class="
-                    rounded-full
-                    border
-                    border-neutral-300
-                    px-4
-                    py-2
-                    text-xs
-                    text-neutral-800
-                    transition
-                    hover:bg-neutral-900
-                    hover:text-white
-                  "
+                  rel="noopener noreferrer"
                 >
                   YouTube
+                  <span>↗</span>
                 </a>
-
               </div>
 
             </div>
-
           </article>
 
-
-          <article
-            class="
-              overflow-hidden
-              rounded-[1.25rem]
-              border
-              border-white/60
-              bg-white/90
-              backdrop-blur-sm
-              transition
-              duration-500
-              hover:-translate-y-1
-              hover:shadow-xl
-              sm:rounded-[1.5rem]
-            "
-          >
+          <!-- 03 INFINITY CASTLE -->
+          <article class="achievement-card">
 
             <div class="achievement-media">
-
               <iframe
-                class="aspect-video w-full"
                 src="https://www.youtube.com/embed/cJjq_H8yJ_8"
                 title="아마테라스 서버 무한성"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen
               ></iframe>
-
             </div>
 
+            <div class="card-content">
 
-            <div class="p-5 sm:p-6">
+              <div class="card-meta">
+                <time datetime="2026-03-31">2026.03.31</time>
+                <span>PROJECT</span>
+              </div>
 
-              <p
-                class="
-                  text-[10px]
-                  tracking-[0.3em]
-                  text-neutral-500
-                "
-                style=""
-              >
-                2026 / 03 / 31
-              </p>
-
-
-              <h2
-                class="
-                  mt-2
-                  text-xl
-                  leading-tight
-                  text-neutral-900
-                "
-                style=""
-              >
+              <h3>
                 아마테라스 서버<br />
-                대규모 건축 기획　무한성
-              </h2>
+                대규모 건축 기획·무한성
+              </h3>
 
-
-              <p
-                class="
-                  mt-2
-                  text-xs
-                  text-neutral-500
-                "
-              >
-                첫 대규모 기획 참여
+              <p class="card-lead">
+                공식 기획 건축 설계 및 제작 참여
               </p>
 
+              <div class="card-divider"></div>
 
-              <details class="achievement-details mt-5">
+              <details class="achievement-details">
+                <summary>
+                  <span>자세히 보기</span>
+                  <span class="details-icon">＋</span>
+                </summary>
 
-                <summary>더 읽기</summary>
-
-                <div
-                  class="
-                    mt-5
-                    text-xs
-                    leading-6
-                    text-neutral-700
-                  "
-                  style=""
-                >
-
+                <div class="details-content">
                   Minecraft 서버
                   <strong>아마테라스 서버</strong>
                   공식 채널에서 진행되는
-                  서바이벌 대규모 건축 기획에 참여하여,
-
-                  인기 작품 「귀멸의 칼날」에 등장하는
+                  서바이벌 대규모 건축 기획에서
+                  인기 작품 ‘귀멸의 칼날’에 등장하는
                   <strong>무한성</strong>
-                  의 건축 설계 및 제작에 참여했습니다.
+                  무한성의 건축 설계와 제작에 참여했습니다.
 
                   <br /><br />
 
-                  『귀멸의 칼날』에 등장하는 무한성은
-                  공간이 상하좌우로 끊임없이 이어지는 독창적인 구조가 특징인
-                  작품 속 주요 무대입니다.
+                  ‘귀멸의 칼날’에 등장하는 무한성은
+                  공간이 상하좌우로 이어지는 독창적인 구조가 특징인 거대한 무대입니다.
 
                   <br /><br />
 
-                  원작의 박력 있는 모습을 재현하여 제작을 완료한 무한성은
-                  아마테라스 서버 공식 YouTube 채널의
+                  원작의 박진감을 재현해 완성한 무한성은
+                  아마테라스 서버 공식 YouTube 영상에서
                   서바이벌 대규모 건축 기획 영상 중 하나로 공개되었습니다.
-
-                  <br /><br />
-
                 </div>
-
               </details>
 
-
-              <div class="mt-6 flex flex-wrap gap-2">
-
+              <div class="card-links">
                 <a
                   href="https://www.youtube.com/watch?v=cJjq_H8yJ_8"
                   target="_blank"
-                  class="
-                    rounded-full
-                    border
-                    border-neutral-300
-                    px-4
-                    py-2
-                    text-xs
-                    text-neutral-800
-                    transition
-                    hover:bg-neutral-900
-                    hover:text-white
-                  "
+                  rel="noopener noreferrer"
                 >
                   영상
+                  <span>↗</span>
                 </a>
-
 
                 <a
                   href="https://www.youtube.com/@AMATERAS_SMP"
                   target="_blank"
-                  class="
-                    rounded-full
-                    border
-                    border-neutral-300
-                    px-4
-                    py-2
-                    text-xs
-                    text-neutral-800
-                    transition
-                    hover:bg-neutral-900
-                    hover:text-white
-                  "
+                  rel="noopener noreferrer"
                 >
-                  아마테라스 서버 공식 채널
+                  공식 채널
+                  <span>↗</span>
                 </a>
-
               </div>
 
             </div>
-
           </article>
 
-
         </div>
-
       </div>
-
     </section>
 
+    <!-- NEXT CHAPTER -->
+    <section class="next-chapter">
+      <div class="next-chapter-inner">
 
-    <section
-      class="
-        relative
-        mx-auto
-        max-w-7xl
-        px-5
-        py-14
-        sm:px-8
-        sm:py-16
-        lg:px-10
-        lg:py-20
-      "
-    >
+        <p class="section-label">NEXT CHAPTER</p>
 
-      <div
-        class="
-          rounded-[1.5rem]
-          border
-          border-white/60
-          bg-white/85
-          p-7
-          text-center
-          backdrop-blur-sm
-          sm:rounded-[2rem]
-          sm:p-10
-        "
-      >
-
-        <p
-          class="
-            text-[10px]
-            tracking-[0.3em]
-            text-neutral-500
-          "
-          style=""
-        >
-          NEXT CHAPTER
-        </p>
-
-
-        <h2
-          class="
-            mt-3
-            text-2xl
-            text-neutral-900
-          "
-          style=""
-        >
-          앞으로도 계속 걸어가겠습니다.
+        <h2>
+          앞으로도 새로운 풍경을.
         </h2>
 
-
-        <p
-          class="
-            mx-auto
-            mt-5
-            max-w-3xl
-            text-sm
-            leading-7
-            text-neutral-700
-          "
-          style=""
-        >
-          성곽・역사적 건축물・거리 풍경의 재현을 중심으로,
-          앞으로도 새로운 작품을 제작하고 다양한 활동을 이어가겠습니다.
+        <p>
+          성곽, 역사 건축, 거리 재현을 중심으로
+          앞으로도 새로운 작품을 제작하고 콘텐츠를 계속 선보이겠습니다.
+          <br />
+          다양한 기획과 프로젝트를 통해 새로운 표현에 도전하겠습니다.
         </p>
 
-      </div>
+        <a href="/ko/works/" class="next-link">
+          작품 보기
+          <span>↗</span>
+        </a>
 
+      </div>
     </section>
 
-  </div>
-
-</section>
-
-
-<script
-  async
-  src="https://platform.twitter.com/widgets.js"
-  charset="utf-8"
-></script>
-
-
-<style>
-
-.achievement-media iframe {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
-  object-fit: cover;
-}
-
-.achievement-media:has(.twitter-tweet) {
-  aspect-ratio: auto;
-  overflow: visible;
-  background: #fff;
-}
-
-.achievement-media .twitter-tweet {
-  margin: 0 auto !important;
-}
-
-
-:global(html) {
-  color-scheme: light;
-}
-
-:global(body) {
-  color-scheme: light;
-  -webkit-text-size-adjust: 100%;
-}
-
-
-
-section.bg-\[\#faf8f3\] {
-  color-scheme: light;
-}
-
-
-
-/* ACHIEVEMENTS */
-
-section.relative.overflow-hidden.py-14 p.text-rose-500\/80 {
-  color: rgba(244, 63, 94, 0.8) !important;
-  -webkit-text-fill-color: rgba(244, 63, 94, 0.8);
-}
-
-
-/* 걸어온 발자취 */
-
-section.relative.overflow-hidden.py-14 h1 {
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff;
-}
-
-
-/* Introduction body */
-
-section.relative.overflow-hidden.py-14 > div > p {
-  color: rgba(255, 255, 255, 0.9) !important;
-  -webkit-text-fill-color: rgba(255, 255, 255, 0.9);
-}
-
-
-
-article {
-  color-scheme: light;
-
-  background-color: rgba(255, 255, 255, 0.9) !important;
-
-  border-color: rgba(255, 255, 255, 0.6) !important;
-
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  }
-
-
-
-.achievement-media {
-  color-scheme: light;
-
-  background-color: #ffffff;
-
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-}
-
-
-/* YouTube */
-
-.achievement-media iframe {
-  background-color: #ffffff;
-}
-
-
-/* X */
-
-.achievement-media:has(.twitter-tweet) {
-  background-color: #ffffff !important;
-}
-
-
-
-article p.text-neutral-500 {
-  color: #737373 !important;
-  -webkit-text-fill-color: #737373;
-}
-
-
-
-article h2 {
-  color: #171717 !important;
-  -webkit-text-fill-color: #171717;
-}
-
-
-
-article > div > p.text-xs {
-  color: #737373 !important;
-  -webkit-text-fill-color: #737373;
-}
-
-
-
-.achievement-details {
-  color-scheme: light;
-
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-}
-
-
-/* 더 읽기 */
-
-.achievement-details summary {
-  color: #171717 !important;
-  -webkit-text-fill-color: #171717;
-
-  cursor: pointer;
-}
-
-
-/* 상세 본문 */
-
-.achievement-details > div {
-  color: #404040 !important;
-  -webkit-text-fill-color: #404040;
-}
-
-
-/* strong */
-
-.achievement-details strong {
-  color: #171717 !important;
-  -webkit-text-fill-color: #171717;
-}
-
-
-
-article a {
-  color: #171717 !important;
-  -webkit-text-fill-color: #171717;
-
-  border-color: #d4d4d4 !important;
-
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-}
-
-
-/* Button hover */
-
-article a:hover {
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff;
-
-  background-color: #171717 !important;
-}
-
-
-
-section.relative.mx-auto.max-w-7xl > div {
-  color-scheme: light;
-
-  background-color: rgba(255, 255, 255, 0.85) !important;
-
-  border-color: rgba(255, 255, 255, 0.6) !important;
-
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-}
-
-
-/* NEXT CHAPTER */
-
-section.relative.mx-auto.max-w-7xl > div p.text-neutral-500 {
-  color: #737373 !important;
-  -webkit-text-fill-color: #737373;
-}
-
-
-/* Bottom heading */
-
-section.relative.mx-auto.max-w-7xl > div h2 {
-  color: #171717 !important;
-  -webkit-text-fill-color: #171717;
-}
-
-
-/* Bottom text */
-
-section.relative.mx-auto.max-w-7xl > div p.text-neutral-700 {
-  color: #404040 !important;
-  -webkit-text-fill-color: #404040;
-}
-
-
-
-@media (max-width: 639px) {
-
-
-  section.relative.overflow-hidden.py-14 p.text-rose-500\/80 {
-    color: rgba(244, 63, 94, 0.8) !important;
-    -webkit-text-fill-color: rgba(244, 63, 94, 0.8);
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  section.relative.overflow-hidden.py-14 h1 {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  section.relative.overflow-hidden.py-14 > div > p {
-    color: rgba(255, 255, 255, 0.9) !important;
-    -webkit-text-fill-color: rgba(255, 255, 255, 0.9);
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-
-  article {
-    background-color: rgba(255, 255, 255, 0.9) !important;
-
-    border-color: rgba(255, 255, 255, 0.6) !important;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  .achievement-media {
-    background-color: #ffffff !important;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  .achievement-media iframe {
-    background-color: #ffffff !important;
-  }
-
-
-  .achievement-media:has(.twitter-tweet) {
-    background-color: #ffffff !important;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-
-  article p.text-neutral-500 {
-    color: #737373 !important;
-    -webkit-text-fill-color: #737373;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-
-  article h2 {
-    color: #171717 !important;
-    -webkit-text-fill-color: #171717;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-
-  article > div > p.text-xs {
-    color: #737373 !important;
-    -webkit-text-fill-color: #737373;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-
-  .achievement-details {
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  /* 더 읽기 */
-
-  .achievement-details summary {
-    color: #171717 !important;
-    -webkit-text-fill-color: #171717;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  /* 상세 본문 */
-
-  .achievement-details > div {
-    color: #404040 !important;
-    -webkit-text-fill-color: #404040;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  /* strong */
-
-  .achievement-details strong {
-    color: #171717 !important;
-    -webkit-text-fill-color: #171717;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-
-  article a {
-    color: #171717 !important;
-    -webkit-text-fill-color: #171717;
-
-    border-color: #d4d4d4 !important;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  article a:hover {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff;
-
-    background-color: #171717 !important;
-  }
-
-
-
-  section.relative.mx-auto.max-w-7xl > div {
-    background-color: rgba(255, 255, 255, 0.85) !important;
-
-    border-color: rgba(255, 255, 255, 0.6) !important;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  /* NEXT CHAPTER */
-
-  section.relative.mx-auto.max-w-7xl > div p.text-neutral-500 {
-    color: #737373 !important;
-    -webkit-text-fill-color: #737373;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  /* Bottom heading */
-
-  section.relative.mx-auto.max-w-7xl > div h2 {
-    color: #171717 !important;
-    -webkit-text-fill-color: #171717;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-
-  /* Bottom text */
-
-  section.relative.mx-auto.max-w-7xl > div p.text-neutral-700 {
-    color: #404040 !important;
-    -webkit-text-fill-color: #404040;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-}
-
-
-
-.achievement-media iframe {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
-  object-fit: cover;
-}
-
-
-.achievement-media:has(.twitter-tweet) {
-  aspect-ratio: auto;
-  overflow: visible;
-  background: #fff;
-}
-
-
-.achievement-media .twitter-tweet {
-  margin: 0 auto !important;
-}
-
-</style>
-
-
+  </main>
+
+  <script
+    async
+    src="https://platform.twitter.com/widgets.js"
+    charset="utf-8"
+  ></script>
+
+  <style>
+    /* =========================================
+       ACHIEVEMENTS — EDITORIAL DESIGN
+    ========================================= */
+
+    .achievements-page {
+      --ink: #39302e;
+      --ink-soft: #756966;
+      --rose: #bd7180;
+      --rose-dark: #9d5968;
+      --line: rgba(83, 62, 56, .13);
+      --paper: #fffdf9;
+      --paper-deep: #faf5ef;
+
+      background: var(--paper);
+      color: var(--ink);
+      overflow: hidden;
+    }
+
+    .achievements-page *,
+    .achievements-page *::before,
+    .achievements-page *::after {
+      box-sizing: border-box;
+    }
+
+    .achievements-page img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .achievements-page a {
+      text-decoration: none;
+    }
+
+    .achievements-page .section-inner {
+      width: min(1120px, calc(100% - 64px));
+      margin-inline: auto;
+    }
+
+    /* =========================================
+       HERO — HOME COMMON SIZE
+    ========================================= */
+
+    .achievement-hero {
+      position: relative;
+      min-height: clamp(590px, calc(100svh - 82px), 850px);
+      overflow: hidden;
+      isolation: isolate;
+      color: #fff;
+      background: #4a3a36;
+    }
+
+    .achievement-hero-picture {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      display: block;
+    }
+
+    .achievement-hero-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+    }
+
+    .achievement-hero-shade {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(35, 27, 25, .54) 0%,
+          rgba(35, 27, 25, .24) 48%,
+          rgba(35, 27, 25, .03) 100%
+        ),
+        linear-gradient(
+          0deg,
+          rgba(35, 27, 25, .23),
+          transparent 48%
+        );
+      pointer-events: none;
+    }
+
+    .achievement-hero-copy {
+      position: absolute;
+      top: 50%;
+      left: max(8vw, calc((100vw - 1120px) / 2));
+      width: min(760px, 84%);
+      transform: translateY(-43%);
+      color: #fff;
+    }
+
+    .achievement-hero-copy .eyebrow {
+      margin: 0 0 28px;
+      color: #f4d7d9;
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .32em;
+    }
+
+    .achievement-hero-copy .eyebrow span {
+      margin-left: 12px;
+      color: rgba(255, 255, 255, .8);
+    }
+
+    .achievement-hero-copy h1 {
+      margin: 0;
+      color: #fff;
+      font-family: var(--font-heading), "モトヤアポロ", serif;
+      font-size: clamp(42px, 6.3vw, 82px);
+      font-weight: 500;
+      line-height: 1.35;
+      letter-spacing: .07em;
+      text-shadow: 0 3px 25px rgba(0, 0, 0, .17);
+    }
+
+    .achievement-hero-copy .hero-caption {
+      display: block;
+      margin-top: 28px;
+      color: rgba(255, 255, 255, .85);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 9px;
+      letter-spacing: .32em;
+    }
+
+    /* HOME共通：右端の縦組みマイクロテキスト */
+
+    .hero-side-note {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      right: 2rem;
+      margin: 0;
+      color: rgba(255, 255, 255, .72);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: .58rem;
+      font-weight: 400;
+      letter-spacing: .24em;
+      line-height: 1.8;
+      writing-mode: vertical-rl;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    /* HOME共通：左下の横組みマイクロテキスト */
+
+    .hero-scroll {
+      position: absolute;
+      z-index: 2;
+      bottom: 1.7rem;
+      left: max(1.5rem, calc((100vw - 1240px) / 2));
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      margin: 0;
+      color: rgba(255, 255, 255, .8);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: .58rem;
+      font-weight: 400;
+      letter-spacing: .18em;
+      pointer-events: none;
+    }
+
+    .hero-scroll i {
+      display: block;
+      width: 2.7rem;
+      height: 1px;
+      background: rgba(255, 255, 255, .75);
+    }
+
+    /* =========================================
+       INTRODUCTION
+    ========================================= */
+
+    .achievement-intro {
+      position: relative;
+      padding: 120px 0 105px;
+      overflow: hidden;
+      background:
+        radial-gradient(
+          ellipse at 9% 12%,
+          rgba(239, 210, 216, .27),
+          transparent 34rem
+        ),
+        radial-gradient(
+          ellipse at 90% 85%,
+          rgba(239, 224, 195, .3),
+          transparent 30rem
+        ),
+        var(--paper);
+    }
+
+    .achievement-intro::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(189, 113, 128, .35),
+        transparent
+      );
+      content: "";
+    }
+
+    .intro-decoration {
+      position: absolute;
+      top: 50%;
+      right: -100px;
+      width: 420px;
+      height: 420px;
+      border: 1px solid rgba(189, 113, 128, .12);
+      border-radius: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    .intro-decoration::before,
+    .intro-decoration::after {
+      position: absolute;
+      inset: 35px;
+      border: 1px solid rgba(189, 113, 128, .09);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .intro-decoration::after {
+      inset: 75px;
+    }
+
+    .achievement-intro .section-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-label {
+      margin: 0;
+      color: var(--rose);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .34em;
+    }
+
+    .achievement-intro h2 {
+      margin: 28px 0 0;
+      color: var(--ink);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
+      font-size: clamp(30px, 4.5vw, 49px);
+      font-weight: 500;
+      line-height: 1.7;
+      letter-spacing: .07em;
+    }
+
+    .intro-description {
+      max-width: 650px;
+      margin: 30px 0 0;
+      color: var(--ink-soft);
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
+      font-size: 14px;
+      line-height: 2.25;
+      letter-spacing: .035em;
+    }
+
+    .intro-bottom {
+      display: flex;
+      justify-content: space-between;
+      max-width: 650px;
+      margin-top: 55px;
+      padding-top: 17px;
+      border-top: 1px solid var(--line);
+      color: #a89a95;
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 9px;
+      letter-spacing: .2em;
+    }
+
+    /* =========================================
+       ACHIEVEMENT LIST
+    ========================================= */
+
+    .achievement-list {
+      padding: 100px 0 130px;
+      background:
+        radial-gradient(
+          ellipse at 10% 0%,
+          rgba(239, 210, 216, .15),
+          transparent 34rem
+        ),
+        #faf7f2;
+    }
+
+    .list-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 48px;
+    }
+
+    .list-heading h2 {
+      margin: 15px 0 0;
+      color: var(--ink);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
+      font-size: clamp(26px, 3.5vw, 38px);
+      font-weight: 500;
+      letter-spacing: .06em;
+    }
+
+    .list-count {
+      margin: 0 0 3px;
+      color: var(--rose);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 28px;
+      letter-spacing: .04em;
+    }
+
+    .list-count span {
+      margin-left: 5px;
+      color: #a89a95;
+      font-size: 9px;
+      letter-spacing: .18em;
+    }
+
+    .achievement-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 24px;
+    }
+
+    .achievement-card {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid rgba(83, 62, 56, .1);
+      border-radius: 17px;
+      background: rgba(255, 255, 255, .94);
+      box-shadow: 0 12px 34px rgba(83, 62, 56, .055);
+      transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+    }
+
+    .achievement-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 45px rgba(83, 62, 56, .1);
+    }
+
+    /* =========================================
+       MEDIA
+    ========================================= */
+
+    .achievement-media {
+      position: relative;
+      width: 100%;
+      min-height: 190px;
+      overflow: hidden;
+      background: #f3efeb;
+      aspect-ratio: 16 / 9;
+    }
+
+    .achievement-media iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 190px;
+      border: 0;
+      aspect-ratio: 16 / 9;
+    }
+
+    .achievement-media-x {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+      padding: 12px;
+      background: #fff;
+      aspect-ratio: auto;
+    }
+
+    .achievement-media .twitter-tweet {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 auto !important;
+    }
+
+    /* =========================================
+       CARD CONTENT
+    ========================================= */
+
+    .card-content {
+      padding: 25px 23px 27px;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-meta time {
+      color: var(--rose);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .13em;
+    }
+
+    .card-meta span {
+      color: #a69a95;
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 8px;
+      letter-spacing: .17em;
+    }
+
+    .achievement-card h3 {
+      margin: 19px 0 0;
+      color: var(--ink);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.7;
+      letter-spacing: .035em;
+    }
+
+    .card-lead {
+      margin: 10px 0 0;
+      color: #8b7e79;
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .card-divider {
+      width: 100%;
+      height: 1px;
+      margin: 22px 0;
+      background: var(--line);
+    }
+
+    /* =========================================
+       DETAILS
+    ========================================= */
+
+    .achievement-details {
+      color: var(--ink-soft);
+    }
+
+    .achievement-details summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--rose-dark);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .08em;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .achievement-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .details-icon {
+      display: grid;
+      width: 23px;
+      height: 23px;
+      place-items: center;
+      border: 1px solid rgba(189, 113, 128, .35);
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 400;
+      transition: transform .25s ease;
+    }
+
+    .achievement-details[open] .details-icon {
+      transform: rotate(45deg);
+    }
+
+    .details-content {
+      padding-top: 17px;
+      color: #756966;
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
+      font-size: 11px;
+      line-height: 2.1;
+      letter-spacing: .015em;
+      animation: detailFade .25s ease;
+    }
+
+    .details-content strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    @keyframes detailFade {
+      from {
+        opacity: 0;
+        transform: translateY(-5px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* =========================================
+       LINKS
+    ========================================= */
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 26px;
+    }
+
+    .card-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 8px 13px;
+      border: 1px solid rgba(189, 113, 128, .38);
+      border-radius: 999px;
+      color: var(--rose-dark);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .025em;
+      transition:
+        color .25s ease,
+        background .25s ease,
+        border-color .25s ease;
+    }
+
+    .card-links a span {
+      font-size: 11px;
+    }
+
+    .card-links a:hover {
+      border-color: var(--rose-dark);
+      background: var(--rose-dark);
+      color: #fff;
+    }
+
+    /* =========================================
+       NEXT CHAPTER
+    ========================================= */
+
+    .next-chapter {
+      position: relative;
+      padding: 115px 24px 125px;
+      overflow: hidden;
+      background:
+        radial-gradient(
+          ellipse at 50% 100%,
+          rgba(239, 210, 216, .25),
+          transparent 65%
+        ),
+        var(--paper);
+    }
+
+    .next-chapter-inner {
+      width: min(760px, 100%);
+      margin-inline: auto;
+      padding: 65px 50px;
+      border: 1px solid rgba(83, 62, 56, .1);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .8);
+      box-shadow: 0 15px 45px rgba(83, 62, 56, .055);
+      text-align: center;
+    }
+
+    .next-chapter h2 {
+      margin: 22px 0 0;
+      color: var(--ink);
+      font-family: var(--font-heading), "モトヤアポロ", serif;
+      font-size: clamp(24px, 3.5vw, 36px);
+      font-weight: 500;
+      line-height: 1.8;
+      letter-spacing: .05em;
+    }
+
+    .next-chapter-inner > p:not(.section-label) {
+      margin: 22px 0 0;
+      color: var(--ink-soft);
+      font-family: var(--font-body), "さわらびゴシック", sans-serif;
+      font-size: 13px;
+      line-height: 2.2;
+    }
+
+    .next-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      min-width: 180px;
+      margin-top: 35px;
+      padding: 14px 22px;
+      border: 1px solid rgba(189, 113, 128, .5);
+      border-radius: 999px;
+      color: var(--rose-dark);
+      font-family: var(--font-ui), "LINE Seed JP", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      transition:
+        color .25s ease,
+        background .25s ease;
+    }
+
+    .next-link span {
+      font-size: 13px;
+    }
+
+    .next-link:hover {
+      background: var(--rose-dark);
+      color: #fff;
+    }
+
+    /* =========================================
+       TABLET
+    ========================================= */
+
+    @media (max-width: 1000px) {
+      .achievement-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .achievement-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: calc(50% - 10px);
+      }
+
+      .achievement-list {
+        padding: 85px 0 100px;
+      }
+    }
+
+    /* =========================================
+       MOBILE
+    ========================================= */
+
+    @media (max-width: 760px) {
+      .achievement-hero {
+        min-height: min(760px, calc(100svh - 68px));
+      }
+
+      .achievement-hero-bg {
+        object-position: center 45%;
+      }
+
+      .achievement-hero-copy {
+        left: 25px;
+        right: 48px;
+        width: auto;
+      }
+
+      .achievement-hero-copy .eyebrow {
+        margin-bottom: 22px;
+        font-size: 9px;
+        letter-spacing: .2em;
+      }
+
+      .achievement-hero-copy .eyebrow span {
+        margin-left: 6px;
+      }
+
+      .achievement-hero-copy h1 {
+        font-size: clamp(36px, 10vw, 53px);
+        line-height: 1.5;
+      }
+
+      .achievement-hero-copy .hero-caption {
+        margin-top: 22px;
+        font-size: 8px;
+        letter-spacing: .22em;
+      }
+
+      .hero-side-note {
+        right: 1rem;
+        font-size: .5rem;
+        letter-spacing: .18em;
+      }
+
+      .hero-scroll {
+        bottom: 1.3rem;
+        left: 1.25rem;
+        font-size: .52rem;
+      }
+
+      .hero-scroll i {
+        width: 2rem;
+      }
+
+      .achievement-intro {
+        padding: 78px 0 70px;
+      }
+
+      .achievement-intro h2 {
+        margin-top: 22px;
+        font-size: 29px;
+        line-height: 1.8;
+      }
+
+      .intro-description {
+        margin-top: 22px;
+        font-size: 12px;
+        line-height: 2.15;
+      }
+
+      .intro-bottom {
+        margin-top: 38px;
+        font-size: 8px;
+      }
+
+      .intro-decoration {
+        right: -250px;
+        width: 340px;
+        height: 340px;
+      }
+
+      .achievement-list {
+        padding: 70px 0 80px;
+      }
+
+      .list-heading {
+        margin-bottom: 30px;
+      }
+
+      .list-heading h2 {
+        margin-top: 12px;
+        font-size: 27px;
+      }
+
+      .list-count {
+        font-size: 22px;
+      }
+
+      .list-count span {
+        font-size: 8px;
+      }
+
+      .achievement-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+      }
+
+      .achievement-card:last-child:nth-child(odd) {
+        grid-column: auto;
+        width: 100%;
+      }
+
+      .achievement-card {
+        border-radius: 15px;
+      }
+
+      .achievement-media {
+        min-height: 0;
+      }
+
+      .achievement-media iframe {
+        min-height: 0;
+      }
+
+      .achievement-media-x {
+        min-height: 280px;
+        padding: 8px;
+      }
+
+      .card-content {
+        padding: 20px 19px 23px;
+      }
+
+      .achievement-card h3 {
+        margin-top: 16px;
+        font-size: 17px;
+      }
+
+      .card-lead {
+        font-size: 10px;
+      }
+
+      .card-divider {
+        margin: 18px 0;
+      }
+
+      .details-content {
+        font-size: 11px;
+      }
+
+      .card-links {
+        margin-top: 22px;
+      }
+
+      .next-chapter {
+        padding: 75px 21px 85px;
+      }
+
+      .next-chapter-inner {
+        padding: 42px 20px;
+        border-radius: 17px;
+      }
+
+      .next-chapter h2 {
+        font-size: 25px;
+      }
+
+      .next-chapter-inner > p:not(.section-label) {
+        font-size: 11px;
+      }
+
+      .next-link {
+        min-width: 165px;
+        margin-top: 28px;
+      }
+    }
+
+    /* =========================================
+       REDUCED MOTION
+    ========================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+      .achievements-page *,
+      .achievements-page *::before,
+      .achievements-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
 </Layout>

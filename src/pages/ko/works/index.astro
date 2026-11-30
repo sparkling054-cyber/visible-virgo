@@ -390,354 +390,103 @@ const works = [
 ---
 
 <Layout
-  title="WORKS｜작품 목록｜일본 문화・역사・성곽 크리에이터 錦乃니시키노"
-  description="錦乃니시키노가 제작한 작품 목록입니다. 에도성이나 구마모토성 등의 일본풍 성곽 복원・재현부터 성곽 마을, 무가 저택, 신사・사찰, 정원, 일본풍 거리와 같은 일본풍 건축, 현대 건축, 판타지, 캐릭터 조형까지 다양한 작품을 소개합니다."
+  title="마인크래프트 작품 목록 (WORKS) | 니시키노 공식 웹사이트"
+  description="니시키노의 작품 목록입니다. 에도성과 구마모토성 등 일본 성곽과 전통 건축, 성하 마을, 무가 저택, 신사와 사찰, 정원, 거리 풍경부터 현대·판타지·캐릭터 조형까지 다양한 작품을 소개합니다."
 >
+  <main class="works-page">
+    <section class="works-hero">
+      <picture>
+        <source
+          media="(max-width: 639px)"
+          srcset="/images/works-bg-mobile.webp"
+        />
+        <img
+          src="/images/works-bg.webp"
+          alt="작품 소개"
+          class="works-bg"
+          draggable="false"
+        />
+      </picture>
 
-<section class="bg-[#faf8f3] min-h-screen">
+      <div class="works-hero-copy">
+        <p>WORKS <span>— NISHIKINO LAB</span></p>
+        <span class="works-hero-note">CREATIONS & WORLDS</span>
+      </div>
 
+      <p class="works-side-note">JAPAN · ARCHITECTURE · DIGITAL CREATION</p>
 
-  <section class="relative h-[820px] overflow-hidden">
+      <a class="works-scroll" href="#works-collection" aria-label="작품 목록으로 이동">
+        <span></span>
+        PICTURE - 에도성 혼마루 서쪽 하스이케 해자 - SCROLL TO EXPLORE
+      </a>
+    </section>
 
-    <picture>
-
-      <!-- Smartphone -->
-      <source
-        media="(max-width: 639px)"
-        srcset="/images/works-bg-mobile.webp"
-      />
-
-      <!-- PC -->
+    <section class="works-content">
       <img
-        src="/images/works-bg.webp"
-        alt="작품 소개"
-        class="works-bg absolute inset-0 h-full w-full object-cover select-none pointer-events-none"
+        src="/images/washi-bg1.png"
+        alt=""
+        class="works-washi-bg"
         draggable="false"
       />
+      <div class="works-content-overlay"></div>
 
-    </picture>
-
-  </section>
-
-
-
-  <section class="relative overflow-hidden">
-
-    <img
-      src="/images/washi-bg1.png"
-      alt=""
-      class="absolute inset-0 h-full w-full object-cover pointer-events-none select-none"
-      draggable="false"
-    />
-
-    <div class="absolute inset-0 bg-white/25"></div>
-
-
-    <section class="relative overflow-hidden py-20">
-
-      <div
-        class="mx-auto max-w-6xl rounded-3xl
-               border border-white/40
-               bg-white/10
-               backdrop-blur-xl
-               shadow-2xl
-               px-12 py-16"
-      >
-
-        <p
-          class="tracking-[0.45em] text-sm text-white"
-          style=""
-        >
-          WORKS
-        </p>
-
-        <h1
-          class="mt-5 text-3xl md:text-5xl text-white"
-          style=""
-        >
-          작품 소개
-        </h1>
-
-        <p
-          class="mt-10 max-w-3xl text-lg leading-10 text-white"
-          style=""
-        >
-          제가 제작한 작품들을 모아 소개하는 페이지입니다. 일본의 성곽과 일본풍 건축,
-          일본풍 거리, 신사, 정원 등 실제 건축물과 역사적 고증을 바탕으로 재현・복원한 풍경부터
-          탈것, 판타지, 캐릭터 조형에 이르기까지 다양한 작품을 만나보실 수 있습니다.
-          <br />
-          부디 마음에 드는 작품을 찾아보세요.
-        </p>
-
-      </div>
-
-    </section>
-
-
-    <section
-      class="relative min-h-screen overflow-hidden py-32"
-    >
-
-      <div
-        class="relative mx-auto max-w-[1800px] px-8"
-      >
-
-        <div class="works-grid">
-
-          {
-            works.map((work) => (
-
-              <a
-                href={work.link}
-                class="works-card"
-              >
-
-                <div class="works-image-wrap">
-
-                  <img
-                    src={work.image}
-                    alt={work.title}
-                    loading="lazy"
-                    class="works-image"
-                  />
-
-                </div>
-
-
-                <div class="works-body">
-
-                  <p class="works-category">
-                    {work.category}
-                  </p>
-
-
-                  <h2
-                    class="works-title"
-                    style=""
-                  >
-                    {work.title}
-                  </h2>
-
-                </div>
-
-              </a>
-
-            ))
-          }
-
+      <section class="works-intro">
+        <div class="works-intro-inner">
+          <p class="works-eyebrow">WORKS</p>
+          <h2>작품 소개</h2>
+          <p class="works-description">
+            제작한 작품을 모아 소개하는 페이지입니다. 일본의 성곽과 전통 건축,
+            실제 건축물과 역사적 고증을 바탕으로 재현한 거리, 신사, 정원 등의 풍경부터
+            판타지 세계와 캐릭터 조형까지 폭넓게 수록했습니다.
+            <br />
+            마음에 드는 작품을 찾아보세요.
+          </p>
         </div>
+      </section>
 
-      </div>
+      <section
+        id="works-collection"
+        class="works-collection"
+      >
+        <div class="works-collection-inner">
+          <div class="works-grid">
+            {
+              works.map((work) => (
+                <a
+                  href={work.link}
+                  class="works-card"
+                  target={work.link.startsWith("http") ? "_blank" : undefined}
+                  rel={work.link.startsWith("http") ? "noopener noreferrer" : undefined}
+                >
+                  <div class="works-image-wrap">
+                    <img
+                      src={work.image}
+                      alt={work.title}
+                      loading="lazy"
+                      class="works-image"
+                    />
+                  </div>
 
+                  <div class="works-body">
+                    {work.category && (
+                      <p class="works-category">{work.category}</p>
+                    )}
+                    <h2 class="works-title">{work.title}</h2>
+                  </div>
+                </a>
+              ))
+            }
+          </div>
+        </div>
+      </section>
     </section>
-
-  </section>
-
-</section>
-
+  </main>
+</Layout>
 
 <style>
-
-
-:global(html) {
-  color-scheme: light;
-}
-
-:global(body) {
-  color-scheme: light;
-
-  -webkit-text-size-adjust: 100%;
-  text-size-adjust: 100%;
-}
-
-
-.works-bg {
-  display: block;
-}
-
-
-
-.works-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 20px;
-  align-items: start;
-}
-
-
-
-.works-card {
-  position: relative;
-  display: block;
-
-  aspect-ratio: 1 / 1;
-
-  overflow: hidden;
-
-  border-radius: 1.35rem;
-
-  border: 1px solid rgba(255, 255, 255, 0.55);
-
-  background: rgba(100, 180, 220, 0.18);
-
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-
-  box-shadow:
-    0 10px 30px rgba(40, 100, 130, 0.12);
-
-  transform-style: preserve-3d;
-
-  transition:
-    transform 0.45s cubic-bezier(.22, 1, .36, 1),
-    box-shadow 0.45s ease;
-}
-
-
-.works-card:hover {
-  transform:
-    translateY(-8px)
-    rotateX(2deg)
-    rotateY(-2deg);
-
-  box-shadow:
-    0 22px 45px rgba(30, 100, 140, 0.22);
-}
-
-
-
-.works-image-wrap {
-  position: absolute;
-  inset: 0;
-
-  width: 100%;
-  height: 100%;
-
-  overflow: hidden;
-}
-
-
-.works-image {
-  display: block;
-
-  width: 100%;
-  height: 100%;
-
-  aspect-ratio: auto;
-
-  object-fit: cover;
-
-  border-radius: 0;
-
-  transition:
-    transform 0.8s cubic-bezier(.22, 1, .36, 1),
-    filter 0.5s ease;
-}
-
-
-.works-card:hover .works-image {
-  transform: scale(1.045);
-}
-
-
-
-.works-body {
-  position: absolute;
-
-  inset: 0;
-
-  z-index: 2;
-
-  display: block;
-
-  padding: 1.2rem;
-
-  pointer-events: none;
-}
-
-
-
-.works-category {
-  position: absolute;
-
-  left: 1.2rem;
-  bottom: 1.05rem;
-
-  margin: 0;
-
-  font-family: var(--font-ui);
-
-  font-size: clamp(0.7rem, 0.9vw, 1rem);
-
-  font-weight: 600;
-
-  letter-spacing: 0.08em;
-
-  line-height: 1.3;
-
-  color: #ffffff;
-
-  text-shadow:
-    0 2px 8px rgba(0, 0, 0, 0.3);
-}
-
-
-.works-title {
-  position: absolute;
-
-  top: 1.1rem;
-  left: 1.1rem;
-
-  margin: 0;
-
-  display: inline-block;
-
-  max-width: calc(100% - 2.2rem);
-
-  padding:
-    0.45rem
-    0.7rem;
-
-  border-radius: 0.65rem;
-
-  background: rgba(255, 255, 255, 0.06);
-
-  border: 1px solid rgba(255, 255, 255, 0.08);
-
-
-  font-family: var(--font-ui) !important;
-
-  font-size: clamp(0.8rem, 1vw, 1.1rem);
-
-  font-weight: 700;
-
-  line-height: 1.25;
-
-  letter-spacing: 0.03em;
-
-  color: #ffffff;
-
-  text-shadow:
-    0 2px 8px rgba(0, 0, 0, 0.22);
-
-  box-sizing: border-box;
-}
-
-
-
-.works-card {
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-}
-
-
-
-@media (max-width: 639px) {
-
   :global(html) {
     color-scheme: light;
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
+    scroll-behavior: smooth;
   }
 
   :global(body) {
@@ -746,148 +495,430 @@ const works = [
     text-size-adjust: 100%;
   }
 
-  .works-category,
+  .works-page {
+    padding-top: 82px;
+    min-height: 100vh;
+    overflow: hidden;
+    color: #342b2a;
+    background: #fffdf9;
+  }
+
+  /* Hero */
+  .works-hero {
+    position: relative;
+    isolation: isolate;
+    height: clamp(590px, calc(100svh - 82px), 850px);
+    min-height: 590px;
+    overflow: hidden;
+    color: #fff;
+    background: #4a3a36;
+  }
+
+  .works-hero picture,
+  .works-bg,
+  .works-hero-shade {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .works-bg {
+    object-fit: cover;
+    object-position: center 48%;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .works-hero-shade {
+    z-index: 1;
+    background:
+      linear-gradient(
+        90deg,
+        rgba(34, 25, 24, 0.55),
+        rgba(34, 25, 24, 0.12) 62%,
+        rgba(34, 25, 24, 0.03)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(30, 24, 22, 0.22),
+        transparent 45%
+      );
+  }
+
+  .works-hero-copy {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: max(7vw, 28px);
+    max-width: 760px;
+    color: #fff;
+    transform: translateY(-43%);
+  }
+
+  .works-hero-copy > p {
+    margin: 0 0 25px;
+    color: #f7d8d7;
+    font-family: var(--font-ui, "LINE Seed JP", sans-serif);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.32em;
+  }
+
+  .works-hero-copy > p span {
+    margin-left: 14px;
+    color: rgba(255, 255, 255, 0.78);
+    letter-spacing: 0.2em;
+  }
+
+  .works-hero-copy h1 {
+    margin: 0;
+    color: #fff;
+    font-family: var(--font-heading, "Klee One", sans-serif);
+    font-size: clamp(2.5rem, 6vw, 5.6rem);
+    font-weight: 500;
+    line-height: 1.32;
+    letter-spacing: 0.06em;
+    text-shadow: 0 3px 24px rgba(0, 0, 0, 0.18);
+  }
+
+  .works-hero-note {
+    display: block;
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.85);
+    font-family: var(--font-ui, "LINE Seed JP", sans-serif);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.34em;
+  }
+
+  /* Hero micro typography */
+  .works-side-note {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    right: 2rem;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-family: var(--font-ui, "LINE Seed JP", sans-serif);
+    font-size: 0.58rem;
+    font-weight: 400;
+    letter-spacing: 0.24em;
+    writing-mode: vertical-rl;
+    transform: translateY(-50%);
+  }
+
+  .works-scroll {
+    position: absolute;
+    z-index: 2;
+    bottom: 1.7rem;
+    left: max(1.5rem, calc((100vw - 1240px) / 2));
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: var(--font-ui, "LINE Seed JP", sans-serif);
+    font-size: 0.58rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-decoration: none;
+  }
+
+  .works-scroll span {
+    display: block;
+    width: 2.7rem;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.8);
+  }
+
+  /* Content */
+  .works-content {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(
+        ellipse at 8% 12%,
+        rgba(244, 223, 225, 0.36),
+        transparent 34rem
+      ),
+      radial-gradient(
+        ellipse at 92% 66%,
+        rgba(242, 226, 195, 0.28),
+        transparent 30rem
+      ),
+      #fffdf9;
+  }
+
+  .works-washi-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.09;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .works-content-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 253, 249, 0.5);
+    pointer-events: none;
+  }
+
+  .works-intro {
+    position: relative;
+    z-index: 1;
+    padding: clamp(54px, 8vw, 100px) 24px 34px;
+  }
+
+  .works-intro-inner {
+    max-width: 920px;
+    margin: 0 auto;
+  }
+
+  .works-eyebrow {
+    margin: 0;
+    color: #bd6471;
+    font-family: var(--font-ui, "LINE Seed JP", sans-serif);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.34em;
+  }
+
+  .works-intro h2 {
+    margin: 20px 0 0;
+    color: #342b2a;
+    font-family: var(--font-heading, "Klee One", sans-serif);
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+  }
+
+  .works-description {
+    max-width: 760px;
+    margin: 22px 0 0;
+    color: #756b68;
+    font-family: var(--font-body, "さわらびゴシック", sans-serif);
+    font-size: 15px;
+    line-height: 2.15;
+  }
+
+  /* Works collection */
+  .works-collection {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    padding: 40px 0 120px;
+    overflow: hidden;
+  }
+
+  .works-collection-inner {
+    position: relative;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-inline: clamp(20px, 5vw, 76px);
+  }
+
+  .works-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+  }
+
+  .works-card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: auto;
+    border: 1px solid rgba(91, 65, 57, 0.1);
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 10px 30px rgba(91, 65, 57, 0.07);
+    text-decoration: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    transform: translateZ(0);
+    transition:
+      transform 0.4s ease,
+      box-shadow 0.4s ease;
+    forced-color-adjust: none;
+    -webkit-forced-color-adjust: none;
+  }
+
+  .works-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 42px rgba(91, 65, 57, 0.13);
+  }
+
+  .works-image-wrap {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  .works-image {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .works-card:hover .works-image {
+    transform: scale(1.045);
+  }
+
+  .works-body {
+    position: relative;
+    display: block;
+    min-height: 104px;
+    padding: 16px 17px 18px;
+    background: #fff;
+    pointer-events: none;
+  }
+
+  .works-category {
+    position: static;
+    margin: 0;
+    color: #bd6471;
+    font-family: var(--font-ui, "LINE Seed JP", sans-serif);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+  }
+
   .works-title {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff;
-
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
+    display: block;
+    max-width: none;
+    margin: 7px 0 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: #342b2a;
+    font-family: var(--font-heading, "Klee One", sans-serif);
+    font-size: clamp(13px, 1.1vw, 16px);
+    font-weight: 600;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+    text-shadow: none;
+    box-sizing: border-box;
   }
 
-  section.relative.overflow-hidden.py-20 p,
-  section.relative.overflow-hidden.py-20 h1 {
-    forced-color-adjust: none;
-    -webkit-forced-color-adjust: none;
-  }
-
-  section.relative.overflow-hidden.py-20 p.text-lg {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff;
-  }
-
-}
-
-</style>
-
-
-<script>
-
-
-  function applyWorksMobileStyle() {
-    const grid = document.querySelector(".works-grid");
-
-    if (!grid) return;
-
-    if (window.innerWidth <= 639) {
-
-      /* 2列 */
-      grid.style.setProperty(
-        "grid-template-columns",
-        "repeat(2, minmax(0, 1fr))",
-        "important"
-      );
-
-      /* スマホ用カード間隔 */
-      grid.style.setProperty(
-        "gap",
-        "16px",
-        "important"
-      );
-
-      const cards = grid.querySelectorAll(".works-card");
-
-      cards.forEach((card) => {
-
-        /* 正方形を維持 */
-        card.style.setProperty(
-          "aspect-ratio",
-          "1 / 1",
-          "important"
-        );
-
-        /* タイトル */
-        const title = card.querySelector(".works-title");
-
-        if (title) {
-          title.style.setProperty(
-            "font-size",
-            "12px",
-            "important"
-          );
-
-          title.style.setProperty(
-            "line-height",
-            "1.35",
-            "important"
-          );
-
-          title.style.setProperty(
-            "top",
-            "0.65rem",
-            "important"
-          );
-
-          title.style.setProperty(
-            "left",
-            "0.65rem",
-            "important"
-          );
-
-          title.style.setProperty(
-            "max-width",
-            "calc(100% - 1.3rem)",
-            "important"
-          );
-
-          title.style.setProperty(
-            "padding",
-            "0.3rem 0.45rem",
-            "important"
-          );
-        }
-
-        /* カテゴリ */
-        const category = card.querySelector(".works-category");
-
-        if (category) {
-          category.style.setProperty(
-            "font-size",
-            "11px",
-            "important"
-          );
-
-          category.style.setProperty(
-            "line-height",
-            "1.3",
-            "important"
-          );
-
-          category.style.setProperty(
-            "left",
-            "0.65rem",
-            "important"
-          );
-
-          category.style.setProperty(
-            "bottom",
-            "0.65rem",
-            "important"
-          );
-        }
-
-      });
-
+  @media (max-width: 1050px) {
+    .works-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
     }
   }
 
-  applyWorksMobileStyle();
+  @media (max-width: 760px) {
+    .works-page {
+      padding-top: 68px;
+    }
 
-  window.addEventListener(
-    "resize",
-    applyWorksMobileStyle
-  );
-</script>
+    .works-hero {
+      height: min(760px, calc(100svh - 68px));
+      min-height: 0;
+    }
 
+    .works-bg {
+      object-position: center 45%;
+    }
 
-</Layout>
+    .works-hero-copy {
+      left: 25px;
+      right: 22px;
+    }
+
+    .works-hero-copy > p {
+      font-size: 9px;
+      letter-spacing: 0.22em;
+    }
+
+    .works-hero-copy h1 {
+      font-size: clamp(2.25rem, 10vw, 3.2rem);
+    }
+
+    .works-side-note {
+      right: 1rem;
+      font-size: 0.52rem;
+    }
+
+    .works-scroll {
+      bottom: 1.3rem;
+      left: 1.25rem;
+    }
+
+    .works-intro {
+      padding: 55px 24px 28px;
+    }
+
+    .works-description {
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    .works-collection {
+      padding: 28px 0 72px;
+    }
+
+    .works-collection-inner {
+      padding-inline: 16px;
+    }
+
+    .works-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 13px;
+    }
+
+    .works-card {
+      border-radius: 13px;
+    }
+
+    .works-image-wrap {
+      aspect-ratio: 1 / 1;
+    }
+
+    .works-body {
+      min-height: 84px;
+      padding: 11px 11px 13px;
+    }
+
+    .works-title {
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .works-category {
+      font-size: 9px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .works-card,
+    .works-image {
+      transition: none;
+    }
+
+    .works-card:hover {
+      transform: none;
+    }
+
+    .works-card:hover .works-image {
+      transform: none;
+    }
+  }
+</style>
