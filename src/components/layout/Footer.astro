@@ -29,6 +29,7 @@ const socials = [
     </div>
     <div class="footer-socials">
       {socials.map((item) => <a href={item.href} target="_blank" rel="noopener noreferrer">{item.label}<span aria-hidden="true">↗</span></a>)}
+      <a href="mailto:nishikino.business@gmail.com">nishikino.business@gmail.com</a>     <p class="footer-message-a">実物再現を含むマイクラ建築制作依頼および各種案件のご連絡につきましてはメールまたは公式サイト付属フォームまでご連絡お願い致します。</p>
     </div>
   </div>
   <div class="footer-bottom">
@@ -46,6 +47,7 @@ const socials = [
 .footer-name { margin: 0; font-family: var(--font-heading); font-size: 1.55rem; letter-spacing: .16em; }
 .footer-caption { margin: .3rem 0 0; color: #d0bcb2; font-family: var(--font-ui); font-size: .57rem; letter-spacing: .17em; }
 .footer-message { margin: 0; align-self: center; color: #eadbd2; font-family: var(--font-hand); font-size: 1.15rem; line-height: 1.9; }
+.footer-message-a { margin: 0; align-self: center; color: #eadbd2; font-family: var(--font-hand); font-size: 1.15rem; line-height: 1.9; }
 .footer-links { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-content: start; }
 .footer-links a, .footer-socials a { color: #e4d7cf; font-family: var(--font-ui); font-size: .67rem; letter-spacing: .12em; transition: color .2s ease; }
 .footer-links a:hover, .footer-socials a:hover { color: #f3b9bc; }
@@ -56,6 +58,7 @@ const socials = [
  .site-footer { padding: 3.5rem 1.25rem 1.2rem; }
  .footer-main { grid-template-columns: 1fr; gap: 1.7rem; padding-bottom: 2.4rem; }
  .footer-message { font-size: 1rem; }
+  .footer-message-a { font-size: 0.8rem; }
  .footer-bottom { flex-direction: column; font-size: .58rem; }
 }
 </style>

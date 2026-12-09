@@ -3,828 +3,249 @@ import Layout from "../../../layouts/Layout.astro";
 
 const categories = [
   {
-    title: "Creators",
+    title: "Individuals",
     subtitle: "Creator",
-    text:
-      "I welcome opportunities to connect and collaborate with creators involved in YouTube, social media, streaming, and other forms of online activity. Whether through video appearances, streaming, Minecraft projects, or social media collaborations, I am open to creating something together across a wide range of genres."
+    text: "Connecting and collaborating with creators active on YouTube, social media, streaming platforms, and more. From appearing together in videos and streams to activities through Minecraft and social media collaborations, I hope to work together in a variety of ways, regardless of genre."
   },
   {
     title: "Businesses",
     subtitle: "Business",
-    text:
-      "I can work with companies on a wide range of projects, including advertising, social media, video, events, promotions, and content creation, through appearances, collaborations, and creative support. This is not limited to projects involving history or Japanese culture; I can also work together on content related to games, entertainment, travel, lifestyle, and many other fields, depending on the goals and nature of the project. Whether you already have a specific project in mind or are still considering a new initiative, I am happy to discuss how we might work together."
+    text: "I take part in a wide range of business activities, including advertising, social media, video production, events, promotions, and content creation, through appearances, collaborations, and production support. My work is not limited to projects related to history or Japanese culture; I can also work together on content in a broad range of fields, including games, entertainment, travel, and lifestyle, tailored to each project's goals and content. Whether you already have a specific project in mind or are still considering a new initiative, I can explore ways to work together according to your needs."
   },
   {
-    title: "Local Governments & Cultural Organizations",
+    title: "Local Governments & Cultural Institutions",
     subtitle: "Public",
-    text:
-      "I welcome opportunities related to tourism, the preservation and continuation of cultural heritage, historical events, regional revitalization, and other initiatives that connect the appeal of Japanese traditional culture and architecture with the future. I am also available to discuss cultural communication and educational projects using digital content."
+    text: "I welcome consultations on initiatives that pass the appeal of Japanese traditional culture and architecture on to the future, including tourism, the preservation and passing down of cultural properties, historical events, and regional revitalization, as well as the use of digital content for cultural outreach and education."
   },
   {
-    title: "Research & Historical Supervision",
+    title: "Supervision & Research Materials",
     subtitle: "Research",
-    text:
-      "I conduct research, historical verification, and supervision primarily focused on castles, palaces, and historic Japanese architecture. I can also provide historical materials and production support for the representation of historic architecture in television programs, video productions, games, exhibitions, and other media."
+    text: "I conduct research, historical verification, and supervision, primarily focused on castles, palaces, and historical architecture. I can also provide reference materials and production support for the depiction of historical architecture in programs, videos, games, exhibitions, and other media."
+  }
+];
+
+const invitations = [
+  {
+    title: "YouTube & Streaming",
+    icon: "♦️",
+    text: "Through appearances, collaborations, location shoots, and games on YouTube and streaming platforms, I bring new possibilities to your usual activities. From Minecraft to creative expression combining live-action footage and digital elements, I work together with others to create content that makes the most of each person's unique activities and world."
+  },
+  {
+    title: "Collaborations",
+    icon: "🤝",
+    text: "Regardless of genre or scale of activity, I value the connections and collaborations that can emerge between creators. In addition to collaborations through videos, streams, and social media, we can build new connections through activities such as meeting in person to play, film, and create together."
+  },
+  {
+    title: "Regions & Culture",
+    icon: "🏯",
+    text: "I welcome inquiries about projects and content that share the appeal of Japanese culture with the next generation, including tourism, cultural properties, historical events, and regional revitalization, as well as cultural outreach using digital technology."
+  },
+  {
+    title: "Media",
+    icon: "📺",
+    text: "I take part in television, web media, magazines, and video production, as well as corporate advertising, social media, and promotions. My work is not limited to history or Japanese culture; I can also participate in existing projects in new ways through appearances, collaborations, and production support for content that communicates the appeal of products, services, and brands."
+  },
+  {
+    title: "Photography & Video",
+    icon: "📷",
+    text: "I capture moments that can only be preserved through live-action photography and video, including people, buildings, and landscapes. I also take part in photography and content creation tailored to specific purposes, such as social media, web content, and promotions."
+  },
+  {
+    title: "Other",
+    icon: "✨",
+    text: "Feel free to get in touch, even if you're only at the stage of wondering, “Would something like this be possible?”"
+  }
+];
+
+const faqs = [
+  {
+    question: "I haven't decided what I want to do yet.",
+    answer: "That's perfectly fine. Even if you're only at the stage of thinking, “Maybe we could do something together” or “I'd like to try something like this,” please feel free to share your ideas with me."
+  },
+  {
+    question: "Can individuals get in touch as well?",
+    answer: "Of course. I welcome creators at every stage, from those who have just started their activities to influencers and streamers who are already well known by many people, regardless of genre or scale of activity."
+  },
+  {
+    question: "Can I get in touch about something unrelated to history or Japanese culture?",
+    answer: "Of course. In addition to activities related to history and Japanese culture, I welcome collaborations and inquiries in a wide range of fields, including YouTube, social media, games, photography, video, and events."
+  },
+  {
+    question: "Can I get in touch if I already have a project planned and need your cooperation?",
+    answer: "Of course. If the details of your plan, commission, or project have already been decided, please feel free to tell me about them."
+  },
+  {
+    question: "Can businesses get in touch as well?",
+    answer: "Yes, absolutely. I can also collaborate, depending on the details, on a wide range of projects and activities undertaken by businesses, including advertising, social media, video, promotions, events, and content creation, whether or not they are related to history or Japanese culture."
   }
 ];
 ---
 
 <Layout
-  title="Nishikino｜CONTACT｜Collaborations & Inquiries"
-  description="Nishikino welcomes inquiries about Minecraft architecture, video, photography, social media content creation, creator collaborations, and projects with businesses, local governments, cultural organizations, and cities."
+  title="Contact | NISHIKINO LAB"
+  description="Accepting inquiries about business, commissions, collaborations, and more."
 >
-
-<section
-  class="
-    relative
-    overflow-hidden
-    h-[820px]
-    sm:h-[820px]
-    max-sm:min-h-screen
-  "
->
-  <!-- PC / Tablet -->
-
-  <img
-    src="/images/contact-bg.webp"
-    alt="Historic streets background"
-    class="
-      contact-image
-      absolute inset-0
-      hidden sm:block
-      h-full w-full
-      object-cover
-      select-none
-      pointer-events-none
-    "
-    draggable="false"
-  />
-
-  <!-- Mobile -->
-
-  <img
-    src="/images/contact-m.webp"
-    alt="Historic streets background"
-    class="
-      contact-image
-      absolute inset-0
-      block sm:hidden
-      h-full w-full
-      object-cover
-      object-center
-      select-none
-      pointer-events-none
-    "
-    draggable="false"
-  />
-
-  <div class="absolute inset-0 bg-black/10"></div>
-
-  <!-- Scroll -->
-
-  <div
-    class="
-      absolute
-      bottom-16 right-12
-      z-20
-      flex flex-col items-center
-      max-sm:bottom-8
-      max-sm:right-6
-    "
-  >
-    <div class="h-20 w-px bg-white/70 max-sm:h-12"></div>
-
-    <span
-      class="
-        mt-4
-        text-[10px]
-        tracking-[0.45em]
-        text-white
-        max-sm:text-[9px]
-      "
-    >
-      SCROLL
-    </span>
-  </div>
-</section>
-
-<section
-  class="
-    bg-[#faf8f3]
-    py-24
-    sm:py-28
-    lg:py-32
-    max-sm:py-16
-  "
->
-  <div
-    class="
-      mx-auto
-      max-w-7xl
-      px-5
-      sm:px-8
-      lg:px-12
-    "
-  >
-    <div class="max-w-4xl">
-      <p
-        class="
-          mb-3
-          text-[10px]
-          tracking-[0.4em]
-          text-neutral-500
-          sm:text-xs
-        "
-      >
-        CONTACT
-      </p>
-
-      <h1
-        class="
-          text-3xl
-          leading-tight
-          text-neutral-900
-          sm:text-4xl
-          lg:text-5xl
-        "
-        style=""
-      >
-        Welcome to the Historic Streets.
-      </h1>
-
-      <p
-        class="
-          mt-7
-          text-sm
-          leading-7
-          text-neutral-700
-          sm:mt-8
-          sm:text-base
-          sm:leading-8
-        "
-        style=""
-      >
-        “Would you like to create something together?”
-
-        <br /><br />
-
-        Even a simple message like that is more than welcome.
-
-        <br />
-
-        Whether you are just starting out as a creator, already have a large audience, or represent a company, media organization, local government, city, group, or program.
-
-        <br class="hidden sm:block" />
-
-        I welcome inquiries about projects and activities involving advertising, social media, video, events, content creation, and more.
-
-        <br class="hidden sm:block" />
-
-        Regardless of genre or scale, including history-related projects, I would be happy if your message could lead to a new connection or collaboration.
-      </p>
-    </div>
-
-    <div
-      class="
-        mt-20
-        mb-12
-        sm:mt-24
-        sm:mb-14
-      "
-    >
-      <p
-        class="
-          text-[10px]
-          tracking-[0.35em]
-          text-neutral-500
-          sm:text-xs
-        "
-      >
-        COLLABORATION
-      </p>
-
-      <h2
-        class="
-          mt-3
-          text-2xl
-          text-neutral-900
-          sm:text-3xl
-          lg:text-4xl
-        "
-        style=""
-      >
-        What We Can Work On
-      </h2>
-
-      <p
-        class="
-          mt-5
-          max-w-3xl
-          text-sm
-          leading-7
-          text-neutral-700
-          sm:mt-6
-          sm:text-base
-          sm:leading-8
-        "
-      >
-        It is completely fine if the details are not decided yet.
-
-        “I'm not sure exactly what it could be, but I feel like we could create something together.”
-
-        That is more than enough to start a conversation.
-      </p>
-    </div>
-
-    <div
-      class="
-        grid
-        gap-4
-        md:grid-cols-2
-        sm:gap-5
-        lg:gap-6
-        max-sm:grid-cols-2
-        max-sm:gap-3
-      "
-    >
-      {
-        categories.map((item) => (
-          <article
-            class="
-              rounded-[1.25rem]
-              border
-              border-white/70
-              bg-white/70
-              p-5
-              backdrop-blur-md
-              transition
-              duration-500
-              hover:-translate-y-2
-              hover:shadow-2xl
-              sm:rounded-[1.5rem]
-              sm:p-7
-              lg:p-8
-              max-sm:rounded-xl
-              max-sm:p-4
-            "
-          >
-            <p
-              class="
-                tracking-[0.3em]
-                text-[9px]
-                text-rose-400
-                sm:text-[10px]
-              "
-            >
-              {item.subtitle}
-            </p>
-
-            <h3
-              class="
-                mt-3
-                text-xl
-                text-neutral-900
-                sm:mt-4
-                sm:text-2xl
-                lg:text-3xl
-                max-sm:mt-2
-                max-sm:text-base
-              "
-              style=""
-            >
-              {item.title}
-            </h3>
-
-            <p
-              class="
-                mt-4
-                text-sm
-                leading-7
-                text-neutral-700
-                sm:mt-5
-                sm:text-sm
-                sm:leading-7
-                lg:text-base
-                lg:leading-8
-                max-sm:mt-3
-                max-sm:text-[11px]
-                max-sm:leading-5
-              "
-              style=""
-            >
-              {item.text}
-            </p>
-          </article>
-        ))
-      }
-    </div>
-  </div>
-</section>
-
-<section
-  class="
-    bg-white
-    py-24
-    sm:py-28
-    lg:py-32
-    max-sm:py-14
-  "
->
-  <div
-    class="
-      mx-auto
-      max-w-6xl
-      px-5
-      sm:px-8
-    "
-  >
-    <div class="text-center">
-      <p
-        class="
-          tracking-[0.3em]
-          text-[10px]
-          text-neutral-500
-          sm:text-xs
-        "
-      >
-        INVITATION
-      </p>
-
-      <h2
-        class="
-          mt-3
-          text-2xl
-          text-neutral-900
-          sm:text-3xl
-          lg:text-4xl
-        "
-        style=""
-      >
-        Ideas I Would Love to Hear About
-      </h2>
-
-      <p
-        class="
-          mx-auto
-          mt-6
-          max-w-3xl
-          text-sm
-          leading-7
-          text-neutral-700
-          sm:mt-7
-          sm:text-base
-          sm:leading-8
-        "
-      >
-        From small ideas to large-scale projects.
-
-        <br />
-
-        “I'd love to create something together.”
-
-        <br />
-
-        That feeling is what I value most.
-      </p>
-    </div>
-
-    <div
-      class="
-        mt-14
-        grid
-        gap-4
-        md:grid-cols-2
-        lg:grid-cols-3
-        sm:mt-16
-        sm:gap-5
-        max-sm:mt-10
-        max-sm:grid-cols-2
-        max-sm:gap-3
-      "
-    >
-      <div class="rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-        <h3 class="text-xl sm:text-2xl max-sm:text-sm">
-          ♦️ YouTube & Streaming
-        </h3>
-
-        <p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-          Through YouTube and streaming, I can bring new possibilities to your existing activities through appearances, co-starring, location shoots, games, and more. From Minecraft to content combining live-action and digital expression, I would love to create content that makes the most of each creator's unique activities and world.
-        </p>
+  <main class="contact-page">
+    <section class="contact-hero">
+      <picture class="contact-picture">
+        <img src="/images/aizu.png" alt="A Minecraft-style Japanese architectural recreation of Aizuwakamatsu Castle in Fukushima Prefecture" fetchpriority="high" />
+      </picture>
+      <div class="contact-hero-content">
+        <p class="contact-kicker">CONTACT · NISHIKINO LAB</p>
+        <p class="contact-hero-note">LET'S TALK ABOUT YOUR IDEA</p>
+        <h1>　　</h1>
+        <p class="contact-hero-description">Feel free to get in touch about business inquiries, commissions, collaborations, and more.</p>
       </div>
+      <p class="contact-side-note">JAPAN · ARCHITECTURE · DIGITAL CREATION</p>
+      <a class="contact-scroll" href="#contact-details"><span></span>PICTURE - Otemachi, Aizuwakamatsu, Fukushima Prefecture, Japan / Aizuwakamatsu Castle (Tsuruga Castle) - SCROLL TO EXPLORE</a>
+    </section>
 
-      <div class="rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-        <h3 class="text-xl sm:text-2xl max-sm:text-sm">
-          🤝 Collaborations
-        </h3>
-
-        <p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-          I value the connections and shared experiences that can only come from creators working together, regardless of genre or scale. This includes collaborations through videos, streams, and social media, as well as meeting in person to play, film, create, and discover new ways to connect.
-        </p>
+    <section class="contact-intro" id="contact-details">
+      <div class="contact-wrap">
+        <div class="contact-intro-heading">
+          <p class="contact-eyebrow">　　</p>
+          <h2>I welcome a wide range of inquiries, from Minecraft architectural commissions, including recreations of real-world buildings, to various other projects.</h2>
+          <p>It's perfectly fine if the details haven't been decided yet. Please feel free to share your ideas with me.</p>
+        </div>
+        <div class="contact-category-grid">
+          {categories.map((item, index) => (
+            <article class="contact-category-card">
+              <div class="contact-card-meta"><span>{item.subtitle}</span><span>0{index + 1}</span></div>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
       </div>
+      <div class="contact-decoration" aria-hidden="true">ɞɞɞ˙˚</div>
+    </section>
 
-      <div class="rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-        <h3 class="text-xl sm:text-2xl max-sm:text-sm">
-          🏯 Regional & Cultural Projects
-        </h3>
-
-        <p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-          I welcome projects involving tourism, cultural heritage, historical events, regional revitalization, and content creation that introduces the appeal of Japanese culture to new generations. I am also available for projects that use digital technology to communicate cultural heritage in new ways.
-        </p>
+    <section class="contact-invitation">
+      <div class="contact-section-wrap">
+        <div class="contact-section-heading">
+          <p class="contact-eyebrow">INVITATION</p>
+          <h2>I'm open to all kinds of ideas.</h2>
+          <p>From small ideas to major projects. I value the feeling of wanting to create something together.</p>
+        </div>
+        <div class="contact-invitation-grid">
+          {invitations.map((item) => (
+            <article class="contact-invitation-card">
+              <h3><span aria-hidden="true">{item.icon}</span> {item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
       </div>
+    </section>
 
-      <div class="rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-        <h3 class="text-xl sm:text-2xl max-sm:text-sm">
-          📺 Media
-        </h3>
-
-        <p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-          I can work with television, web media, magazines, video productions, corporate advertising, social media, and promotional projects. Beyond history and Japanese culture, I can also participate in or support content that communicates the appeal of products, services, and brands through appearances, collaborations, and creative production.
+    <section class="contact-message">
+      <div class="contact-message-inner">
+        <p class="contact-eyebrow">MESSAGE</p>
+        <h2>Shall we create something wonderful together?</h2>
+        <p class="contact-message-text">
+          Whether it's history, games, photography, or video.
+          <br /><br />
+          “I'd love to see a scene like this.”
+          <br /><br />
+          I look forward to the connections that begin with an idea like that.
         </p>
+        <div class="contact-actions">
+          <a class="contact-action-primary" href="/en/contact/mail/">View Email Address <span aria-hidden="true">↗</span></a>
+          <a class="contact-action-secondary" href="/en/contact/form/">Contact Form <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
+    </section>
 
-      <div class="rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-        <h3 class="text-xl sm:text-2xl max-sm:text-sm">
-          📷 Photography & Video
-        </h3>
-
-        <p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-          I capture moments that can only be preserved through photography and video, including people, buildings, and landscapes. I can also be involved in photography and content creation for social media, websites, promotions, and other purposes.
-        </p>
+    <section class="contact-faq">
+      <div class="contact-section-wrap">
+        <div class="contact-section-heading">
+          <p class="contact-eyebrow">FAQ</p>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="contact-faq-list">
+          {faqs.map((item) => (
+            <article class="contact-faq-item">
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </article>
+          ))}
+        </div>
       </div>
-
-      <div class="rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-        <h3 class="text-xl sm:text-2xl max-sm:text-sm">
-          ✨ Other Ideas
-        </h3>
-
-        <p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-          “Could you do something like this?”
-
-          Feel free to reach out even at that stage.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section
-  class="
-    bg-[#f7f5ef]
-    py-24
-    sm:py-28
-    lg:py-32
-    max-sm:py-16
-  "
->
-  <div
-    class="
-      mx-auto
-      max-w-5xl
-      px-5
-      text-center
-      sm:px-8
-    "
-  >
-    <div>
-      <p
-        class="
-          tracking-[0.3em]
-          text-[10px]
-          text-neutral-500
-          sm:text-xs
-        "
-      >
-        MESSAGE
-      </p>
-
-      <h2
-        class="
-          mt-3
-          text-2xl
-          text-neutral-900
-          sm:text-3xl
-          lg:text-4xl
-        "
-        style=""
-      >
-        Shall We Create<br class="sm:hidden" />
-        Something Amazing Together?
-      </h2>
-
-      <p
-        class="
-          mx-auto
-          mt-7
-          max-w-3xl
-          text-sm
-          leading-7
-          text-neutral-700
-          sm:mt-8
-          sm:text-base
-          sm:leading-8
-        "
-        style=""
-      >
-        History,
-
-        Games,
-
-        Photography,
-
-        Video.
-
-        <br /><br />
-
-        “I want to see a landscape like this.”
-
-        <br /><br />
-
-        I look forward to the connections
-        that begin with an imagination like that.
-      </p>
-    </div>
-
-    <a
-      href="/en/contact/form/"
-      class="
-        mt-10
-        inline-flex
-        h-32
-        w-32
-        items-center
-        justify-center
-        rounded-full
-        border
-        border-neutral-900
-        bg-white
-        text-center
-        text-sm
-        transition
-        duration-500
-        hover:-translate-y-2
-        hover:shadow-2xl
-        sm:mt-12
-        sm:h-36
-        sm:w-36
-        sm:text-base
-        max-sm:mt-8
-        max-sm:h-28
-        max-sm:w-28
-        max-sm:text-sm
-      "
-    >
-      Tell Me<br />
-      About Your Idea.
-    </a>
-  </div>
-</section>
-
-<section
-  class="
-    bg-white
-    py-20
-    sm:py-24
-    lg:py-28
-    max-sm:py-14
-  "
->
-  <div
-    class="
-      mx-auto
-      max-w-5xl
-      px-5
-      sm:px-8
-    "
-  >
-    <div class="text-center">
-      <p
-        class="
-          tracking-[0.3em]
-          text-[10px]
-          text-neutral-500
-          sm:text-xs
-        "
-      >
-        FAQ
-      </p>
-
-      <h2
-        class="
-          mt-3
-          text-2xl
-          text-neutral-900
-          sm:text-3xl
-          lg:text-4xl
-        "
-        style=""
-      >
-        Frequently Asked Questions
-      </h2>
-    </div>
-
-    <div
-      class="
-        mt-10
-        space-y-4
-        sm:mt-12
-        sm:space-y-5
-      "
-    >
-      <div
-        class="
-          rounded-[1.5rem]
-          bg-[#faf8f3]
-          p-6
-          sm:p-7
-          max-sm:rounded-xl
-          max-sm:p-4
-        "
-      >
-        <h3 class="text-base font-semibold sm:text-lg">
-          I don't know what we should do yet.
-        </h3>
-
-        <p
-          class="
-            mt-3
-            text-sm
-            leading-7
-            text-neutral-700
-            sm:text-base
-            sm:leading-8
-            max-sm:mt-2
-            max-sm:text-[12px]
-            max-sm:leading-5
-          "
-        >
-          That's completely fine.
-
-          Feel free to tell me about your ideas, even if you are only at the stage of thinking, “Maybe we could create something together” or “I'd like to try something like this.”
-        </p>
-      </div>
-
-      <div
-        class="
-          rounded-[1.5rem]
-          bg-[#faf8f3]
-          p-6
-          sm:p-7
-          max-sm:rounded-xl
-          max-sm:p-4
-        "
-      >
-        <h3 class="text-base font-semibold sm:text-lg">
-          Can individuals contact you?
-        </h3>
-
-        <p
-          class="
-            mt-3
-            text-sm
-            leading-7
-            text-neutral-700
-            sm:text-base
-            sm:leading-8
-            max-sm:mt-2
-            max-sm:text-[12px]
-            max-sm:leading-5
-          "
-        >
-          Of course.
-
-          I welcome creators and influencers of all kinds, from those who are just starting out to those who already have a large audience, regardless of genre or scale.
-        </p>
-      </div>
-
-      <div
-        class="
-          rounded-[1.5rem]
-          bg-[#faf8f3]
-          p-6
-          sm:p-7
-          max-sm:rounded-xl
-          max-sm:p-4
-        "
-      >
-        <h3 class="text-base font-semibold sm:text-lg">
-          Can I contact you about something unrelated to history or Japanese culture?
-        </h3>
-
-        <p
-          class="
-            mt-3
-            text-sm
-            leading-7
-            text-neutral-700
-            sm:text-base
-            sm:leading-8
-            max-sm:mt-2
-            max-sm:text-[12px]
-            max-sm:leading-5
-          "
-        >
-          Absolutely.
-
-          I welcome collaborations and inquiries across many fields, including YouTube, social media, games, photography, video, events, and more—not only activities related to history and Japanese culture.
-        </p>
-      </div>
-
-      <div
-        class="
-          rounded-[1.5rem]
-          bg-[#faf8f3]
-          p-6
-          sm:p-7
-          max-sm:rounded-xl
-          max-sm:p-4
-        "
-      >
-        <h3 class="text-base font-semibold sm:text-lg">
-          Can I contact you if I already have a specific project I would like you to support?
-        </h3>
-
-        <p
-          class="
-            mt-3
-            text-sm
-            leading-7
-            text-neutral-700
-            sm:text-base
-            sm:leading-8
-            max-sm:mt-2
-            max-sm:text-[12px]
-            max-sm:leading-5
-          "
-        >
-          Of course.
-
-          If you already have a specific project, campaign, or other initiative in mind, feel free to share the details.
-        </p>
-      </div>
-
-      <div
-        class="
-          rounded-[1.5rem]
-          bg-[#faf8f3]
-          p-6
-          sm:p-7
-          max-sm:rounded-xl
-          max-sm:p-4
-        "
-      >
-        <h3 class="text-base font-semibold sm:text-lg">
-          Can companies contact you as well?
-        </h3>
-
-        <p
-          class="
-            mt-3
-            text-sm
-            leading-7
-            text-neutral-700
-            sm:text-base
-            sm:leading-8
-            max-sm:mt-2
-            max-sm:text-[12px]
-            max-sm:leading-5
-          "
-        >
-          Yes, absolutely.
-
-          I am available to collaborate on a wide range of corporate projects, including advertising, social media, video, promotions, events, and content creation. This is not limited to history or Japanese culture; I am happy to discuss projects based on their individual goals and requirements.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
+  </main>
+</Layout>
 
 <style>
-.contact-image {
-  animation: contactFloat 10s ease-in-out infinite;
-  transform-origin: center;
-}
-
-@keyframes contactFloat {
-  0% {
-    transform: translateY(0) scale(1.02);
-  }
-
-  50% {
-    transform: translateY(-16px) scale(1.04);
-  }
-
-  100% {
-    transform: translateY(0) scale(1.02);
-  }
-}
-
-/* mobile animation adjustment */
-
-@media (max-width: 640px) {
-  .contact-image {
-    animation-duration: 14s;
-  }
+.contact-page { padding-top: 82px; background: #fffdf9; color: #342b2a; }
+.contact-wrap, .contact-section-wrap { width: min(100% - 3rem, 1240px); margin-inline: auto; }
+.contact-hero { position: relative; min-height: clamp(590px, calc(100svh - 82px), 850px); overflow: hidden; color: white; background: #4a3a36; }
+.contact-picture, .contact-picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.contact-picture img { object-fit: cover; object-position: center 48%; }
+.contact-hero-content { position: relative; z-index: 1; width: min(100% - 3rem,1240px); margin: auto; padding: clamp(8rem,18vh,11rem) 0 9rem; }
+.contact-kicker { margin: 0 0 1.5rem; color: #f1d8cf; font-family: var(--font-ui); font-size: .66rem; letter-spacing: .24em; }
+.contact-hero-note { margin: 0 0 1.1rem; color: rgba(255,255,255,.75); font-family: var(--font-ui); font-size: .62rem; letter-spacing: .2em; }
+.contact-hero h1 { max-width: 850px; margin: 0; color: #fffaf6; font-size: clamp(2.4rem,5.5vw,4.8rem); font-weight: 500; line-height: 1.4; letter-spacing: .04em; text-shadow: 0 2px 20px rgba(0,0,0,.12); }
+.contact-hero-description { max-width: 680px; margin: 1.7rem 0 0; color: rgba(255,250,246,.9); font-size: clamp(.9rem,1.2vw,1.04rem); line-height: 2.1; letter-spacing: .04em; }
+.contact-hero-link { display: inline-flex; gap: 1rem; margin-top: 2.2rem; padding-bottom: .5rem; border-bottom: 1px solid rgba(255,255,255,.6); color: white; font-family: var(--font-ui); font-size: .78rem; letter-spacing: .08em; }
+.contact-side-note { position: absolute; z-index: 2; right: 2rem; top: 20%; writing-mode: vertical-rl; color: rgba(255,255,255,.72); font-family: var(--font-ui); font-size: .58rem; letter-spacing: .24em; }
+.contact-scroll { position: absolute; z-index: 2; left: max(1.5rem,calc((100vw - 1240px)/2)); bottom: 1.7rem; display: flex; align-items: center; gap: .8rem; color: rgba(255,255,255,.8); font-family: var(--font-ui); font-size: .58rem; letter-spacing: .18em; }
+.contact-scroll span { width: 2.7rem; height: 1px; background: rgba(255,255,255,.65); }
+.contact-intro, .contact-invitation, .contact-faq { position: relative; overflow: hidden; padding: clamp(5rem,9vw,8.5rem) 0; }
+.contact-intro { background: linear-gradient(135deg,#fffdf9,#fbf3ee 65%,#f8f1e9); }
+.contact-eyebrow { margin: 0; color: #a68d84; font-family: var(--font-ui); font-size: .62rem; letter-spacing: .22em; }
+.contact-intro-heading, .contact-section-heading { position: relative; z-index: 1; max-width: 760px; margin-bottom: 3rem; }
+.contact-intro-heading h2, .contact-section-heading h2, .contact-message h2 { margin: 1rem 0 .8rem; color: #342b2a; font-size: clamp(1.8rem,3.5vw,3rem); font-weight: 500; line-height: 1.5; }
+.contact-intro-heading > p:last-child, .contact-section-heading > p:last-child, .contact-message-text { color: #756b68; font-size: .94rem; line-height: 2.1; }
+.contact-category-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
+.contact-category-card, .contact-invitation-card, .contact-faq-item { border: 1px solid rgba(91,65,57,.1); border-radius: 1.2rem; background: rgba(255,255,255,.78); box-shadow: 0 12px 35px rgba(80,55,45,.045); }
+.contact-category-card { padding: clamp(1.5rem,3vw,2.3rem); }
+.contact-card-meta { display: flex; justify-content: space-between; color: #a68d84; font-family: var(--font-ui); font-size: .6rem; letter-spacing: .15em; }
+.contact-category-card h3 { margin: 1rem 0 .6rem; color: #342b2a; font-size: 1.35rem; font-weight: 500; }
+.contact-category-card > p, .contact-invitation-card > p, .contact-faq-item > p { margin: 0; color: #756b68; font-size: .88rem; line-height: 2; }
+.contact-decoration { position: absolute; right: 4%; bottom: -4rem; color: rgba(189,100,113,.055); font-family: var(--font-heading); font-size: 18rem; line-height: 1; pointer-events: none; }
+.contact-invitation { background: #fff; }
+.contact-section-heading { max-width: 850px; margin: 0 auto 3rem; text-align: center; }
+.contact-invitation-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.2rem; }
+.contact-invitation-card { padding: clamp(1.4rem,2.5vw,2rem); background: #faf8f3; }
+.contact-invitation-card h3 { margin: 0 0 1rem; color: #342b2a; font-size: 1.2rem; font-weight: 500; }
+.contact-invitation-card h3 span { margin-right: .25rem; }
+.contact-message { padding: clamp(5rem,9vw,8rem) 1.5rem; text-align: center; background: linear-gradient(135deg,#f8efed,#fffdf9 58%,#f7f0e5); }
+.contact-message-inner { width: min(100%,850px); margin-inline: auto; }
+.contact-message h2 { margin-top: 1.2rem; }
+.contact-message-text { margin: 1.8rem auto 0; max-width: 700px; }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2.4rem; }
+.contact-action-primary, .contact-action-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 1rem; min-height: 54px; padding: 0 1.7rem; font-family: var(--font-ui); font-size: .78rem; letter-spacing: .07em; transition: .25s ease; }
+.contact-action-primary { background: #493b39; color: white; }
+.contact-action-primary:hover { background: var(--vermilion); }
+.contact-action-secondary { border: 1px solid #8e7772; color: #493b39; background: rgba(255,255,255,.5); }
+.contact-action-secondary:hover { background: white; }
+.contact-faq { background: #fff; }
+.contact-faq .contact-section-heading { margin-bottom: 2.5rem; }
+.contact-faq-list { display: grid; gap: 1rem; }
+.contact-faq-item { padding: 1.6rem 1.8rem; background: #faf8f3; }
+.contact-faq-item h3 { margin: 0 0 .8rem; color: #342b2a; font-size: 1rem; font-weight: 600; }
+@media(max-width:760px) {
+  .contact-page { padding-top: 68px; }
+  .contact-wrap, .contact-section-wrap, .contact-hero-content { width: min(100% - 2.5rem,1240px); }
+  .contact-hero { min-height: min(760px,calc(100svh - 68px)); }
+  .contact-hero-content { padding: 7.5rem 0 8rem; }
+  .contact-hero h1 { font-size: clamp(2rem,8vw,3.3rem); }
+  .contact-hero-description { font-size: .84rem; }
+  .contact-side-note { display: none; }
+  .contact-scroll { left: 1.25rem; bottom: 1.3rem; font-size: .5rem; }
+  .contact-category-grid { grid-template-columns: 1fr; gap: .9rem; }
+  .contact-category-card { padding: 1.4rem; }
+  .contact-category-card h3 { font-size: 1.15rem; }
+  .contact-category-card > p, .contact-invitation-card > p { font-size: .82rem; }
+  .contact-decoration { right: -1rem; bottom: -2rem; font-size: 10rem; }
+  .contact-invitation-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; }
+  .contact-invitation-card { padding: 1rem; }
+  .contact-invitation-card h3 { font-size: .95rem; }
+  .contact-invitation-card > p { font-size: .75rem; line-height: 1.8; }
+  .contact-actions { flex-direction: column; align-items: stretch; }
+  .contact-action-primary, .contact-action-secondary { width: 100%; }
+  .contact-faq-item { padding: 1.2rem; }
+  .contact-faq-item h3 { font-size: .92rem; }
+  .contact-faq-item > p { font-size: .82rem; }
 }
 </style>
-
-</Layout>

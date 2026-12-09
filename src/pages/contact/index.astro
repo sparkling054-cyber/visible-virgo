@@ -5,1163 +5,247 @@ const categories = [
   {
     title: "個人",
     subtitle: "Creator",
-    text:
-      "YouTube・SNS・配信活動などをされているクリエイター様との交流やコラボレーション。動画や配信での共演、Minecraftを通じた活動、SNSでのコラボレーションなど、ジャンルを問わずさまざまな形で一緒に活動できればと思っています。"
+    text: "YouTube・SNS・配信活動などをされているクリエイター様との交流やコラボレーション。動画や配信での共演、Minecraftを通じた活動、SNSでのコラボレーションなど、ジャンルを問わずさまざまな形で一緒に活動できればと思っています。"
   },
   {
     title: "企業",
     subtitle: "Business",
-    text:
-      "広告・SNS・映像・イベント・プロモーション・コンテンツ制作など、企業様が取り組まれているさまざまな活動に、出演・コラボレーション・制作協力などの形で携わります。歴史や日本文化に関する企画に限らず、ゲーム・エンターテインメント・旅行・ライフスタイルなど、幅広い分野において、企画の目的や内容に合わせたコンテンツづくりをご一緒できます。すでに具体的な企画がある場合はもちろん、新たな取り組みを検討されている段階から、内容に応じてご一緒することが可能です。"
+    text: "広告・SNS・映像・イベント・プロモーション・コンテンツ制作など、企業様が取り組まれているさまざまな活動に、出演・コラボレーション・制作協力などの形で携わります。歴史や日本文化に関する企画に限らず、ゲーム・エンターテインメント・旅行・ライフスタイルなど、幅広い分野において、企画の目的や内容に合わせたコンテンツづくりをご一緒できます。すでに具体的な企画がある場合はもちろん、新たな取り組みを検討されている段階から、内容に応じてご一緒することが可能です。"
   },
   {
     title: "自治体・文化機関",
     subtitle: "Public",
-    text:
-      "観光・文化財維持と継承・歴史イベント・地域活性化など、日本の伝統文化や建造物の魅力を未来へつなぐ取り組みをはじめ、デジタルコンテンツを使用した文化発信や教育分野での活用についてもご相談いただけます。"
+    text: "観光・文化財維持と継承・歴史イベント・地域活性化など、日本の伝統文化や建造物の魅力を未来へつなぐ取り組みをはじめ、デジタルコンテンツを使用した文化発信や教育分野での活用についてもご相談いただけます。"
   },
   {
     title: "監修・資料提供",
     subtitle: "Research",
-    text:
-      "城郭・御殿・歴史建築を中心とした資料調査・考証・監修を行っています。番組・映像・ゲーム・展示などにおける歴史建築の表現についても、資料提供や制作協力が可能です。"
+    text: "城郭・御殿・歴史建築を中心とした資料調査・考証・監修を行っています。番組・映像・ゲーム・展示などにおける歴史建築の表現についても、資料提供や制作協力が可能です。"
+  }
+];
+
+const invitations = [
+  {
+    title: "YouTube・配信",
+    icon: "♦️",
+    text: "YouTubeや配信を舞台に、出演・共演・ロケ・ゲームなどを通じて、普段の活動に新しい展開を加えます。Minecraftをはじめ、実写とデジタルを組み合わせた表現など、その人ならではの活動や世界観を活かしたコンテンツを一緒に作ります。"
+  },
+  {
+    title: "コラボレーション",
+    icon: "🤝",
+    text: "ジャンルや活動規模を問わず、クリエイター同士だからこそ生まれる交流や共演を大切にしています。動画・配信・SNSでのコラボレーションはもちろん、実際に会って一緒に遊ぶ、撮る、作るといった活動から、新しいつながりを広げていけます。"
+  },
+  {
+    title: "地域・文化",
+    icon: "🏯",
+    text: "観光・文化財・歴史イベント・地域活性化など、日本文化の魅力を次世代へ伝える企画やコンテンツ制作、デジタル技術を活用した文化発信のご相談を承ります。"
+  },
+  {
+    title: "メディア",
+    icon: "📺",
+    text: "テレビ・Webメディア・雑誌・映像をはじめ、企業の広告やSNS、プロモーションなどにも携わります。歴史や日本文化に限らず、商品・サービス・ブランドの魅力を伝えるコンテンツへの出演やコラボレーション、制作協力など、既存の取り組みに新しい形で参加します。"
+  },
+  {
+    title: "写真・映像",
+    icon: "📷",
+    text: "人物・建物・風景など、実写でしか残せない瞬間を写真や映像として記録します。SNSやWebコンテンツ、プロモーションなど、目的に合わせた撮影やコンテンツづくりにも携わります。"
+  },
+  {
+    title: "その他",
+    icon: "✨",
+    text: "「こんなこと出来ますか？」という段階からお気軽にご相談ください。"
+  }
+];
+
+const faqs = [
+  {
+    question: "まだ何をするか決まっていません。",
+    answer: "大丈夫です。「何か一緒にできそう」「こういうことをやってみたい」という段階からでも、お話をお聞かせください。"
+  },
+  {
+    question: "個人でも大丈夫ですか？",
+    answer: "もちろんです。活動を始めたばかりのクリエイター様から、すでに多くの方に知られているインフルエンサー・配信者の方まで、ジャンルや活動規模を問わず歓迎しています。"
+  },
+  {
+    question: "歴史や日本文化に関係ない内容でも大丈夫ですか？",
+    answer: "もちろんです。歴史・日本文化に関する活動だけでなく、YouTube、SNS、ゲーム、写真、映像、イベントなど、さまざまな分野でのコラボレーションやご相談を歓迎しています。"
+  },
+  {
+    question: "すでに企画が決まっていて、協力してほしい場合も相談できますか？",
+    answer: "もちろんです。すでに企画・案件・プロジェクトの内容が決まっている場合も、その内容をお聞かせください。"
+  },
+  {
+    question: "企業からの相談もできますか？",
+    answer: "はい、もちろんご相談いただけます。広告・SNS・映像・プロモーション・イベント・コンテンツ制作など、歴史や日本文化に限らず、企業様が取り組まれているさまざまな企画・活動についても内容に応じて協力いたします。"
   }
 ];
 ---
 
 <Layout
-  title="お問い合わせのご相談（CONTACT）｜錦乃公式サイトNISHIKINOLAB"
-  description="和風建築や城郭、神社仏閣などのマイクラ建築、映像・写真・SNSコンテンツ制作、クリエイターコラボ、企業・自治体・都市とのプロジェクトなど幅広いご相談を受け付けています。"
+  title="お問い合わせ | NISHIKINO LAB"
+  description="お仕事・ご依頼・コラボレーションなどのご相談を受け付けています。"
 >
-
-
-<main class="contact-page">
-<section
-  class="contact-hero relative overflow-hidden h-[820px]
-    sm:h-[820px]
-    max-sm:min-h-screen
-  "
->
-
-  <!-- PC / Tablet -->
-
-  <img
-    src="/images/contact-bg.webp"
-    alt="江戸の町並みを再現した風景"
-    class="
-      contact-image
-      absolute inset-0
-      h-full w-full
-      object-cover
-      select-none
-      pointer-events-none
-    "
-    draggable="false"
-  />
-
-
-  <!-- Mobile -->
-
-  <img
-    src="/images/contact-m.webp"
-    alt="茶室の背景"
-    class="
-      contact-image
-      absolute inset-0
-      block sm:hidden
-      h-full w-full
-      object-cover
-      object-center
-      select-none
-      pointer-events-none
-    "
-    draggable="false"
-  />
-  <div class="contact-hero-copy">
-    <p>CONTACT <span>— NISHIKINO LAB</span></p>
-    <h1>　　<br />　　</h1>
-    <span>LET'S CREATE SOMETHING TOGETHER</span>
-  </div>
-
-
-  <!-- Scroll -->
-
-  <div
-    class="
-      absolute
-      bottom-16 right-12
-      z-20
-      flex flex-col items-center
-      max-sm:bottom-8
-      max-sm:right-6
-    "
-  >
-
-    <div class="h-20 w-px bg-white/70 max-sm:h-12"></div>
-
-    <span
-      class="
-        mt-4
-        text-[10px]
-        tracking-[0.45em]
-        text-white
-        max-sm:text-[9px]
-      "
-    >
-      SCROLL
-    </span>
-
-  </div>
-
-</section>
-
-
-
-<section
-  class="
-    bg-[#faf8f3]
-    py-24
-    sm:py-28
-    lg:py-32
-    max-sm:py-16
-  "
->
-
-<div
-  class="
-    mx-auto
-    max-w-7xl
-    px-5
-    sm:px-8
-    lg:px-12
-  "
->
-
-
-<div
-  class="
-    max-w-4xl
-  "
->
-
-
-<p
-  class="
-    contact-reveal
-    mb-3
-    text-[10px]
-    tracking-[0.4em]
-    text-neutral-500
-    sm:text-xs
-  "
->
-CONTACT
-</p>
-
-
-<h1
-  class="
-    contact-reveal
-    text-3xl
-    leading-tight
-    text-neutral-900
-    sm:text-4xl
-    lg:text-5xl
-  "
-  style=""
->
-日本の伝統を、<br />作品から未来に末永くつなぐ。
-</h1>
-
-
-<p
-  class="
-    contact-reveal
-    mt-7
-    text-sm
-    leading-7
-    text-neutral-700
-    sm:mt-8
-    sm:text-base
-    sm:leading-8
-  "
-  style=""
->
-
-「こんなこと、一緒にできませんか？」
-
-<br /><br />
-
-そんな一言からでも大丈夫です。
-
-<br />
-
-まだ活動を始めたばかりの方から、すでに多くの方に知られているクリエイター様、企業・メディア・自治体・都市、団体・番組の皆様まで。
-
-<br class="hidden sm:block" />
-
-広告、SNS、映像、イベント、コンテンツなど、現在お持ちの企画や取り組みに関するご相談もお気軽にお寄せください。
-
-<br class="hidden sm:block" />
-
-歴史系等ジャンルや規模に関係なく、新しい出会いやコラボレーションにつながれば嬉しく思います。
-
-</p>
-
-
-</div>
-
-
-
-<div
-class="
-  contact-reveal
-  mt-20
-  mb-12
-  sm:mt-24
-  sm:mb-14
-"
->
-
-
-<p
-class="
-  text-[10px]
-  tracking-[0.35em]
-  text-neutral-500
-  sm:text-xs
-"
->
-COLLABORATION
-</p>
-
-
-<h2
-class="
-  mt-3
-  text-2xl
-  text-neutral-900
-  sm:text-3xl
-  lg:text-4xl
-"
-style=""
->
-ご相談いただける内容
-</h2>
-
-
-<p
-class="
-  mt-5
-  max-w-3xl
-  text-sm
-  leading-7
-  text-neutral-700
-  sm:mt-6
-  sm:text-base
-  sm:leading-8
-"
->
-内容が決まっていなくても問題ありません。
-
-「まだ具体的には決まっていないけれど、何か一緒にできそう」
-
-そんな段階からでも大丈夫です。
-</p>
-
-
-</div>
-
-
-
-<div
-  class="
-    grid
-    gap-4
-    md:grid-cols-2
-    sm:gap-5
-    lg:gap-6
-    max-sm:grid-cols-2
-    max-sm:gap-3
-  "
->
-
-{
-categories.map((item,index)=>(
-
-<article
-class="
-contact-reveal
-
-rounded-[1.25rem]
-border
-border-white/70
-bg-white/70
-
-p-5
-
-backdrop-blur-md
-transition
-duration-500
-
-hover:-translate-y-2
-hover:shadow-2xl
-
-sm:rounded-[1.5rem]
-sm:p-7
-
-lg:p-8
-
-max-sm:rounded-xl
-max-sm:p-4
-"
-style={`transition-delay:${index * 120}ms;`}
->
-
-
-<p
-class="
-tracking-[0.3em]
-text-[9px]
-text-rose-400
-sm:text-[10px]
-"
->
-{item.subtitle}
-</p>
-
-
-<h3
-class="
-mt-3
-text-xl
-text-neutral-900
-sm:mt-4
-sm:text-2xl
-lg:text-3xl
-
-max-sm:mt-2
-max-sm:text-base
-"
-style=""
->
-{item.title}
-</h3>
-
-
-<p
-class="
-mt-4
-text-sm
-leading-7
-text-neutral-700
-
-sm:mt-5
-sm:text-sm
-sm:leading-7
-
-lg:text-base
-lg:leading-8
-
-max-sm:mt-3
-max-sm:text-[11px]
-max-sm:leading-5
-"
-style=""
->
-{item.text}
-</p>
-
-
-</article>
-
-))
-}
-
-</div>
-
-
-</div>
-
-</section>
-
-
-
-
-<section
-class="
-bg-white
-py-24
-sm:py-28
-lg:py-32
-max-sm:py-14
-"
->
-
-<div
-class="
-mx-auto
-max-w-6xl
-px-5
-sm:px-8
-"
->
-
-
-<div
-class="
-contact-reveal
-text-center
-"
->
-
-
-<p
-class="
-tracking-[0.3em]
-text-[10px]
-text-neutral-500
-sm:text-xs
-"
->
-INVITATION
-</p>
-
-
-<h2
-class="
-mt-3
-text-2xl
-text-neutral-900
-sm:text-3xl
-lg:text-4xl
-"
-style=""
->
-こんなお話を歓迎しています。
-</h2>
-
-
-<p
-class="
-mx-auto
-mt-6
-max-w-3xl
-text-sm
-leading-7
-text-neutral-700
-sm:mt-7
-sm:text-base
-sm:leading-8
-"
->
-小さなアイデアから大きな企画まで。
-
-「一緒に作ってみたい。」
-
-そんな気持ちを大切にしています。
-</p>
-
-
-</div>
-
-
-
-<div
-class="
-mt-14
-grid
-gap-4
-md:grid-cols-2
-lg:grid-cols-3
-sm:mt-16
-sm:gap-5
-max-sm:mt-10
-max-sm:grid-cols-2
-max-sm:gap-3
-"
->
-
-
-<div class="contact-reveal rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-
-<h3 class="text-xl sm:text-2xl max-sm:text-sm">
-♦️ YouTube・配信
-</h3>
-
-<p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-YouTubeや配信を舞台に、出演・共演・ロケ・ゲームなどを通じて、普段の活動に新しい展開を加えます。Minecraftをはじめ、実写とデジタルを組み合わせた表現など、その人ならではの活動や世界観を活かしたコンテンツを一緒に作ります。
-</p>
-
-</div>
-
-
-<div class="contact-reveal rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-
-<h3 class="text-xl sm:text-2xl max-sm:text-sm">
-🤝 コラボレーション
-</h3>
-
-<p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-ジャンルや活動規模を問わず、クリエイター同士だからこそ生まれる交流や共演を大切にしています。動画・配信・SNSでのコラボレーションはもちろん、実際に会って一緒に遊ぶ、撮る、作るといった活動から、新しいつながりを広げていけます。
-</p>
-
-</div>
-
-
-<div class="contact-reveal rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-
-<h3 class="text-xl sm:text-2xl max-sm:text-sm">
-🏯 地域・文化
-</h3>
-
-<p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-観光・文化財・歴史イベント・地域活性化など、日本文化の魅力を次世代へ伝える企画やコンテンツ制作、デジタル技術を活用した文化発信のご相談を承ります。
-</p>
-
-</div>
-
-
-<div class="contact-reveal rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-
-<h3 class="text-xl sm:text-2xl max-sm:text-sm">
-📺 メディア
-</h3>
-
-<p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-テレビ・Webメディア・雑誌・映像をはじめ、企業の広告やSNS、プロモーションなどにも携わります。歴史や日本文化に限らず、商品・サービス・ブランドの魅力を伝えるコンテンツへの出演やコラボレーション、制作協力など、既存の取り組みに新しい形で参加します。
-</p>
-
-</div>
-
-
-<div class="contact-reveal rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-
-<h3 class="text-xl sm:text-2xl max-sm:text-sm">
-📷 写真・映像
-</h3>
-
-<p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-人物・建物・風景など、実写でしか残せない瞬間を写真や映像として記録します。SNSやWebコンテンツ、プロモーションなど、目的に合わせた撮影やコンテンツづくりにも携わります。
-</p>
-
-</div>
-
-
-<div class="contact-reveal rounded-[1.5rem] bg-[#faf8f3] p-6 sm:p-7 max-sm:rounded-xl max-sm:p-4">
-
-<h3 class="text-xl sm:text-2xl max-sm:text-sm">
-✨ その他
-</h3>
-
-<p class="mt-3 text-sm leading-7 text-neutral-700 sm:mt-4 sm:text-base sm:leading-8 max-sm:mt-2 max-sm:text-[11px] max-sm:leading-5">
-「こんなこと出来ますか？」
-
-という段階からお気軽にご相談ください。
-</p>
-
-</div>
-
-
-</div>
-
-
-</div>
-
-</section>
-
-
-
-<section
-class="
-bg-[#f7f5ef]
-py-24
-sm:py-28
-lg:py-32
-max-sm:py-16
-"
->
-
-<div
-class="
-mx-auto
-max-w-5xl
-px-5
-text-center
-sm:px-8
-"
->
-
-
-<div class="contact-reveal">
-
-
-<p
-class="
-tracking-[0.3em]
-text-[10px]
-text-neutral-500
-sm:text-xs
-"
->
-MESSAGE
-</p>
-
-
-<h2
-class="
-mt-3
-text-2xl
-text-neutral-900
-sm:text-3xl
-lg:text-4xl
-"
-style=""
->
-一緒に、<br class="sm:hidden" />
-面白い景色を作りませんか。
-</h2>
-
-
-<p
-class="
-mx-auto
-mt-7
-max-w-3xl
-text-sm
-leading-7
-text-neutral-700
-sm:mt-8
-sm:text-base
-sm:leading-8
-"
-style=""
->
-
-歴史でも、
-
-ゲームでも、
-
-写真でも、
-
-映像でも。
-
-<br><br>
-
-「こんな景色が見てみたい。」
-
-<br><br>
-
-そんな想像から始まる出会いを
-楽しみにしています。
-
-</p>
-
-
-</div>
-
-
-
-<a
-href="/contact/form/"
-class="
-contact-reveal
-
-mt-10
-
-inline-flex
-h-32
-w-32
-
-items-center
-justify-center
-
-rounded-full
-
-border
-border-neutral-900
-
-bg-white
-
-text-center
-text-sm
-
-transition
-duration-500
-
-hover:-translate-y-2
-hover:shadow-2xl
-
-sm:mt-12
-sm:h-36
-sm:w-36
-sm:text-base
-
-max-sm:mt-8
-max-sm:h-28
-max-sm:w-28
-max-sm:text-sm
-"
-style="transition-delay:250ms;"
->
-
-お話を<br>
-聞かせてください。
-
-</a>
-
-
-</div>
-
-</section>
-
-
-
-<section
-class="
-bg-white
-py-20
-sm:py-24
-lg:py-28
-max-sm:py-14
-"
->
-
-<div
-class="
-mx-auto
-max-w-5xl
-px-5
-sm:px-8
-"
->
-
-
-<div
-class="
-contact-reveal
-text-center
-"
->
-
-
-<p
-class="
-tracking-[0.3em]
-text-[10px]
-text-neutral-500
-sm:text-xs
-"
->
-FAQ
-</p>
-
-
-<h2
-class="
-mt-3
-text-2xl
-text-neutral-900
-sm:text-3xl
-lg:text-4xl
-"
-style=""
->
-よくあるご相談
-</h2>
-
-
-</div>
-
-
-
-<div
-class="
-mt-10
-space-y-4
-sm:mt-12
-sm:space-y-5
-"
->
-
-
-<div
-class="
-contact-reveal
-rounded-[1.5rem]
-bg-[#faf8f3]
-p-6
-sm:p-7
-max-sm:rounded-xl
-max-sm:p-4
-"
->
-
-<h3
-class="
-text-base
-font-semibold
-sm:text-lg
-"
->
-まだ何をするか決まっていません。
-</h3>
-
-
-<p
-class="
-mt-3
-text-sm
-leading-7
-text-neutral-700
-sm:text-base
-sm:leading-8
-max-sm:mt-2
-max-sm:text-[12px]
-max-sm:leading-5
-"
->
-大丈夫です。
-
-「何か一緒にできそう」「こういうことをやってみたい」という段階からでも、お話をお聞かせください。
-</p>
-
-
-</div>
-
-
-
-<div
-class="
-contact-reveal
-rounded-[1.5rem]
-bg-[#faf8f3]
-p-6
-sm:p-7
-max-sm:rounded-xl
-max-sm:p-4
-"
->
-
-<h3
-class="
-text-base
-font-semibold
-sm:text-lg
-"
->
-個人でも大丈夫ですか？
-</h3>
-
-
-<p
-class="
-mt-3
-text-sm
-leading-7
-text-neutral-700
-sm:text-base
-sm:leading-8
-max-sm:mt-2
-max-sm:text-[12px]
-max-sm:leading-5
-"
->
-もちろんです。
-
-活動を始めたばかりのクリエイター様から、すでに多くの方に知られているインフルエンサー・配信者の方まで、ジャンルや活動規模を問わず歓迎しています。
-</p>
-
-
-</div>
-
-
-
-<div
-class="
-contact-reveal
-rounded-[1.5rem]
-bg-[#faf8f3]
-p-6
-sm:p-7
-max-sm:rounded-xl
-max-sm:p-4
-"
->
-
-<h3
-class="
-text-base
-font-semibold
-sm:text-lg
-"
->
-歴史や日本文化に関係ない内容でも大丈夫ですか？
-</h3>
-
-
-<p
-class="
-mt-3
-text-sm
-leading-7
-text-neutral-700
-sm:text-base
-sm:leading-8
-max-sm:mt-2
-max-sm:text-[12px]
-max-sm:leading-5
-"
->
-もちろんです。
-
-歴史・日本文化に関する活動だけでなく、YouTube、SNS、ゲーム、写真、映像、イベントなど、さまざまな分野でのコラボレーションやご相談を歓迎しています。
-</p>
-
-
-</div>
-
-
-
-<div
-class="
-contact-reveal
-rounded-[1.5rem]
-bg-[#faf8f3]
-p-6
-sm:p-7
-max-sm:rounded-xl
-max-sm:p-4
-"
->
-
-<h3
-class="
-text-base
-font-semibold
-sm:text-lg
-"
->
-すでに企画が決まっていて、協力してほしい場合も相談できますか？
-</h3>
-
-
-<p
-class="
-mt-3
-text-sm
-leading-7
-text-neutral-700
-sm:text-base
-sm:leading-8
-max-sm:mt-2
-max-sm:text-[12px]
-max-sm:leading-5
-"
->
-もちろんです。
-
-すでに企画・案件・プロジェクトの内容が決まっている場合も、その内容をお聞かせください。
-</p>
-
-
-</div>
-
-
-
-<div
-class="
-contact-reveal
-rounded-[1.5rem]
-bg-[#faf8f3]
-p-6
-sm:p-7
-max-sm:rounded-xl
-max-sm:p-4
-"
->
-
-<h3
-class="
-text-base
-font-semibold
-sm:text-lg
-"
->
-企業からの相談もできますか？
-</h3>
-
-
-<p
-class="
-mt-3
-text-sm
-leading-7
-text-neutral-700
-sm:text-base
-sm:leading-8
-max-sm:mt-2
-max-sm:text-[12px]
-max-sm:leading-5
-"
->
-はい、もちろんご相談いただけます。
-
-広告・SNS・映像・プロモーション・イベント・コンテンツ制作など、歴史や日本文化に限らず、企業様が取り組まれているさまざまな企画・活動についても内容に応じて協力いたします。
-</p>
-
-
-</div>
-
-
-</div>
-
-
-</div>
-
-
-</section>
-
-
-
-</main>
+  <main class="contact-page">
+    <section class="contact-hero">
+      <picture class="contact-picture">
+        <img src="/images/aizu.png" alt="福島県会津若松城をマイクラ和風で再現" fetchpriority="high" />
+      </picture>
+      <div class="contact-hero-content">
+        <p class="contact-kicker">CONTACT · NISHIKINO LAB</p>
+        <p class="contact-hero-note">LET'S TALK ABOUT YOUR IDEA</p>
+        <h1>　　</h1>
+        <p class="contact-hero-description">お仕事・ご依頼・コラボレーションなど、お気軽にご相談ください。</p>
+      </div>
+      <p class="contact-side-note">JAPAN · ARCHITECTURE · DIGITAL CREATION</p>
+      <a class="contact-scroll" href="#contact-details"><span></span>PICTURE - 福島県会津若松市追手町　会津若松/鶴ヶ城 - SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="contact-intro" id="contact-details">
+      <div class="contact-wrap">
+        <div class="contact-intro-heading">
+          <p class="contact-eyebrow">　　</p>
+          <h2>実物再現含むマイクラ建築制作依頼および各種案件をはじめ、様々なご相談をお待ちしています。</h2>
+          <p>内容がまだ具体的に決まっていない段階でも大丈夫です。まずはお気軽にお聞かせください。</p>
+        </div>
+        <div class="contact-category-grid">
+          {categories.map((item, index) => (
+            <article class="contact-category-card">
+              <div class="contact-card-meta"><span>{item.subtitle}</span><span>0{index + 1}</span></div>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+      <div class="contact-decoration" aria-hidden="true">ɞɞɞ˙˚</div>
+    </section>
+
+    <section class="contact-invitation">
+      <div class="contact-section-wrap">
+        <div class="contact-section-heading">
+          <p class="contact-eyebrow">INVITATION</p>
+          <h2>こんなお話を歓迎しています。</h2>
+          <p>小さなアイデアから大きな企画まで。「一緒に作ってみたい。」そんな気持ちを大切にしています。</p>
+        </div>
+        <div class="contact-invitation-grid">
+          {invitations.map((item) => (
+            <article class="contact-invitation-card">
+              <h3><span aria-hidden="true">{item.icon}</span> {item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-message">
+      <div class="contact-message-inner">
+        <p class="contact-eyebrow">MESSAGE</p>
+        <h2>一緒に、面白い景色を作りませんか。</h2>
+        <p class="contact-message-text">
+          歴史でも、ゲームでも、写真でも、映像でも。
+          <br /><br />
+          「こんな景色が見てみたい。」
+          <br /><br />
+          そんな想像から始まる出会いを楽しみにしています。
+        </p>
+        <div class="contact-actions">
+          <a class="contact-action-primary" href="/contact/mail/">メールアドレスを見る <span aria-hidden="true">↗</span></a>
+          <a class="contact-action-secondary" href="/contact/form/">お問い合わせフォーム <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-faq">
+      <div class="contact-section-wrap">
+        <div class="contact-section-heading">
+          <p class="contact-eyebrow">FAQ</p>
+          <h2>よくあるご相談</h2>
+        </div>
+        <div class="contact-faq-list">
+          {faqs.map((item) => (
+            <article class="contact-faq-item">
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
 
 <style>
-
-.contact-image{
-
-animation:
-contactFloat 10s ease-in-out infinite;
-
-transform-origin:center;
-
+.contact-page { padding-top: 82px; background: #fffdf9; color: #342b2a; }
+.contact-wrap, .contact-section-wrap { width: min(100% - 3rem, 1240px); margin-inline: auto; }
+.contact-hero { position: relative; min-height: clamp(590px, calc(100svh - 82px), 850px); overflow: hidden; color: white; background: #4a3a36; }
+.contact-picture, .contact-picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.contact-picture img { object-fit: cover; object-position: center 48%; }
+.contact-hero-content { position: relative; z-index: 1; width: min(100% - 3rem,1240px); margin: auto; padding: clamp(8rem,18vh,11rem) 0 9rem; }
+.contact-kicker { margin: 0 0 1.5rem; color: #f1d8cf; font-family: var(--font-ui); font-size: .66rem; letter-spacing: .24em; }
+.contact-hero-note { margin: 0 0 1.1rem; color: rgba(255,255,255,.75); font-family: var(--font-ui); font-size: .62rem; letter-spacing: .2em; }
+.contact-hero h1 { max-width: 850px; margin: 0; color: #fffaf6; font-size: clamp(2.4rem,5.5vw,4.8rem); font-weight: 500; line-height: 1.4; letter-spacing: .04em; text-shadow: 0 2px 20px rgba(0,0,0,.12); }
+.contact-hero-description { max-width: 680px; margin: 1.7rem 0 0; color: rgba(255,250,246,.9); font-size: clamp(.9rem,1.2vw,1.04rem); line-height: 2.1; letter-spacing: .04em; }
+.contact-hero-link { display: inline-flex; gap: 1rem; margin-top: 2.2rem; padding-bottom: .5rem; border-bottom: 1px solid rgba(255,255,255,.6); color: white; font-family: var(--font-ui); font-size: .78rem; letter-spacing: .08em; }
+.contact-side-note { position: absolute; z-index: 2; right: 2rem; top: 20%; writing-mode: vertical-rl; color: rgba(255,255,255,.72); font-family: var(--font-ui); font-size: .58rem; letter-spacing: .24em; }
+.contact-scroll { position: absolute; z-index: 2; left: max(1.5rem,calc((100vw - 1240px)/2)); bottom: 1.7rem; display: flex; align-items: center; gap: .8rem; color: rgba(255,255,255,.8); font-family: var(--font-ui); font-size: .58rem; letter-spacing: .18em; }
+.contact-scroll span { width: 2.7rem; height: 1px; background: rgba(255,255,255,.65); }
+.contact-intro, .contact-invitation, .contact-faq { position: relative; overflow: hidden; padding: clamp(5rem,9vw,8.5rem) 0; }
+.contact-intro { background: linear-gradient(135deg,#fffdf9,#fbf3ee 65%,#f8f1e9); }
+.contact-eyebrow { margin: 0; color: #a68d84; font-family: var(--font-ui); font-size: .62rem; letter-spacing: .22em; }
+.contact-intro-heading, .contact-section-heading { position: relative; z-index: 1; max-width: 760px; margin-bottom: 3rem; }
+.contact-intro-heading h2, .contact-section-heading h2, .contact-message h2 { margin: 1rem 0 .8rem; color: #342b2a; font-size: clamp(1.8rem,3.5vw,3rem); font-weight: 500; line-height: 1.5; }
+.contact-intro-heading > p:last-child, .contact-section-heading > p:last-child, .contact-message-text { color: #756b68; font-size: .94rem; line-height: 2.1; }
+.contact-category-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
+.contact-category-card, .contact-invitation-card, .contact-faq-item { border: 1px solid rgba(91,65,57,.1); border-radius: 1.2rem; background: rgba(255,255,255,.78); box-shadow: 0 12px 35px rgba(80,55,45,.045); }
+.contact-category-card { padding: clamp(1.5rem,3vw,2.3rem); }
+.contact-card-meta { display: flex; justify-content: space-between; color: #a68d84; font-family: var(--font-ui); font-size: .6rem; letter-spacing: .15em; }
+.contact-category-card h3 { margin: 1rem 0 .6rem; color: #342b2a; font-size: 1.35rem; font-weight: 500; }
+.contact-category-card > p, .contact-invitation-card > p, .contact-faq-item > p { margin: 0; color: #756b68; font-size: .88rem; line-height: 2; }
+.contact-decoration { position: absolute; right: 4%; bottom: -4rem; color: rgba(189,100,113,.055); font-family: var(--font-heading); font-size: 18rem; line-height: 1; pointer-events: none; }
+.contact-invitation { background: #fff; }
+.contact-section-heading { max-width: 850px; margin: 0 auto 3rem; text-align: center; }
+.contact-invitation-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.2rem; }
+.contact-invitation-card { padding: clamp(1.4rem,2.5vw,2rem); background: #faf8f3; }
+.contact-invitation-card h3 { margin: 0 0 1rem; color: #342b2a; font-size: 1.2rem; font-weight: 500; }
+.contact-invitation-card h3 span { margin-right: .25rem; }
+.contact-message { padding: clamp(5rem,9vw,8rem) 1.5rem; text-align: center; background: linear-gradient(135deg,#f8efed,#fffdf9 58%,#f7f0e5); }
+.contact-message-inner { width: min(100%,850px); margin-inline: auto; }
+.contact-message h2 { margin-top: 1.2rem; }
+.contact-message-text { margin: 1.8rem auto 0; max-width: 700px; }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2.4rem; }
+.contact-action-primary, .contact-action-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 1rem; min-height: 54px; padding: 0 1.7rem; font-family: var(--font-ui); font-size: .78rem; letter-spacing: .07em; transition: .25s ease; }
+.contact-action-primary { background: #493b39; color: white; }
+.contact-action-primary:hover { background: var(--vermilion); }
+.contact-action-secondary { border: 1px solid #8e7772; color: #493b39; background: rgba(255,255,255,.5); }
+.contact-action-secondary:hover { background: white; }
+.contact-faq { background: #fff; }
+.contact-faq .contact-section-heading { margin-bottom: 2.5rem; }
+.contact-faq-list { display: grid; gap: 1rem; }
+.contact-faq-item { padding: 1.6rem 1.8rem; background: #faf8f3; }
+.contact-faq-item h3 { margin: 0 0 .8rem; color: #342b2a; font-size: 1rem; font-weight: 600; }
+@media(max-width:760px) {
+  .contact-page { padding-top: 68px; }
+  .contact-wrap, .contact-section-wrap, .contact-hero-content { width: min(100% - 2.5rem,1240px); }
+  .contact-hero { min-height: min(760px,calc(100svh - 68px)); }
+  .contact-hero-content { padding: 7.5rem 0 8rem; }
+  .contact-hero h1 { font-size: clamp(2rem,8vw,3.3rem); }
+  .contact-hero-description { font-size: .84rem; }
+  .contact-side-note { display: none; }
+  .contact-scroll { left: 1.25rem; bottom: 1.3rem; font-size: .5rem; }
+  .contact-category-grid { grid-template-columns: 1fr; gap: .9rem; }
+  .contact-category-card { padding: 1.4rem; }
+  .contact-category-card h3 { font-size: 1.15rem; }
+  .contact-category-card > p, .contact-invitation-card > p { font-size: .82rem; }
+  .contact-decoration { right: -1rem; bottom: -2rem; font-size: 10rem; }
+  .contact-invitation-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; }
+  .contact-invitation-card { padding: 1rem; }
+  .contact-invitation-card h3 { font-size: .95rem; }
+  .contact-invitation-card > p { font-size: .75rem; line-height: 1.8; }
+  .contact-actions { flex-direction: column; align-items: stretch; }
+  .contact-action-primary, .contact-action-secondary { width: 100%; }
+  .contact-faq-item { padding: 1.2rem; }
+  .contact-faq-item h3 { font-size: .92rem; }
+  .contact-faq-item > p { font-size: .82rem; }
 }
-
-
-
-@keyframes contactFloat{
-
-0%{
-
-transform:
-translateY(0)
-scale(1.02);
-
-}
-
-
-50%{
-
-transform:
-translateY(-16px)
-scale(1.04);
-
-}
-
-
-100%{
-
-transform:
-translateY(0)
-scale(1.02);
-
-}
-
-}
-
-
-
-/* mobile animation adjustment */
-
-@media(max-width:640px){
-
-.contact-image{
-
-animation-duration:
-14s;
-
-}
-
-
-.contact-reveal{
-
-transform:
-translateY(35px)
-scale(.98);
-
-}
-
-}
-
-
-
-/* Editorial redesign — CONTACT */
-.contact-page { background:#fffdf9; color:#342b2a; }
-.contact-page .contact-hero { height:min(72vh,720px); min-height:510px; isolation:isolate; }
-.contact-page .contact-image { object-position:center 48%; }
-.contact-page .contact-hero-shade { position:absolute; inset:0; z-index:1; background:linear-gradient(90deg,rgba(31,24,22,.48),rgba(31,24,22,.12) 65%,rgba(31,24,22,.02)),linear-gradient(0deg,rgba(31,24,22,.18),transparent 48%); pointer-events:none; }
-.contact-page .contact-hero-copy { position:absolute; z-index:2; left:max(7vw,28px); top:50%; transform:translateY(-42%); color:#fff; }
-.contact-page .contact-hero-copy p { margin:0 0 24px; color:#f7d8d7; font:600 10px var(--font-ui); letter-spacing:.32em; }
-.contact-page .contact-hero-copy p span { margin-left:14px; color:rgba(255,255,255,.8); }
-.contact-page .contact-hero-copy h1 { margin:0; color:#fff; font-size:clamp(2.6rem,6vw,5.2rem); line-height:1.35; letter-spacing:.06em; text-shadow:0 3px 22px rgba(0,0,0,.18); }
-.contact-page .contact-hero-copy>span { display:block; margin-top:28px; color:rgba(255,255,255,.84); font:500 9px var(--font-ui); letter-spacing:.3em; }
-.contact-page section.bg-\[\#faf8f3\],.contact-page section.bg-\[\#f7f5ef\] { background:radial-gradient(ellipse at 8% 15%,rgba(244,223,225,.30),transparent 32rem),radial-gradient(ellipse at 92% 70%,rgba(242,226,195,.22),transparent 30rem),#fffdf9; }
-.contact-page section.bg-white { background:#fff!important; }
-.contact-page h1,.contact-page h2,.contact-page h3 { color:#342b2a; }
-.contact-page p.text-neutral-700 { color:#756b68; }
-.contact-page .contact-reveal.rounded-\[1\.25rem\],.contact-page .contact-reveal.rounded-\[1\.5rem\] { border:1px solid rgba(91,65,57,.10); background:rgba(255,255,255,.78); box-shadow:0 12px 34px rgba(91,65,57,.06); backdrop-filter:blur(14px); }
-.contact-page article.contact-reveal { border-radius:18px; }
-.contact-page .contact-reveal h3 { font-family:var(--font-heading); }
-.contact-page a.contact-reveal { border-color:rgba(189,100,113,.55); color:#8f4c58; box-shadow:0 12px 28px rgba(91,65,57,.08); }
-.contact-page a.contact-reveal:hover { background:#bd6471; border-color:#bd6471; color:#fff; }
-.contact-page section.bg-\[\#f7f5ef\] { background:linear-gradient(135deg,#f8efed,#fffdf9 58%,#f7f0e5)!important; }
-.contact-page .contact-reveal { opacity:0; transform:translateY(22px); transition:opacity .8s ease,transform .8s ease,box-shadow .35s ease; }
-.contact-page .contact-reveal.contact-show { opacity:1; transform:translateY(0); }
-@media(max-width:639px){.contact-page .contact-hero{height:66vh;min-height:460px;}.contact-page .contact-hero-copy{left:24px;right:20px;}.contact-page .contact-hero-copy p{font-size:9px;letter-spacing:.2em;}.contact-page .contact-hero-copy h1{font-size:clamp(2.25rem,10vw,3.1rem);}.contact-page section.py-24,.contact-page section.py-28{padding-top:58px;padding-bottom:58px;}.contact-page section.py-32{padding-top:68px;padding-bottom:68px;}}
 </style>
-
-
-
-<script>
-
-const observer = new IntersectionObserver((entries)=>{
-
-entries.forEach((entry)=>{
-
-
-if(!entry.isIntersecting) return;
-
-
-const el = entry.target;
-
-el.classList.add("contact-show");
-
-observer.unobserve(el);
-
-
-});
-
-
-},{
-
-threshold:0.18,
-
-rootMargin:"0px 0px -10% 0px"
-
-});
-
-
-
-document.querySelectorAll(".contact-reveal").forEach((el)=>{
-
-
-observer.observe(el);
-
-
-});
-
-
-</script>
-
-
-</Layout>

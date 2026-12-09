@@ -3,64 +3,108 @@ import Layout from "../../layouts/Layout.astro";
 
 const works = [
   {
-    title: "東京都 江戸城",
-    category: "城郭 22000+",
-    image: "/images/edocastle.webp",
-    link: "/edocastle/"
-  },
-  {
-    title: "初代試作江戸城",
-    category: "城郭",
-    image: "/images/nishikino-edo-1.webp",
-    link: "/nishikinoedocastle1/"
-  },
-  {
-    title: "二代目試作江戸城",
-    category: "城郭",
-    image: "/images/nishikino-edo2.jpg",
-    link: "/nishikinoedocastle2/"
-  },
-  {
-    title: "愛知県 名古屋城天守閣",
-    category: "城郭",
-    image: "/images/nagoya1.webp",
-    link: "/nagoyacastle/"
-  },
-  {
-    title: "大阪府 三代目大阪城天守閣",
-    category: "城郭 700+",
-    image: "/images/osaka3.webp",
-    link: "/osakacastle3/"
-  },
-  {
-    title: "広島県 福山城天守閣",
-    category: "城郭 500+",
-    image: "/images/fukuyama.webp",
-    link: "/fukuyamacastle/"
-  },
-  {
-    title: "元離宮二条城本丸（寛永行幸時）",
-    category: "城郭",
-    image: "/images/nijo.webp",
-    link: "https://x.com/NishikinoLab/status/2102337656806092947"
-  },
-  {
-    title: "熊本県 熊本城天守閣",
-    category: "城郭 1900+",
-    image: "/images/kumamoto.webp",
-    link: "/kumamotocastle/"
-  },
-  {
     title: "北海道 松前城",
-    category: "城郭",
+    category: "日本城郭",
     image: "/images/matumae.webp",
     link: "https://x.com/NishikinoLab/status/2119028322583933130"
   },
   {
     title: "青森県 弘前城",
-    category: "城郭",
-    image: "/images/hirosaki.webp",
+    category: "日本城郭",
+    image: "/images/hirosaki1.webp",
     link: "https://x.com/NishikinoLab/status/2120476539653669099"
+  },
+  {
+    title: "岩手県 盛岡城",
+    category: "日本城郭",
+    image: "/images/morioka.webp",
+    link: "https://x.com/NishikinoLab/status/2119028322583933130"
+  },
+  {
+    title: "宮城県 仙台城(2036年)",
+    category: "日本城郭",
+    image: "/images/sendai.webp",
+    link: "https://x.com/NishikinoLab/status/2124822314886017185"
+  },
+  {
+    title: "宮城県 白石城",
+    category: "日本城郭",
+    image: "/images/shiroishi.webp",
+    link: "https://x.com/NishikinoLab/status/2128449080959569978/"
+  },
+  {
+    title: "秋田県 久保田城",
+    category: "日本城郭",
+    image: "/images/kubota.webp",
+    link: "https://x.com/NishikinoLab/status/2129918755283349695"
+  },
+  {
+    title: "福島県 会津若松城 / 鶴ヶ城",
+    category: "日本城郭",
+    image: "/images/aizu3.webp",
+    link: "https://youtube.com/@nishikinolab"
+  },
+
+  
+   {
+    title: "栃木県 試作宇都宮城",
+    category: "日本城郭",
+    image: "/images/utunomiya1.webp",
+    link: "https://youtube.com/@nishikinolab"
+  },
+  {
+    title: "東京都千代田区 江戸城",
+    category: "日本城郭 22000+",
+    image: "/images/2026-11-27_08.22.13.png",
+    link: "/edocastle/"
+  },
+  {
+    title: "神奈川県 小田原城",
+    category: "日本城郭",
+    image: "/images/odawara1.webp",
+    link: "https://youtube.com/@nishikinolab"
+  },
+  {
+    title: "愛知県 名古屋城",
+    category: "日本城郭",
+    image: "/images/nagoya1.webp",
+    link: "/nagoyacastle/"
+  },
+  {
+    title: "京都府 寛永行幸時元離宮二条城",
+    category: "日本城郭",
+    image: "/images/nijo.webp",
+    link: "https://x.com/NishikinoLab/status/2102337656806092947"
+  },
+  {
+    title: "大阪府 三代目大阪城天守閣",
+    category: "日本城郭 700+",
+    image: "/images/osaka3.webp",
+    link: "/osakacastle3/"
+  },
+  {
+    title: "広島県 福山城天守閣",
+    category: "日本城郭 500+",
+    image: "/images/fukuyama.webp",
+    link: "/fukuyamacastle/"
+  },
+  {
+    title: "愛媛県 今治城",
+    category: "日本城郭",
+    image: "/images/imabari1.webp",
+    link: "https://youtube.com/@nishikinolab"
+  },
+  {
+    title: "熊本県 熊本城天守閣",
+    category: "日本城郭 1900+",
+    image: "/images/kumamoto.webp",
+    link: "/kumamotocastle/"
+  },
+  {
+    title: "波鯖 国宝 鉄火暮凪城",
+    category: "日本城郭 video1000000+",
+    image: "/images/nagino-x.webp",
+    link: "/tekkakurenagicastle/"
   },
   {
     title: "埼玉県川越一番街 蔵造りの町並み",
@@ -93,22 +137,58 @@ const works = [
     link: "https://www.pixiv.net/artworks/151972744"
   },
   {
-    title: "江戸城/皇居 二の丸庭園",
-    category: "和風・庭園 700+",
-    image: "/images/edoninomarugarden.webp",
-    link: "/edoninomarugarden/"
+    title: "初代試作江戸城",
+    category: "日本城郭",
+    image: "/images/nishikino-edo-1.webp",
+    link: "/nishikinoedocastle1/"
   },
   {
+    title: "二代目試作江戸城",
+    category: "日本城郭",
+    image: "/images/nishikino-edo2.jpg",
+    link: "/nishikinoedocastle2/"
+  },
+   {
     title: "江戸城二の丸御殿大奥",
     category: "和風建築",
     image: "/images/edoninomaruoo-ku.webp",
     link: "https://youtube.com/shorts/ZKAaiGfIskg"
   },
   {
-    title: "鹿苑寺舎利殿（金閣寺）",
+    title: "江戸城/皇居 二の丸庭園",
+    category: "和風・庭園 700+",
+    image: "/images/edoninomarugarden.webp",
+    link: "/edoninomarugarden/"
+  },
+  {
+    title: "お屋敷の庭にある池/仮称江戸城大奥新御殿庭園",
+    category: "和風・庭園 2400+",
+    image: "/images/edoteien1.webp",
+    link: "https://x.com/nishikinolab/status/1888172591984288139"
+  },
+  {
+    title: "鳥居のある池/仮称江戸城黒書院前庭園",
+    category: "和風・庭園 1300+",
+    image: "/images/toriike.webp",
+    link: "https://x.com/nishikinolab/status/1880188428681458161"
+  },
+   {
+    title: "川に架かる橋/江戸城吹上大池",
+    category: "和風・庭園 1800+",
+    image: "/images/hashi0.webp",
+    link: "https://x.com/nishikinolab/status/1916085352059588812/photo/1"
+  },
+  {
+    title: "京都府 北山鹿苑寺舎利殿(金閣寺)",
     category: "和風建築",
     image: "/images/kinkakuji.webp",
     link: "https://x.com/nishikinolab/status/2099110206856921348"
+  },
+  {
+    title: "大阪府 大阪万博公園太陽の塔",
+    category: "日本の名所",
+    image: "/images/sun.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
   },
   {
     title: "初音ミク",
@@ -134,17 +214,47 @@ const works = [
     image: "/images/galleon.webp",
     link: "https://x.com/nishikinolab/status/1869322087539851480/photo/1"
   },
-  {
-    title: "国宝 鉄火暮凪城",
-    category: "城郭 video1000000+",
-    image: "/images/nagino-0.webp",
-    link: "/tekkakurenagicastle/"
+    {
+    title: "和風店舗１軒目",
+    category: "商店・住宅 1000+",
+    image: "/images/shop1.webp",
+    link: "https://x.com/nishikinolab/status/1875499353521180779"
   },
   {
-    title: "川に架かる橋/江戸城吹上大池",
-    category: "和風・庭園 1800+",
-    image: "/images/hashi0.webp",
-    link: "https://x.com/nishikinolab/status/1916085352059588812/photo/1"
+    title: "和風店舗２軒目",
+    category: "商店・住宅 800+",
+    image: "/images/shop2.webp",
+    link: "https://x.com/nishikinolab/status/1877677518012252564/photo/1"
+  },
+  {
+    title: "和風店舗３軒目",
+    category: "商店・住宅 1100+",
+    image: "/images/shop3.webp",
+    link: "https://x.com/nishikinolab/status/1879090868466131426"
+  },
+  {
+    title: "和風店舗４軒目",
+    category: "商店・住宅 600+",
+    image: "/images/shop4.webp",
+    link: "https://x.com/nishikinolab/status/1881637201815199962/photo/1"
+  },
+   {
+    title: "みっふぃー蔵のきっちん＆べーかりー",
+    category: "商店・住宅",
+    image: "/images/miffy.webp",
+    link: "https://www.tiktok.com/@nishikinolab"
+  },
+   {
+    title: "和風店舗６軒目",
+    category: "商店・住宅 1800+",
+    image: "/images/syouten1.webp",
+    link: "https://x.com/nishikinolab/status/1886706477177389463"
+  },
+  {
+    title: "和風店舗８軒目",
+    category: "商店・住宅 600+",
+    image: "/images/shop8.webp",
+    link: "https://x.com/nishikinolab/status/1891071777717064054/photo/1"
   },
   {
     title: "ファンタジー和風高層湯屋",
@@ -157,12 +267,6 @@ const works = [
     category: "生き物 1100+",
     image: "/images/shark.webp",
     link: "https://www.planetminecraft.com/project/efw/"
-  },
-  {
-    title: "和風店舗６軒目",
-    category: "商店・住宅 1800+",
-    image: "/images/syouten1.webp",
-    link: "https://x.com/nishikinolab/status/1886706477177389463"
   },
   {
     title: "和風店舗20軒目",
@@ -187,12 +291,6 @@ const works = [
     category: "生き物",
     image: "/images/fly.webp",
     link: "https://www.tiktok.com/@nishikinolab"
-  },
-  {
-    title: "お屋敷の庭にある池/仮称江戸城大奥新御殿庭園",
-    category: "和風・庭園 2400+",
-    image: "/images/edoteien1.webp",
-    link: "https://x.com/nishikinolab/status/1888172591984288139"
   },
   {
     title: "川越 ミオカザロ蔵のまち店",
@@ -231,12 +329,6 @@ const works = [
     link: "https://x.com/nishikinolab/status/1889276728704717266/photo/1"
   },
   {
-    title: "みっふぃー蔵のきっちん＆べーかりー",
-    category: "商店・住宅",
-    image: "/images/miffy.webp",
-    link: "https://www.tiktok.com/@nishikinolab"
-  },
-  {
     title: "ジョンズブレンド 川越店 旧住宅時",
     category: "商店・住宅 700+",
     image: "/images/jons.webp",
@@ -273,46 +365,10 @@ const works = [
     link: "https://x.com/nishikinolab/status/1937470705714758135"
   },
   {
-    title: "和風店舗１軒目",
-    category: "商店・住宅 1000+",
-    image: "/images/shop1.webp",
-    link: "https://x.com/nishikinolab/status/1875499353521180779"
-  },
-  {
-    title: "鳥居のある池/仮称江戸城黒書院前庭園",
-    category: "和風・庭園 1300+",
-    image: "/images/toriike.webp",
-    link: "https://x.com/nishikinolab/status/1880188428681458161"
-  },
-  {
     title: "東坂御殿",
     category: "和風建築",
     image: "/images/tousakagoten.webp",
     link: "/tousakagoten/"
-  },
-  {
-    title: "和風店舗２軒目",
-    category: "商店・住宅 800+",
-    image: "/images/shop2.webp",
-    link: "https://x.com/nishikinolab/status/1877677518012252564/photo/1"
-  },
-  {
-    title: "和風店舗３軒目",
-    category: "商店・住宅 1100+",
-    image: "/images/shop3.webp",
-    link: "https://x.com/nishikinolab/status/1879090868466131426"
-  },
-  {
-    title: "和風店舗４軒目",
-    category: "商店・住宅 600+",
-    image: "/images/shop4.webp",
-    link: "https://x.com/nishikinolab/status/1881637201815199962/photo/1"
-  },
-  {
-    title: "和風店舗８軒目",
-    category: "商店・住宅 600+",
-    image: "/images/shop8.webp",
-    link: "https://x.com/nishikinolab/status/1891071777717064054/photo/1"
   },
   {
     title: "古墳 前方後円墳",
@@ -441,7 +497,7 @@ const works = [
           <p class="works-eyebrow">WORKS</p>
           <h2>作品紹介</h2>
           <p class="works-description">
-            制作した作品をまとめた専用ページです。日本の城郭や和風建築、
+            制作した作品をまとめた専用ページです。日本城郭や和風建築、
             和風の町並み、神社、庭園など、実在する建物や歴史考証をもとに再現・復元した景観から、
             ファンタジー、キャラクター造形まで幅広く掲載しています。
             <br />
@@ -522,13 +578,6 @@ const works = [
 
   .works-hero picture,
   .works-bg,
-  .works-hero-shade {
-    position: absolute;
-    inset: 0;
-    display: block;
-    width: 100%;
-    height: 100%;
-  }
 
   .works-bg {
     object-fit: cover;
@@ -537,21 +586,6 @@ const works = [
     user-select: none;
   }
 
-  .works-hero-shade {
-    z-index: 1;
-    background:
-      linear-gradient(
-        90deg,
-        rgba(34, 25, 24, 0.55),
-        rgba(34, 25, 24, 0.12) 62%,
-        rgba(34, 25, 24, 0.03)
-      ),
-      linear-gradient(
-        0deg,
-        rgba(30, 24, 22, 0.22),
-        transparent 45%
-      );
-  }
 
   .works-hero-copy {
     position: absolute;

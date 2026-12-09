@@ -4,27 +4,22 @@ import Layout from "../../../layouts/Layout.astro";
 ---
 
 <Layout
-  title="협업·프로젝트·미디어 소개 실적 (ACHIEVEMENTS) | 니시키노 공식 웹사이트"
-  description="작품의 국내외 미디어 소개, 외부 프로젝트 참여, 기업 및 크리에이터와의 협업 실적을 소개합니다. 고에도 가와고에 전통 거리, 에도성 복원 프로젝트, 아마테라스 서버 무한성 건축 기획 등 실제로 진행된 사례를 담았습니다."
+  title="협업·프로젝트·미디어 소개 실적（ACHIEVEMENTS）｜니시키노 공식 웹사이트 NISHIKINOLAB"
+  description="작품이 일본 및 해외 미디어에 소개된 실적과 외부 프로젝트 참여, 기업 및 크리에이터와의 협업 실적을 소개합니다. 고에도 가와고에 창고 거리, 에도성 복원 프로젝트, 아마테라스 서버 무한성 건축 기획 등 실제로 진행된 활동을 소개합니다."
 >
   <main class="achievements-page">
 
     <!-- HERO -->
     <section class="achievement-hero">
       <picture class="achievement-hero-picture">
-        <source
-          media="(max-width: 760px)"
-          srcset="/images/achievements-bg.webp"
-        />
         <img
           src="/images/matumae.webp"
-          alt="니시키노의 실적"
+          alt="홋카이도 마쓰마에성 혼마루 정문과 마쓰마에성 천수각"
           class="achievement-hero-bg"
           draggable="false"
+          fetchpriority="high"
         />
       </picture>
-
-
 
       <div class="achievement-hero-copy">
         <p class="eyebrow">
@@ -32,20 +27,20 @@ import Layout from "../../../layouts/Layout.astro";
           <span>— NISHIKINO LAB</span>
         </p>
 
+        <h1>   </h1>
+
         <span class="hero-caption">
           FEATURES / PROJECTS / MEDIA
         </span>
       </div>
 
-      <!-- HOME共通のマイクロテキスト -->
       <p class="hero-side-note" aria-hidden="true">
         COLLABORATION · PROJECTS · MEDIA FEATURES
       </p>
 
       <div class="hero-scroll" aria-hidden="true">
-       <i></i>
-        <span>PICTURE - 홋카이도 마쓰마에성 혼마루 문과 천수각 - SCROLL TO EXPLORE</span>
-       
+        <i></i>
+        <span>PICTURE - 홋카이도 마쓰마에성 혼마루 정문 + 마쓰마에성 천수각 - SCROLL TO EXPLORE</span>
       </div>
     </section>
 
@@ -57,16 +52,16 @@ import Layout from "../../../layouts/Layout.astro";
         <p class="section-label">EXTERNAL FEATURES & PROJECTS</p>
 
         <h2>
-          작품에서 확장되는<br />
+          작품을 통해 확장되는,<br />
           협업과 프로젝트의 기록.
         </h2>
 
         <p class="intro-description">
-          제작한 작품이 일본과 해외 뉴스 사이트 및 미디어에 소개되었으며,
-          외부 대규모 건축 기획에도 참여하는 등 다양한 활동을 진행했습니다.
+          제작한 작품이 일본 및 해외 뉴스 사이트와 미디어에 소개되었으며,
+          외부 대규모 건축 프로젝트에 참여하는 등 다양한 활동을 진행해 왔습니다.
           <br /><br />
           이곳에서는 미디어 소개와 외부 프로젝트 참여 등
-          실제로 이루어진 협업과 프로젝트를 소개합니다.
+          실제로 이루어진 협업 및 프로젝트를 소개합니다.
         </p>
 
         <div class="intro-bottom">
@@ -112,7 +107,7 @@ import Layout from "../../../layouts/Layout.astro";
               </h3>
 
               <p class="card-lead">
-                국내외 미디어에 소개된 작품
+                일본 및 해외 미디어에 소개된 작품
               </p>
 
               <div class="card-divider"></div>
@@ -124,17 +119,17 @@ import Layout from "../../../layouts/Layout.astro";
                 </summary>
 
                 <div class="details-content">
-                  사이타마현 가와고에시 사이와이초의
-                  <strong>고에도 가와고에 이치반가이 상점가 전통 창고 거리를</strong>
-                  실제 모습을 바탕으로 재현한 작품입니다.
+                  사이타마현 가와고에시 사이와이초에 위치한
+                  <strong>고에도 가와고에 이치반가이 상점가의 전통 창고 거리</strong>
+                  를 실제 모습을 바탕으로 재현한 작품입니다.
 
                   <br /><br />
 
-                  메이지 시대부터 이어진 거리와 건축 양식,
-                  지붕, 격자, 기와, 돌길까지 세부적으로 제작했으며,
+                  메이지 시대부터 이어져 온 거리 풍경과 건축 양식은 물론,
+                  지붕과 격자, 기와, 돌길까지 세부적으로 제작했습니다.
                   공개한 작품은 일본 뉴스 사이트
-                  ‘네토라보’를 비롯해
-                  일본과 해외의 여러 미디어에 소개되었습니다.
+                  '네토라보'를 비롯해
+                  일본 및 해외의 여러 미디어에 소개되었습니다.
                 </div>
               </details>
 
@@ -167,7 +162,7 @@ import Layout from "../../../layouts/Layout.astro";
             <div class="achievement-media">
               <iframe
                 src="https://www.youtube.com/embed/vALpinxBdxM"
-                title="에도성복원 프로젝트"
+                title="에도성 복원 프로젝트"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
@@ -188,7 +183,7 @@ import Layout from "../../../layouts/Layout.astro";
               </h3>
 
               <p class="card-lead">
-                제작 프로젝트가 국내외 미디어에 소개
+                제작 프로젝트가 일본 및 해외 미디어에 소개
               </p>
 
               <div class="card-divider"></div>
@@ -202,20 +197,20 @@ import Layout from "../../../layouts/Layout.astro";
                 <div class="details-content">
                   도쿄도 지요다구 일대에 자리했던
                   <strong>에도성</strong>
-                  에도성을 역사 자료, 옛 지도와 사진, 발굴 성과 및 문헌을 바탕으로
+                  을 역사 자료와 옛 지도, 옛 사진, 발굴 조사 성과 및 문헌 등을 바탕으로
                   디지털 공간에서 복원하는 장기 프로젝트입니다.
 
                   <br /><br />
 
-                  제작 범위는 고쿄 히가시교엔에만 한정되지 않고,
-                  혼마루, 니노마루, 산노마루, 니시노마루, 후키아게 교엔과
-                  외곽 및 성하 마을까지 포함한 광대한 에도성 공간을 대상으로 합니다.
+                  제작 범위는 고쿄 히가시교엔에만 한정되지 않으며,
+                  혼마루, 니노마루, 산노마루, 니시노마루, 후키아게 교엔을 비롯해
+                  성곽 외곽과 성하 마을까지 포함한 광대한 에도성 공간을 대상으로 합니다.
 
                   <br /><br />
 
                   제작 과정을 소개한 YouTube 영상은
-                  일본 뉴스 사이트 ‘네토라보’를 비롯해
-                  국내외 미디어에 소개되었습니다.
+                  일본 뉴스 사이트 '네토라보'를 비롯해
+                  일본 및 해외의 여러 미디어에 소개되었습니다.
                 </div>
               </details>
 
@@ -269,7 +264,7 @@ import Layout from "../../../layouts/Layout.astro";
               </h3>
 
               <p class="card-lead">
-                공식 기획 건축 설계 및 제작 참여
+                공식 프로젝트의 건축 설계 및 제작 참여
               </p>
 
               <div class="card-divider"></div>
@@ -284,21 +279,21 @@ import Layout from "../../../layouts/Layout.astro";
                   Minecraft 서버
                   <strong>아마테라스 서버</strong>
                   공식 채널에서 진행되는
-                  서바이벌 대규모 건축 기획에서
-                  인기 작품 ‘귀멸의 칼날’에 등장하는
+                  서바이벌 대규모 건축 프로젝트에서
+                  인기 작품 '귀멸의 칼날'에 등장하는
                   <strong>무한성</strong>
-                  무한성의 건축 설계와 제작에 참여했습니다.
+                  의 건축 설계와 제작에 참여했습니다.
 
                   <br /><br />
 
-                  ‘귀멸의 칼날’에 등장하는 무한성은
-                  공간이 상하좌우로 이어지는 독창적인 구조가 특징인 거대한 무대입니다.
+                  '귀멸의 칼날'에 등장하는 무한성은
+                  공간이 상하좌우로 연속되는 독창적인 구조가 특징인 거대한 무대입니다.
 
                   <br /><br />
 
-                  원작의 박진감을 재현해 완성한 무한성은
-                  아마테라스 서버 공식 YouTube 영상에서
-                  서바이벌 대규모 건축 기획 영상 중 하나로 공개되었습니다.
+                  원작의 압도적인 분위기를 재현해 완성한 무한성은
+                  아마테라스 서버 공식 YouTube 채널의
+                  서바이벌 대규모 건축 프로젝트 영상 중 하나로 공개되었습니다.
                 </div>
               </details>
 
@@ -340,10 +335,10 @@ import Layout from "../../../layouts/Layout.astro";
         </h2>
 
         <p>
-          성곽, 역사 건축, 거리 재현을 중심으로
-          앞으로도 새로운 작품을 제작하고 콘텐츠를 계속 선보이겠습니다.
+          성곽과 역사적 건축물, 거리 풍경의 재현을 중심으로
+          앞으로도 새로운 작품을 제작하고 콘텐츠를 선보이겠습니다.
           <br />
-          다양한 기획과 프로젝트를 통해 새로운 표현에 도전하겠습니다.
+          다양한 기획과 프로젝트를 통해 새로운 표현에 도전해 나가겠습니다.
         </p>
 
         <a href="/ko/works/" class="next-link">
@@ -364,7 +359,7 @@ import Layout from "../../../layouts/Layout.astro";
 
   <style>
     /* =========================================
-       ACHIEVEMENTS — EDITORIAL DESIGN
+       ACHIEVEMENTS
     ========================================= */
 
     .achievements-page {
@@ -376,6 +371,7 @@ import Layout from "../../../layouts/Layout.astro";
       --paper: #fffdf9;
       --paper-deep: #faf5ef;
 
+      padding-top: 82px;
       background: var(--paper);
       color: var(--ink);
       overflow: hidden;
@@ -402,7 +398,7 @@ import Layout from "../../../layouts/Layout.astro";
     }
 
     /* =========================================
-       HERO — HOME COMMON SIZE
+       HERO — HOME와 동일한 크기 및 구성
     ========================================= */
 
     .achievement-hero {
@@ -419,6 +415,8 @@ import Layout from "../../../layouts/Layout.astro";
       inset: 0;
       z-index: -2;
       display: block;
+      width: 100%;
+      height: 100%;
     }
 
     .achievement-hero-bg {
@@ -428,41 +426,22 @@ import Layout from "../../../layouts/Layout.astro";
       object-position: center 48%;
     }
 
-    .achievement-hero-shade {
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(35, 27, 25, .54) 0%,
-          rgba(35, 27, 25, .24) 48%,
-          rgba(35, 27, 25, .03) 100%
-        ),
-        linear-gradient(
-          0deg,
-          rgba(35, 27, 25, .23),
-          transparent 48%
-        );
-      pointer-events: none;
-    }
-
     .achievement-hero-copy {
       position: absolute;
       top: 50%;
-      left: max(8vw, calc((100vw - 1120px) / 2));
-      width: min(760px, 84%);
+      left: max(1.5rem, calc((100vw - 1240px) / 2));
+      width: min(850px, 84%);
       transform: translateY(-43%);
       color: #fff;
     }
 
     .achievement-hero-copy .eyebrow {
       margin: 0 0 28px;
-      color: #f4d7d9;
+      color: #f1d8cf;
       font-family: var(--font-ui), "LINE Seed JP", sans-serif;
-      font-size: 10px;
+      font-size: .66rem;
       font-weight: 600;
-      letter-spacing: .32em;
+      letter-spacing: .24em;
     }
 
     .achievement-hero-copy .eyebrow span {
@@ -472,13 +451,13 @@ import Layout from "../../../layouts/Layout.astro";
 
     .achievement-hero-copy h1 {
       margin: 0;
-      color: #fff;
+      color: #fffaf6;
       font-family: var(--font-heading), "モトヤアポロ", serif;
-      font-size: clamp(42px, 6.3vw, 82px);
+      font-size: clamp(2.55rem, 6vw, 5.4rem);
       font-weight: 500;
-      line-height: 1.35;
-      letter-spacing: .07em;
-      text-shadow: 0 3px 25px rgba(0, 0, 0, .17);
+      line-height: 1.5;
+      letter-spacing: .04em;
+      text-shadow: 0 2px 20px rgba(0, 0, 0, .12);
     }
 
     .achievement-hero-copy .hero-caption {
@@ -486,11 +465,11 @@ import Layout from "../../../layouts/Layout.astro";
       margin-top: 28px;
       color: rgba(255, 255, 255, .85);
       font-family: var(--font-ui), "LINE Seed JP", sans-serif;
-      font-size: 9px;
-      letter-spacing: .32em;
+      font-size: .66rem;
+      letter-spacing: .24em;
     }
 
-    /* HOME共通：右端の縦組みマイクロテキスト */
+    /* HOME 공통: 오른쪽 세로 텍스트 */
 
     .hero-side-note {
       position: absolute;
@@ -509,7 +488,7 @@ import Layout from "../../../layouts/Layout.astro";
       pointer-events: none;
     }
 
-    /* HOME共通：左下の横組みマイクロテキスト */
+    /* HOME 공통: 왼쪽 하단 스크롤 표시 */
 
     .hero-scroll {
       position: absolute;
@@ -530,6 +509,7 @@ import Layout from "../../../layouts/Layout.astro";
 
     .hero-scroll i {
       display: block;
+      flex: 0 0 auto;
       width: 2.7rem;
       height: 1px;
       background: rgba(255, 255, 255, .75);
@@ -1017,6 +997,11 @@ import Layout from "../../../layouts/Layout.astro";
     ========================================= */
 
     @media (max-width: 760px) {
+
+      .achievements-page {
+        padding-top: 68px;
+      }
+
       .achievement-hero {
         min-height: min(760px, calc(100svh - 68px));
       }

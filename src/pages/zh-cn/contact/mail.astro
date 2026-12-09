@@ -1,0 +1,28 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+---
+
+<Layout title="通过电子邮件联系 | NISHIKINO LAB" description="通过电子邮件联系">
+  <main class="mail-page">
+    <section class="mail-hero">
+      <p class="mail-eyebrow">CONTACT · EMAIL</p>
+      <h1>通过电子邮件联系</h1>
+      <p class="mail-label">电子邮箱地址</p>
+      <a class="mail-address" href="mailto:nishikino.business@gmail.com">nishikino.business@gmail.com</a>
+      <a class="mail-button" href="mailto:nishikino.business@gmail.com">打开邮件应用 <span aria-hidden="true">↗</span></a>
+      <a class="mail-back" href="/zh-cn/contact/">← 返回联系页面</a>
+    </section>
+  </main>
+</Layout>
+
+<style>
+.mail-page { min-height: 70vh; padding: 82px 1.5rem 5rem; display: grid; place-items: center; background: linear-gradient(135deg,#fffdf9,#fbf3ee 65%,#f8f1e9); }
+.mail-hero { width: min(100%,850px); padding: clamp(2rem,6vw,5rem); border: 1px solid rgba(255,255,255,.9); border-radius: 1.5rem; background: rgba(255,255,255,.72); text-align: center; box-shadow: 0 18px 50px rgba(80,55,45,.06); }
+.mail-eyebrow, .mail-label { color: #a68d84; font-family: var(--font-ui); font-size: .68rem; letter-spacing: .18em; }
+.mail-hero h1 { margin: 1.2rem 0 2.2rem; color: var(--ink); font-size: clamp(2rem,5vw,3.5rem); font-weight: 500; }
+.mail-label { margin-bottom: .8rem; }
+.mail-address { display: inline-block; color: #493b39; font-size: clamp(1.1rem,3vw,1.6rem); overflow-wrap: anywhere; }
+.mail-button { display: flex; width: fit-content; align-items: center; justify-content: center; gap: 1rem; margin: 2rem auto 0; padding: 1rem 1.5rem; background: #493b39; color: white; font-family: var(--font-ui); font-size: .78rem; letter-spacing: .08em; }
+.mail-back { display: inline-block; margin-top: 2rem; color: #756563; font-size: .8rem; }
+@media(max-width:760px) { .mail-page { padding-top: 68px; } }
+</style>
