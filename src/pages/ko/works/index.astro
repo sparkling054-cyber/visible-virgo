@@ -1,66 +1,109 @@
+
 ---
 import Layout from "../../../layouts/Layout.astro";
 
 const works = [
   {
-    title: "에도성",
-    category: "성곽 22000+",
-    image: "/images/edocastle.webp",
-    link: "/ko/edocastle/"
-  },
-  {
-    title: "초대 시험 제작 에도성",
-    category: "성곽",
-    image: "/images/nishikino-edo-1.webp",
-    link: "/ko/nishikinoedocastle1/"
-  },
-  {
-    title: "2대 시험 제작 에도성",
-    category: "성곽",
-    image: "/images/nishikino-edo2.jpg",
-    link: "/ko/nishikinoedocastle2/"
-  },
-  {
-    title: "나고야성 천수각",
-    category: "성곽",
-    image: "/images/nagoya1.webp",
-    link: "/ko/nagoyacastle/"
-  },
-  {
-    title: "3대 오사카성 천수각",
-    category: "성곽 700+",
-    image: "/images/osaka3.webp",
-    link: "/ko/osakacastle3/"
-  },
-  {
-    title: "후쿠야마성 천수각",
-    category: "성곽 500+",
-    image: "/images/fukuyama.webp",
-    link: "/ko/fukuyamacastle/"
-  },
-  {
-    title: "구 황실 별궁 니조성 혼마루 (간에이 행행 당시)",
-    category: "성곽",
-    image: "/images/nijo.webp",
-    link: "https://x.com/NishikinoLab/status/2102337656806092947"
-  },
-  {
-    title: "구마모토성 천수각",
-    category: "성곽 1900+",
-    image: "/images/kumamoto.webp",
-    link: "/ko/kumamotocastle/"
-  },
-  {
-    title: "마쓰마에성",
-    category: "성곽",
+    title: "홋카이도 마쓰마에성",
+    category: "일본 성곽",
     image: "/images/matumae.webp",
     link: "https://x.com/NishikinoLab/status/2119028322583933130"
   },
   {
-    title: "히로사키성",
-    category: "성곽",
-    image: "/images/hirosaki.webp",
+    title: "아오모리현 히로사키성",
+    category: "일본 성곽",
+    image: "/images/hirosaki1.webp",
     link: "https://x.com/NishikinoLab/status/2120476539653669099"
+  },
+  {
+    title: "이와테현 모리오카성",
+    category: "일본 성곽",
+    image: "/images/morioka.webp",
+    link: "https://x.com/NishikinoLab/status/2119028322583933130"
+  },
+  {
+    title: "미야기현 센다이성 (2036년)",
+    category: "일본 성곽",
+    image: "/images/sendai.webp",
+    link: "https://x.com/NishikinoLab/status/2124822314886017185"
+  },
+  {
+    title: "미야기현 시로이시성",
+    category: "일본 성곽",
+    image: "/images/shiroishi.webp",
+    link: "https://x.com/NishikinoLab/status/2128449080959569978/"
+  },
+  {
+    title: "아키타현 구보타성",
+    category: "일본 성곽",
+    image: "/images/kubota.webp",
+    link: "https://x.com/NishikinoLab/status/2129918755283349695"
+  },
+  {
+    title: "후쿠시마현 아이즈와카마쓰성 / 쓰루가성",
+    category: "일본 성곽",
+    image: "/images/aizu3.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "도치기현 우쓰노미야성 시험 제작",
+    category: "일본 성곽",
+    image: "/images/utunomiya1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "도쿄도 지요다구 에도성",
+    category: "일본 성곽 22000+",
+    image: "/images/2026-11-27_08.22.13.png",
+    link: "/ko/edocastle/"
+  },
+  {
+    title: "가나가와현 오다와라성",
+    category: "일본 성곽",
+    image: "/images/odawara1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "아이치현 나고야성",
+    category: "일본 성곽",
+    image: "/images/nagoya1.webp",
+    link: "/ko/nagoyacastle/"
+  },
+  {
+    title: "교토부 간에이 행행 당시의 구 황궁 니조성",
+    category: "일본 성곽",
+    image: "/images/nijo.webp",
+    link: "https://x.com/NishikinoLab/status/2102337656806092947"
+  },
+  {
+    title: "오사카부 3대 오사카성 천수각",
+    category: "일본 성곽 700+",
+    image: "/images/osaka3.webp",
+    link: "/ko/osakacastle3/"
+  },
+  {
+    title: "히로시마현 후쿠야마성 천수각",
+    category: "일본 성곽 500+",
+    image: "/images/fukuyama.webp",
+    link: "/ko/fukuyamacastle/"
+  },
+  {
+    title: "에히메현 이마바리성",
+    category: "일본 성곽",
+    image: "/images/imabari1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "구마모토현 구마모토성 천수각",
+    category: "일본 성곽 1900+",
+    image: "/images/kumamoto.webp",
+    link: "/ko/kumamotocastle/"
+  },
+  {
+    title: "나기사바 국보 철화暮凪성",
+    category: "일본 성곽 video1000000+",
+    image: "/images/nagino-x.webp",
+    link: "/ko/tekkakurenagicastle/"
   },
   {
     title: "사이타마현 가와고에 이치반가이 구라즈쿠리 거리",
@@ -70,12 +113,12 @@ const works = [
   },
   {
     title: "장엄한 신사",
-    category: "일본풍 신사 1800+",
+    category: "일본풍・신사 1800+",
     image: "/images/shrine.webp",
     link: "https://x.com/nishikinolab/status/1920026634553372917/photo/1"
   },
   {
-    title: "왕도의 물결 지붕 집",
+    title: "왕도 나미노야네의 귀여운 집",
     category: "판타지",
     image: "/images/fantasy-house.webp",
     link: "https://www.pixiv.net/artworks/151972817"
@@ -93,22 +136,154 @@ const works = [
     link: "https://www.pixiv.net/artworks/151972744"
   },
   {
-    title: "에도성 / 황거 니노마루 정원",
-    category: "일본풍 정원 700+",
-    image: "/images/edoninomarugarden.webp",
-    link: "/ko/edoninomarugarden/"
+    title: "나기사바 요새 도시의 세련된 집",
+    category: "판타지",
+    image: "/images/akaf.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "나기사바 요새 도시의 한 쌍의 세련된 집",
+    category: "판타지",
+    image: "/images/akaf2.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "마녀의 기묘한 집",
+    category: "판타지",
+    image: "/images/which.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "마녀의 여동생의 기묘한 집",
+    category: "판타지",
+    image: "/images/which2.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "가타치의 나라 유키네성",
+    category: "일본 성곽",
+    image: "/images/18860603_xl.webp",
+    link: "https://www.youtube.com/watch?v=pkU3PhVwoGE"
+  },
+  {
+    title: "붉은 일본풍 다리 / 유키네성 오테바시",
+    category: "일본풍・정원 1400+",
+    image: "/images/akahashi.webp",
+    link: "https://x.com/NishikinoLab/status/1942540233641451948/photo/1"
+  },
+  {
+    title: "나기사바 철화아야노마치 스즈하라역",
+    category: "판타지・일본풍",
+    image: "/images/station.webp",
+    link: "https://x.com/nishikinolab/status/1859493638851756243"
+  },
+  {
+    title: "나기사바 철화아야노마치 4층 여관",
+    category: "판타지・일본풍",
+    image: "/images/ryokan.webp",
+    link: "https://x.com/nishikinolab/status/1846831895486910632"
+  },
+  {
+    title: "초대 시험 제작 에도성",
+    category: "일본 성곽",
+    image: "/images/nishikino-edo-1.webp",
+    link: "/ko/nishikinoedocastle1/"
+  },
+  {
+    title: "2대 시험 제작 에도성",
+    category: "일본 성곽",
+    image: "/images/nishikino-edo2.jpg",
+    link: "/ko/nishikinoedocastle2/"
+  },
+  {
+    title: "구 작품 도사카 고텐",
+    category: "일본풍 저택",
+    image: "/images/tousakagoten.webp",
+    link: "/ko/tousakagoten/"
   },
   {
     title: "에도성 니노마루 어전 오오쿠",
-    category: "일본풍 건축",
+    category: "일본풍 저택",
     image: "/images/edoninomaruoo-ku.webp",
     link: "https://youtube.com/shorts/ZKAaiGfIskg"
   },
   {
-    title: "금각사",
-    category: "일본풍 건축",
+    title: "일본 성곽의 목조 다리 (에도성 다케바시몬 목교)",
+    category: "일본풍・풍경 1500+",
+    image: "/images/edohashi.webp",
+    link: "https://x.com/NishikinoLab/status/1959194131663884550/photo/1"
+  },
+  {
+    title: "에도성 / 황거 니노마루 정원",
+    category: "일본풍・정원 700+",
+    image: "/images/edoninomarugarden.webp",
+    link: "/ko/edoninomarugarden/"
+  },
+  {
+    title: "저택 정원의 연못 / 가칭 에도성 오오쿠 신어전 정원",
+    category: "일본풍・정원 2400+",
+    image: "/images/edoteien1.webp",
+    link: "https://x.com/nishikinolab/status/1888172591984288139"
+  },
+  {
+    title: "도리이가 있는 연못 / 가칭 에도성 구로쇼인 앞 정원",
+    category: "일본풍・정원 1300+",
+    image: "/images/toriike.webp",
+    link: "https://x.com/nishikinolab/status/1880188428681458161"
+  },
+  {
+    title: "가레산스이 정원",
+    category: "일본풍・정원 1200+",
+    image: "/images/kare.webp",
+    link: "https://x.com/NishikinoLab/status/1948311111297614313/photo/1"
+  },
+  {
+    title: "강 위에 놓인 다리 / 에도성 후키아게 대연못",
+    category: "일본풍・정원 1800+",
+    image: "/images/hashi0.webp",
+    link: "https://x.com/nishikinolab/status/1916085352059588812/photo/1"
+  },
+  {
+    title: "가시와기 가도",
+    category: "판타지・일본풍 거리 1000+",
+    image: "/images/kasiwagi.webp",
+    link: "https://x.com/NishikinoLab/status/1895794011761516946/photo/1"
+  },
+  {
+    title: "지요다 가도",
+    category: "판타지・일본풍 거리 1200+",
+    image: "/images/chiyodak.webp",
+    link: "https://x.com/NishikinoLab/status/1945840352860201410/photo/1"
+  },
+  {
+    title: "로쿠켄 신사",
+    category: "판타지・일본의 풍경 700+",
+    image: "/images/jinjya.webp",
+    link: "https://youtube.com/shorts/9a708GDagvU"
+  },
+  {
+    title: "도치기현 나스시오바라시 데가마 용수지",
+    category: "일본의 풍경 3200+",
+    image: "/images/suiro.webp",
+    link: "https://x.com/nishikinolab/status/1971849927937638610/photo/1"
+  },
+  {
+    title: "도쿄도 간에이지 오층탑",
+    category: "일본풍・일본의 명소",
+    image: "/images/kanei.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
+  },
+  {
+    title: "교토부 기타야마 로쿠온지 사리전 (금각사)",
+    category: "일본풍・일본의 명소",
     image: "/images/kinkakuji.webp",
     link: "https://x.com/nishikinolab/status/2099110206856921348"
+  },
+  {
+    title: "오사카부 오사카 엑스포 기념공원 태양의 탑",
+    category: "일본의 명소",
+    image: "/images/sun.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
   },
   {
     title: "하츠네 미쿠",
@@ -124,168 +299,30 @@ const works = [
   },
   {
     title: "군함 바사호",
-    category: "탈것",
+    category: "선박",
     image: "/images/vasa.webp",
     link: "https://www.planetminecraft.com/project/vasa-sweden-s-17th-century-battleship/"
   },
   {
     title: "전열함 소버린 오브 더 시즈",
-    category: "탈것",
+    category: "선박",
     image: "/images/galleon.webp",
     link: "https://x.com/nishikinolab/status/1869322087539851480/photo/1"
   },
   {
-    title: "국보 나기노성",
-    category: "성곽 video900000+",
-    image: "/images/nagino-0.webp",
-    link: "/ko/tekkakurenagicastle/"
-  },
-  {
-    title: "강 위에 놓인 다리 / 에도성 후키아게 대연못",
-    category: "일본풍・정원 1800+",
-    image: "/images/hashi0.webp",
-    link: "https://x.com/nishikinolab/status/1916085352059588812/photo/1"
-  },
-  {
-    title: "판타지 일본풍 고층 욕탕",
-    category: "일본풍・창작",
-    image: "/images/tou1.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "고래상어",
-    category: "생물 1100+",
-    image: "/images/shark.webp",
-    link: "https://www.planetminecraft.com/project/efw/"
-  },
-  {
-    title: "일본풍 상점 6번째",
-    category: "상점・주택 1800+",
-    image: "/images/syouten1.webp",
-    link: "https://x.com/nishikinolab/status/1886706477177389463"
-  },
-  {
-    title: "귀멸의 칼날 무한열차",
-    category: "탈것 1300+",
-    image: "/images/kisya.webp",
-    link: "https://x.com/nishikinolab/status/1915364165616836685/photo/1"
-  },
-  {
-    title: "마녀의 집",
-    category: "판타지",
-    image: "/images/which.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "디 엔드의 거대 나비",
-    category: "생물",
-    image: "/images/fly.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "저택 정원의 연못 / 가칭 에도성 오오쿠 신어전 정원",
-    category: "일본풍・정원 2400+",
-    image: "/images/edoteien1.webp",
-    link: "https://x.com/nishikinolab/status/1888172591984288139"
-  },
-  {
-    title: "가와고에 미오카자로 쿠라노마치점",
-    category: "상점・주택 800+",
-    image: "/images/miocasalo.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "후에키 간장 킨부에 직매점 가와고에점",
-    category: "상점・주택 600+",
-    image: "/images/kinbue.webp",
-    link: "https://x.com/nishikinolab/status/1902290046624874787/photo/1"
-  },
-  {
-    title: "부인복 이푸가오 가와고에점",
+    title: "일본풍 건물 0호점 야오야 고시키",
     category: "상점・주택 700+",
-    image: "/images/ifugao.webp",
-    link: "https://x.com/nishikinolab/status/1899053390908518633/photo/1"
+    image: "/images/wafu0.webp",
+    link: "https://x.com/NishikinoLab/status/1855871981755027883/photo/1"
   },
   {
-    title: "가와고에 이치반가이 동구리 공화국 가와고에점",
-    category: "상점・주택 1300+",
-    image: "/images/donguri.webp",
-    link: "https://x.com/nishikinolab/status/1897939512762024213"
-  },
-  {
-    title: "가와고에시 가와고에 주점 / 다키시마 가문 주택",
-    category: "상점・주택",
-    image: "/images/kawagoe-saketen.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "하나코지 가와고에 토키노카네점",
-    category: "상점・주택 900+",
-    image: "/images/hanakouji.webp",
-    link: "https://x.com/nishikinolab/status/1889276728704717266/photo/1"
-  },
-  {
-    title: "미피 쿠라노 키친 & 베이커리",
-    category: "상점・주택",
-    image: "/images/miffy.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "존스 블렌드 가와고에점 / 구 주택",
-    category: "상점・주택 700+",
-    image: "/images/jons.webp",
-    link: "https://x.com/nishikinolab/status/1892141707296432599/photo/1"
-  },
-  {
-    title: "스기 양봉원 가와고에점",
-    category: "상점・주택 500+",
-    image: "/images/hachimitsu.webp",
-    link: "https://youtube.com/shorts/2PZuwxOsdt8"
-  },
-  {
-    title: "과자 몬조안 쿠라노마치점",
-    category: "상점・주택 500+",
-    image: "/images/monzouan.webp",
-    link: "https://x.com/nishikinolab/status/1926580287858737664/photo/1"
-  },
-  {
-    title: "가와고에 이치반가이 오사와 가문 주택",
-    category: "상점・주택 2700+",
-    image: "/images/oosawa.webp",
-    link: "https://youtube.com/shorts/3CFcr55WSh0"
-  },
-  {
-    title: "이끼 낀 오래된 수로",
-    category: "풍경 3200+",
-    image: "/images/suiro.webp",
-    link: "https://x.com/nishikinolab/status/1971849927937638610/photo/1"
-  },
-  {
-    title: "여름 호수에 잠긴 철로",
-    category: "풍경 800+",
-    image: "/images/senro.webp",
-    link: "https://x.com/nishikinolab/status/1937470705714758135"
-  },
-  {
-    title: "일본풍 상점 1번째",
+    title: "일본풍 건물 1호점 음식점 아야메도",
     category: "상점・주택 1000+",
     image: "/images/shop1.webp",
     link: "https://x.com/nishikinolab/status/1875499353521180779"
   },
   {
-    title: "도리이가 있는 연못 / 가칭 에도성 쿠로쇼인 앞 정원",
-    category: "일본풍・정원 1300+",
-    image: "/images/toriike.webp",
-    link: "https://x.com/nishikinolab/status/1880188428681458161"
-  },
-  {
-    title: "토사카 고텐",
-    category: "일본풍 건축",
-    image: "/images/tousakagoten.webp",
-    link: "/ko/tousakagoten/"
-  },
-  {
-    title: "일본풍 상점 2번째",
+    title: "일본풍 건물 2호점 마루나 시장 구라노마치 출장점",
     category: "상점・주택 800+",
     image: "/images/shop2.webp",
     link: "https://x.com/nishikinolab/status/1877677518012252564/photo/1"
@@ -303,28 +340,154 @@ const works = [
     link: "https://x.com/nishikinolab/status/1881637201815199962/photo/1"
   },
   {
+    title: "미피 구라노 키친 & 베이커리",
+    category: "상점・주택",
+    image: "/images/miffy.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "일본풍 상점 6번째",
+    category: "상점・주택 1800+",
+    image: "/images/syouten1.webp",
+    link: "https://x.com/nishikinolab/status/1886706477177389463"
+  },
+  {
     title: "일본풍 상점 8번째",
     category: "상점・주택 600+",
     image: "/images/shop8.webp",
     link: "https://x.com/nishikinolab/status/1891071777717064054/photo/1"
   },
   {
+    title: "중후한 일본풍 건축 21번째",
+    category: "상점・주택",
+    image: "/images/shop21.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
+  },
+  {
+    title: "중후한 일본풍 건축 22번째",
+    category: "상점・주택",
+    image: "/images/shop22.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
+  },
+  {
+    title: "카페 카카카 가와고에점 / 불구 요시겐",
+    category: "상점・주택",
+    image: "/images/216468.webp",
+    link: "https://x.com/NishikinoLab/status/2112137384573964679"
+  },
+  {
+    title: "가와고에 미오카자로 구라노마치점",
+    category: "상점・주택 800+",
+    image: "/images/miocasalo.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "후에키 간장 킨부에 직매점 가와고에점",
+    category: "상점・주택 600+",
+    image: "/images/kinbue.webp",
+    link: "https://x.com/nishikinolab/status/1902290046624874787/photo/1"
+  },
+  {
+    title: "여성복 이푸가오 가와고에점",
+    category: "상점・주택 700+",
+    image: "/images/ifugao.webp",
+    link: "https://x.com/nishikinolab/status/1899053390908518633/photo/1"
+  },
+  {
+    title: "가와고에 이치반가이 동구리 공화국 가와고에점",
+    category: "상점・주택 1300+",
+    image: "/images/donguri.webp",
+    link: "https://x.com/nishikinolab/status/1897939512762024213/photo/1"
+  },
+  {
+    title: "가와고에시 가와고에 주점 / 다키시마 가문 주택",
+    category: "상점・주택",
+    image: "/images/kawagoe-saketen.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "하나코지 가와고에 토키노카네점",
+    category: "상점・주택 900+",
+    image: "/images/hanakouji.webp",
+    link: "https://x.com/nishikinolab/status/1889276728704717266/photo/1"
+  },
+  {
+    title: "존스 블렌드 가와고에점 (옛 주택)",
+    category: "상점・주택 700+",
+    image: "/images/jons.webp",
+    link: "https://x.com/nishikinolab/status/1892141707296432599/photo/1"
+  },
+  {
+    title: "꿀의 스기 양봉원 가와고에점",
+    category: "상점・주택 500+",
+    image: "/images/hachimitsu.webp",
+    link: "https://youtube.com/shorts/2PZuwxOsdt8"
+  },
+  {
+    title: "과자 몬조안 구라노마치점",
+    category: "상점・주택 500+",
+    image: "/images/monzouan.webp",
+    link: "https://x.com/nishikinolab/status/1926580287858737664/photo/1"
+  },
+  {
+    title: "가와고에 이치반가이 오사와 가문 주택",
+    category: "상점・주택 2700+",
+    image: "/images/oosawa.webp",
+    link: "https://youtube.com/shorts/3CFcr55WSh0"
+  },
+  {
+    title: "나기사바 철화아야노마치 명물 오층탑 목욕탕",
+    category: "판타지・일본풍",
+    image: "/images/tou1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "고래상어",
+    category: "생물 1100+",
+    image: "/images/shark.webp",
+    link: "https://www.planetminecraft.com/project/efw/"
+  },
+  {
+    title: "인도코브라",
+    category: "생물",
+    image: "/images/hebi.webp",
+    link: "https://youtube.com/shorts/f9_h8emxQ2Y"
+  },
+  {
+    title: "귀멸의 칼날 무한열차",
+    category: "탈것 1300+",
+    image: "/images/kisya.webp",
+    link: "https://x.com/nishikinolab/status/1915364165616836685/photo/1"
+  },
+  {
+    title: "엔드의 거대한 나비",
+    category: "생물",
+    image: "/images/fly.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "이끼 낀 일본풍 건축",
+    category: "상점・주택 2800+",
+    image: "/images/shopgreen1.webp",
+    link: "https://x.com/nishikinolab/status/1914260835444375791/photo/1"
+  },
+  {
+    title: "이끼 낀 일본풍 건축 2",
+    category: "상점・주택 1400+",
+    image: "/images/shopgreen.webp",
+    link: "https://x.com/nishikinolab/status/1951972097229832472/photo/1"
+  },
+  {
+    title: "여름 호수에 잠긴 철로",
+    category: "풍경 800+",
+    image: "/images/senro.webp",
+    link: "https://x.com/nishikinolab/status/1937470705714758135"
+  },
+  {
     title: "고분 / 전방후원분",
     category: "일본・고대",
     image: "/images/kofun.webp",
     link: "/ko/kofun/"
-  },
-  {
-    title: "판타지 4층 일본풍 료칸",
-    category: "일본풍・창작",
-    image: "/images/ryokan.webp",
-    link: "https://x.com/nishikinolab/status/1846831895486910632"
-  },
-  {
-    title: "판타지 일본풍 역",
-    category: "일본풍・창작",
-    image: "/images/station.webp",
-    link: "https://x.com/nishikinolab/status/1859493638851756243"
   },
   {
     title: "사랑앵무",
@@ -339,45 +502,15 @@ const works = [
     link: "https://www.youtube.com/@nishikinolab"
   },
   {
-    title: "이끼 낀 일본풍 건축 1번째",
-    category: "상점・주택 2800+",
-    image: "/images/shopgreen1.webp",
-    link: "https://x.com/nishikinolab/status/1914260835444375791/photo/1"
-  },
-  {
-    title: "이끼 낀 일본풍 건축 2번째",
-    category: "상점・주택 1400+",
-    image: "/images/shopgreen.webp",
-    link: "https://x.com/nishikinolab/status/1951972097229832472/photo/1"
-  },
-  {
-    title: "장엄한 고대 신사",
-    category: "일본풍・신사",
-    image: "/images/jinjya.webp",
-    link: "https://youtube.com/shorts/9a708GDagvU"
-  },
-  {
     title: "고양이 밈 MaxwellTheCat",
     category: "생물",
     image: "/images/cat.webp",
     link: "https://youtube.com/shorts/GLOjkjCk6W0"
   },
   {
-    title: "아마테・유즈리하",
+    title: "아마테 유즈리하",
     category: "캐릭터",
     image: "/images/yuzu.webp",
-    link: "#"
-  },
-  {
-    title: "스팀펑크 판타지 주택",
-    category: "판타지",
-    image: "/images/steam.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "요새 도시 판타지 주택",
-    category: "판타지",
-    image: "/images/aka.webp",
     link: "https://www.youtube.com/@nishikinolab"
   },
   {
@@ -385,17 +518,17 @@ const works = [
     category: "",
     image: "/images/12.webp",
     link: "/ko/first/"
-  },
+  }
 ];
 ---
 
 <Layout
   title="마인크래프트 작품 목록 (WORKS) | 니시키노 공식 웹사이트"
-  description="니시키노의 작품 목록입니다. 에도성과 구마모토성 등 일본 성곽과 전통 건축, 성하 마을, 무가 저택, 신사와 사찰, 정원, 거리 풍경부터 현대·판타지·캐릭터 조형까지 다양한 작품을 소개합니다."
+  description="니시키노의 작품 목록입니다. 에도성과 구마모토성 등 일본 성곽과 전통 건축, 성하 마을, 무가 저택, 신사와 사찰, 정원, 일본풍 거리부터 현대 건축, 판타지, 캐릭터 조형까지 다양한 작품을 소개합니다."
 >
   <main class="works-page">
     <section class="works-hero">
-      <picture>
+      <picture class="works-hero-picture">
         <source
           media="(max-width: 639px)"
           srcset="/images/works-bg-mobile.webp"
@@ -405,6 +538,7 @@ const works = [
           alt="작품 소개"
           class="works-bg"
           draggable="false"
+          fetchpriority="high"
         />
       </picture>
 
@@ -417,7 +551,7 @@ const works = [
 
       <a class="works-scroll" href="#works-collection" aria-label="작품 목록으로 이동">
         <span></span>
-        PICTURE - 에도성 혼마루 서쪽 하스이케 해자 - SCROLL TO EXPLORE
+        PICTURE - 도쿄도 지요다구 막부 말기 에도성 혼마루 서쪽 하스이케 해자 - SCROLL TO EXPLORE
       </a>
     </section>
 
@@ -435,9 +569,9 @@ const works = [
           <p class="works-eyebrow">WORKS</p>
           <h2>작품 소개</h2>
           <p class="works-description">
-            제작한 작품을 모아 소개하는 페이지입니다. 일본의 성곽과 전통 건축,
-            실제 건축물과 역사적 고증을 바탕으로 재현한 거리, 신사, 정원 등의 풍경부터
-            판타지 세계와 캐릭터 조형까지 폭넓게 수록했습니다.
+            지금까지 제작한 작품을 모아 소개하는 페이지입니다. 일본의 성곽과 전통 건축,
+            실제 건축물과 역사적 고증을 바탕으로 재현한 경관, 일본풍 거리와 신사, 정원부터
+            판타지 세계와 캐릭터 조형까지 폭넓은 작품을 수록했습니다.
             <br />
             마음에 드는 작품을 찾아보세요.
           </p>
@@ -514,8 +648,19 @@ const works = [
     background: #4a3a36;
   }
 
-  .works-hero picture,
-  .works-bg,
+  .works-hero-picture,
+  .works-hero-picture img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .works-hero-picture {
+    z-index: -1;
+    overflow: hidden;
+  }
 
   .works-bg {
     object-fit: cover;
@@ -896,6 +1041,27 @@ const works = [
 
     .works-card:hover .works-image {
       transform: none;
+    }
+  }
+
+  /* 스마트폰 및 터치 기기 */
+  @media (hover: none) and (pointer: coarse) {
+    .works-page .works-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 13px !important;
+    }
+
+    .works-page .works-card {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .works-page .works-title {
+      font-size: 12px;
+      writing-mode: horizontal-tb;
+      word-break: normal;
+      overflow-wrap: anywhere;
     }
   }
 </style>

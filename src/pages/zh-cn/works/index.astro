@@ -3,64 +3,106 @@ import Layout from "../../../layouts/Layout.astro";
 
 const works = [
   {
-    title: "江户城",
-    category: "城郭 22000+",
-    image: "/images/edocastle.webp",
-    link: "/zh-cn/edocastle/"
-  },
-  {
-    title: "第一代试作江户城",
-    category: "城郭",
-    image: "/images/nishikino-edo-1.webp",
-    link: "/zh-cn/nishikinoedocastle1/"
-  },
-  {
-    title: "第二代试作江户城",
-    category: "城郭",
-    image: "/images/nishikino-edo2.jpg",
-    link: "/zh-cn/nishikinoedocastle2/"
-  },
-  {
-    title: "名古屋城天守阁",
-    category: "城郭",
-    image: "/images/nagoya1.webp",
-    link: "/zh-cn/nagoyacastle/"
-  },
-  {
-    title: "第三代大阪城天守阁",
-    category: "城郭 700+",
-    image: "/images/osaka3.webp",
-    link: "/zh-cn/osakacastle3/"
-  },
-  {
-    title: "福山城天守阁",
-    category: "城郭 500+",
-    image: "/images/fukuyama.webp",
-    link: "/zh-cn/fukuyamacastle/"
-  },
-  {
-    title: "元离宫二条城本丸（宽永行幸时期）",
-    category: "城郭",
-    image: "/images/nijo.webp",
-    link: "https://x.com/NishikinoLab/status/2102337656806092947"
-  },
-  {
-    title: "熊本城天守阁",
-    category: "城郭 1900+",
-    image: "/images/kumamoto.webp",
-    link: "/zh-cn/kumamotocastle/"
-  },
-  {
-    title: "松前城",
-    category: "城郭",
+    title: "北海道 松前城",
+    category: "日本城郭",
     image: "/images/matumae.webp",
     link: "https://x.com/NishikinoLab/status/2119028322583933130"
   },
   {
-    title: "弘前城",
-    category: "城郭",
-    image: "/images/hirosaki.webp",
+    title: "青森县 弘前城",
+    category: "日本城郭",
+    image: "/images/hirosaki1.webp",
     link: "https://x.com/NishikinoLab/status/2120476539653669099"
+  },
+  {
+    title: "岩手县 盛冈城",
+    category: "日本城郭",
+    image: "/images/morioka.webp",
+    link: "https://x.com/NishikinoLab/status/2119028322583933130"
+  },
+  {
+    title: "宫城县 仙台城（2036年）",
+    category: "日本城郭",
+    image: "/images/sendai.webp",
+    link: "https://x.com/NishikinoLab/status/2124822314886017185"
+  },
+  {
+    title: "宫城县 白石城",
+    category: "日本城郭",
+    image: "/images/shiroishi.webp",
+    link: "https://x.com/NishikinoLab/status/2128449080959569978/"
+  },
+  {
+    title: "秋田县 久保田城",
+    category: "日本城郭",
+    image: "/images/kubota.webp",
+    link: "https://x.com/NishikinoLab/status/2129918755283349695"
+  },
+  {
+    title: "福岛县 会津若松城／鹤之城",
+    category: "日本城郭",
+    image: "/images/aizu3.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "栃木县 试作宇都宫城",
+    category: "日本城郭",
+    image: "/images/utunomiya1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "东京都千代田区 江户城",
+    category: "日本城郭 22000+",
+    image: "/images/2026-11-27_08.22.13.png",
+    link: "/zh-cn/edocastle/"
+  },
+  {
+    title: "神奈川县 小田原城",
+    category: "日本城郭",
+    image: "/images/odawara1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "爱知县 名古屋城",
+    category: "日本城郭",
+    image: "/images/nagoya1.webp",
+    link: "/zh-cn/nagoyacastle/"
+  },
+  {
+    title: "京都府 宽永行幸时期的元离宫二条城",
+    category: "日本城郭",
+    image: "/images/nijo.webp",
+    link: "https://x.com/NishikinoLab/status/2102337656806092947"
+  },
+  {
+    title: "大阪府 第三代大阪城天守阁",
+    category: "日本城郭 700+",
+    image: "/images/osaka3.webp",
+    link: "/zh-cn/osakacastle3/"
+  },
+  {
+    title: "广岛县 福山城天守阁",
+    category: "日本城郭 500+",
+    image: "/images/fukuyama.webp",
+    link: "/zh-cn/fukuyamacastle/"
+  },
+  {
+    title: "爱媛县 今治城",
+    category: "日本城郭",
+    image: "/images/imabari1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "熊本县 熊本城天守阁",
+    category: "日本城郭 1900+",
+    image: "/images/kumamoto.webp",
+    link: "/zh-cn/kumamotocastle/"
+  },
+  {
+    title: "波鲭 国宝 铁火暮凪城",
+    category: "日本城郭 视频1000000+",
+    image: "/images/nagino-x.webp",
+    link: "/zh-cn/tekkakurenagicastle/"
   },
   {
     title: "埼玉县川越一番街 藏造风格街景",
@@ -75,7 +117,7 @@ const works = [
     link: "https://x.com/nishikinolab/status/1920026634553372917/photo/1"
   },
   {
-    title: "王都：波浪形屋顶的房子",
+    title: "王都 波浪屋顶的可爱住宅",
     category: "幻想",
     image: "/images/fantasy-house.webp",
     link: "https://www.pixiv.net/artworks/151972817"
@@ -87,10 +129,88 @@ const works = [
     link: "https://www.pixiv.net/artworks/151972815"
   },
   {
-    title: "红叶与弯月的可爱小屋",
+    title: "红叶与新月的可爱住宅",
     category: "幻想",
     image: "/images/kawaii.webp",
     link: "https://www.pixiv.net/artworks/151972744"
+  },
+  {
+    title: "波鲭 要塞都市的时尚住宅",
+    category: "幻想",
+    image: "/images/akaf.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "波鲭 要塞都市的双子时尚住宅",
+    category: "幻想",
+    image: "/images/akaf2.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "魔女的奇妙住宅",
+    category: "幻想",
+    image: "/images/which.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "魔女妹妹的奇妙住宅",
+    category: "幻想",
+    image: "/images/which2.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "形之国 雪音城",
+    category: "日本城郭",
+    image: "/images/18860603_xl.webp",
+    link: "https://www.youtube.com/watch?v=pkU3PhVwoGE"
+  },
+  {
+    title: "红色日式桥梁／雪音城大手桥",
+    category: "日式・庭园 1400+",
+    image: "/images/akahashi.webp",
+    link: "https://x.com/NishikinoLab/status/1942540233641451948/photo/1"
+  },
+  {
+    title: "波鲭 铁火绫乃町 铃原车站",
+    category: "幻想・日式",
+    image: "/images/station.webp",
+    link: "https://x.com/nishikinolab/status/1859493638851756243"
+  },
+  {
+    title: "波鲭 铁火绫乃町 四层旅馆",
+    category: "幻想・日式",
+    image: "/images/ryokan.webp",
+    link: "https://x.com/nishikinolab/status/1846831895486910632"
+  },
+  {
+    title: "第一代试作江户城",
+    category: "日本城郭",
+    image: "/images/nishikino-edo-1.webp",
+    link: "/zh-cn/nishikinoedocastle1/"
+  },
+  {
+    title: "第二代试作江户城",
+    category: "日本城郭",
+    image: "/images/nishikino-edo2.jpg",
+    link: "/zh-cn/nishikinoedocastle2/"
+  },
+  {
+    title: "旧作品 东坂御殿",
+    category: "日式宅邸",
+    image: "/images/tousakagoten.webp",
+    link: "/zh-cn/tousakagoten/"
+  },
+  {
+    title: "江户城二之丸御殿 大奥",
+    category: "日式宅邸",
+    image: "/images/edoninomaruoo-ku.webp",
+    link: "https://youtube.com/shorts/ZKAaiGfIskg"
+  },
+  {
+    title: "日本城郭的木桥（江户城竹桥门木桥）",
+    category: "日式・景观 1500+",
+    image: "/images/edohashi.webp",
+    link: "https://x.com/NishikinoLab/status/1959194131663884550/photo/1"
   },
   {
     title: "江户城／皇居 二之丸庭园",
@@ -99,16 +219,70 @@ const works = [
     link: "/zh-cn/edoninomarugarden/"
   },
   {
-    title: "江户城二之丸御殿 大奥",
-    category: "日式建筑",
-    image: "/images/edoninomaruoo-ku.webp",
-    link: "https://youtube.com/shorts/ZKAaiGfIskg"
+    title: "宅邸庭院中的池塘／暂称江户城大奥新御殿庭园",
+    category: "日式・庭园 2400+",
+    image: "/images/edoteien1.webp",
+    link: "https://x.com/nishikinolab/status/1888172591984288139"
   },
   {
-    title: "金阁寺（鹿苑寺舍利殿）",
-    category: "日式建筑",
+    title: "鸟居池塘／暂称江户城黑书院前庭园",
+    category: "日式・庭园 1300+",
+    image: "/images/toriike.webp",
+    link: "https://x.com/nishikinolab/status/1880188428681458161"
+  },
+  {
+    title: "枯山水庭园",
+    category: "日式・庭园 1200+",
+    image: "/images/kare.webp",
+    link: "https://x.com/NishikinoLab/status/1948311111297614313/photo/1"
+  },
+  {
+    title: "河流上的桥梁／江户城吹上大池",
+    category: "日式・庭园 1800+",
+    image: "/images/hashi0.webp",
+    link: "https://x.com/nishikinolab/status/1916085352059588812/photo/1"
+  },
+  {
+    title: "柏木街道",
+    category: "幻想・日式街景 1000+",
+    image: "/images/kasiwagi.webp",
+    link: "https://x.com/NishikinoLab/status/1895794011761516946/photo/1"
+  },
+  {
+    title: "千代田街道",
+    category: "幻想・日式街景 1200+",
+    image: "/images/chiyodak.webp",
+    link: "https://x.com/NishikinoLab/status/1945840352860201410/photo/1"
+  },
+  {
+    title: "六间神社",
+    category: "幻想・日本风景 700+",
+    image: "/images/jinjya.webp",
+    link: "https://youtube.com/shorts/9a708GDagvU"
+  },
+  {
+    title: "栃木县那须盐原市 出釜涌水地",
+    category: "日本风景 3200+",
+    image: "/images/suiro.webp",
+    link: "https://x.com/nishikinolab/status/1971849927937638610/photo/1"
+  },
+  {
+    title: "东京都 宽永寺五重塔",
+    category: "日式・日本名胜",
+    image: "/images/kanei.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
+  },
+  {
+    title: "京都府 北山鹿苑寺舍利殿（金阁寺）",
+    category: "日式・日本名胜",
     image: "/images/kinkakuji.webp",
     link: "https://x.com/nishikinolab/status/2099110206856921348"
+  },
+  {
+    title: "大阪府 大阪世博纪念公园 太阳之塔",
+    category: "日本名胜",
+    image: "/images/sun.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
   },
   {
     title: "初音未来",
@@ -123,70 +297,82 @@ const works = [
     link: "https://www.youtube.com/@nishikinolab"
   },
   {
-    title: "军舰瓦萨号",
-    category: "交通工具",
+    title: "瓦萨号战舰",
+    category: "船舶",
     image: "/images/vasa.webp",
     link: "https://www.planetminecraft.com/project/vasa-sweden-s-17th-century-battleship/"
   },
   {
     title: "战列舰 海上君王号",
-    category: "交通工具",
+    category: "船舶",
     image: "/images/galleon.webp",
     link: "https://x.com/nishikinolab/status/1869322087539851480/photo/1"
   },
   {
-    title: "国宝 凪之城",
-    category: "城郭 视频900000+",
-    image: "/images/nagino-0.webp",
-    link: "/zh-cn/tekkakurenagicastle/"
+    title: "日式建筑第零号 八百屋小志木",
+    category: "商店・住宅 700+",
+    image: "/images/wafu0.webp",
+    link: "https://x.com/NishikinoLab/status/1855871981755027883/photo/1"
   },
   {
-    title: "横跨河流的桥／江户城吹上大池",
-    category: "日式・庭园 1800+",
-    image: "/images/hashi0.webp",
-    link: "https://x.com/nishikinolab/status/1916085352059588812/photo/1"
+    title: "日式建筑第一家 餐饮店 菖蒲堂",
+    category: "商店・住宅 1000+",
+    image: "/images/shop1.webp",
+    link: "https://x.com/nishikinolab/status/1875499353521180779"
   },
   {
-    title: "幻想日式高层浴场",
-    category: "日式・原创",
-    image: "/images/tou1.webp",
+    title: "日式建筑第二家 丸奈市场藏之町分店",
+    category: "商店・住宅 800+",
+    image: "/images/shop2.webp",
+    link: "https://x.com/nishikinolab/status/1877677518012252564/photo/1"
+  },
+  {
+    title: "日式商铺第三家",
+    category: "商店・住宅 1100+",
+    image: "/images/shop3.webp",
+    link: "https://x.com/nishikinolab/status/1879090868466131426"
+  },
+  {
+    title: "日式商铺第四家",
+    category: "商店・住宅 600+",
+    image: "/images/shop4.webp",
+    link: "https://x.com/nishikinolab/status/1881637201815199962/photo/1"
+  },
+  {
+    title: "Miffy 藏之厨房＆面包店",
+    category: "商店・住宅",
+    image: "/images/miffy.webp",
     link: "https://www.youtube.com/@nishikinolab"
   },
   {
-    title: "鲸鲨",
-    category: "生物 1100+",
-    image: "/images/shark.webp",
-    link: "https://www.planetminecraft.com/project/efw/"
-  },
-  {
-    title: "第六家日式商铺",
+    title: "日式商铺第六家",
     category: "商店・住宅 1800+",
     image: "/images/syouten1.webp",
     link: "https://x.com/nishikinolab/status/1886706477177389463"
   },
   {
-    title: "鬼灭之刃 无限列车",
-    category: "交通工具 1300+",
-    image: "/images/kisya.webp",
-    link: "https://x.com/nishikinolab/status/1915364165616836685/photo/1"
+    title: "日式商铺第八家",
+    category: "商店・住宅 600+",
+    image: "/images/shop8.webp",
+    link: "https://x.com/nishikinolab/status/1891071777717064054/photo/1"
   },
   {
-    title: "魔女之家",
-    category: "幻想",
-    image: "/images/which.webp",
-    link: "https://www.youtube.com/@nishikinolab"
+    title: "厚重风格日式建筑第二十一家",
+    category: "商店・住宅",
+    image: "/images/shop21.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
   },
   {
-    title: "末地巨型蝴蝶",
-    category: "生物",
-    image: "/images/fly.webp",
-    link: "https://www.youtube.com/@nishikinolab"
+    title: "厚重风格日式建筑第二十二家",
+    category: "商店・住宅",
+    image: "/images/shop22.webp",
+    link: "https://www.youtube.com/playlist?list=PLD1fiiDq7ChSa00oHzh_QqMS1lRU7G3TF"
   },
   {
-    title: "宅邸庭院中的池塘／暂称江户城大奥新御殿庭园",
-    category: "日式・庭园 2400+",
-    image: "/images/edoteien1.webp",
-    link: "https://x.com/nishikinolab/status/1888172591984288139"
+    title: "Cafe QaQaQa 川越店／佛具 吉源",
+    category: "商店・住宅",
+    image: "/images/216468.webp",
+    link: "https://x.com/NishikinoLab/status/2112137384573964679"
   },
   {
     title: "川越 Mio Casalo 藏之町店",
@@ -204,13 +390,13 @@ const works = [
     title: "妇人服 Ifugao 川越店",
     category: "商店・住宅 700+",
     image: "/images/ifugao.webp",
-    link: "https://x.com/nishikinolab/status/1899053390908518633"
+    link: "https://x.com/nishikinolab/status/1899053390908518633/photo/1"
   },
   {
     title: "川越一番街 橡子共和国川越店",
     category: "商店・住宅 1300+",
     image: "/images/donguri.webp",
-    link: "https://x.com/nishikinolab/status/1897939512762024213"
+    link: "https://x.com/nishikinolab/status/1897939512762024213/photo/1"
   },
   {
     title: "川越市 河越酒店／泷岛家住宅",
@@ -225,19 +411,13 @@ const works = [
     link: "https://x.com/nishikinolab/status/1889276728704717266/photo/1"
   },
   {
-    title: "Miffy 藏之厨房＆面包店",
-    category: "商店・住宅",
-    image: "/images/miffy.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "John's Blend 川越店 旧住宅时期",
+    title: "John's Blend 川越店（旧住宅时期）",
     category: "商店・住宅 700+",
     image: "/images/jons.webp",
     link: "https://x.com/nishikinolab/status/1892141707296432599/photo/1"
   },
   {
-    title: "杉养蜂园蜂蜜 川越店",
+    title: "杉养蜂园 川越店",
     category: "商店・住宅 500+",
     image: "/images/hachimitsu.webp",
     link: "https://youtube.com/shorts/2PZuwxOsdt8"
@@ -255,10 +435,46 @@ const works = [
     link: "https://youtube.com/shorts/3CFcr55WSh0"
   },
   {
-    title: "长满青苔的古老水渠",
-    category: "风景 3200+",
-    image: "/images/suiro.webp",
-    link: "https://x.com/nishikinolab/status/1971849927937638610/photo/1"
+    title: "波鲭 铁火绫乃町名物 五重塔浴场",
+    category: "幻想・日式",
+    image: "/images/tou1.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "鲸鲨",
+    category: "生物 1100+",
+    image: "/images/shark.webp",
+    link: "https://www.planetminecraft.com/project/efw/"
+  },
+  {
+    title: "印度眼镜蛇",
+    category: "生物",
+    image: "/images/hebi.webp",
+    link: "https://youtube.com/shorts/f9_h8emxQ2Y"
+  },
+  {
+    title: "鬼灭之刃 无限列车",
+    category: "交通工具 1300+",
+    image: "/images/kisya.webp",
+    link: "https://x.com/nishikinolab/status/1915364165616836685/photo/1"
+  },
+  {
+    title: "末地的巨型蝴蝶",
+    category: "生物",
+    image: "/images/fly.webp",
+    link: "https://www.youtube.com/@nishikinolab"
+  },
+  {
+    title: "长满青苔的日式建筑",
+    category: "商店・住宅 2800+",
+    image: "/images/shopgreen1.webp",
+    link: "https://x.com/nishikinolab/status/1914260835444375791/photo/1"
+  },
+  {
+    title: "长满青苔的日式建筑 2",
+    category: "商店・住宅 1400+",
+    image: "/images/shopgreen.webp",
+    link: "https://x.com/nishikinolab/status/1951972097229832472/photo/1"
   },
   {
     title: "沉入夏日湖中的铁轨",
@@ -267,64 +483,10 @@ const works = [
     link: "https://x.com/nishikinolab/status/1937470705714758135"
   },
   {
-    title: "第一家日式商铺",
-    category: "商店・住宅 1000+",
-    image: "/images/shop1.webp",
-    link: "https://x.com/nishikinolab/status/1875499353521180779"
-  },
-  {
-    title: "有鸟居的池塘／暂称江户城黑书院前庭园",
-    category: "日式・庭园 1300+",
-    image: "/images/toriike.webp",
-    link: "https://x.com/nishikinolab/status/1880188428681458161"
-  },
-  {
-    title: "东坂御殿",
-    category: "日式建筑",
-    image: "/images/tousakagoten.webp",
-    link: "/zh-cn/tousakagoten/"
-  },
-  {
-    title: "第二家日式商铺",
-    category: "商店・住宅 800+",
-    image: "/images/shop2.webp",
-    link: "https://x.com/nishikinolab/status/1877677518012252564/photo/1"
-  },
-  {
-    title: "第三家日式商铺",
-    category: "商店・住宅 1100+",
-    image: "/images/shop3.webp",
-    link: "https://x.com/nishikinolab/status/1879090868466131426"
-  },
-  {
-    title: "第四家日式商铺",
-    category: "商店・住宅 600+",
-    image: "/images/shop4.webp",
-    link: "https://x.com/nishikinolab/status/1881637201815199962/photo/1"
-  },
-  {
-    title: "第八家日式商铺",
-    category: "商店・住宅 600+",
-    image: "/images/shop8.webp",
-    link: "https://x.com/nishikinolab/status/1891071777717064054/photo/1"
-  },
-  {
     title: "古坟 前方后圆坟",
     category: "日本・古代",
     image: "/images/kofun.webp",
     link: "/zh-cn/kofun/"
-  },
-  {
-    title: "幻想四层日式旅馆",
-    category: "日式・原创",
-    image: "/images/ryokan.webp",
-    link: "https://x.com/nishikinolab/status/1846831895486910632"
-  },
-  {
-    title: "幻想日式车站",
-    category: "日式・原创",
-    image: "/images/station.webp",
-    link: "https://x.com/nishikinolab/status/1859493638851756243"
   },
   {
     title: "虎皮鹦鹉",
@@ -339,24 +501,6 @@ const works = [
     link: "https://www.youtube.com/@nishikinolab"
   },
   {
-    title: "长满青苔的日式建筑 1",
-    category: "商店・住宅 2800+",
-    image: "/images/shopgreen1.webp",
-    link: "https://x.com/nishikinolab/status/1914260835444375791/photo/1"
-  },
-  {
-    title: "长满青苔的日式建筑 2",
-    category: "商店・住宅 1400+",
-    image: "/images/shopgreen.webp",
-    link: "https://x.com/nishikinolab/status/1951972097229832472/photo/1"
-  },
-  {
-    title: "庄严的古老神社",
-    category: "日式・神社",
-    image: "/images/jinjya.webp",
-    link: "https://youtube.com/shorts/9a708GDagvU"
-  },
-  {
     title: "猫咪表情包 MaxwellTheCat",
     category: "生物",
     image: "/images/cat.webp",
@@ -366,18 +510,6 @@ const works = [
     title: "天目柚叶",
     category: "角色",
     image: "/images/yuzu.webp",
-    link: "#"
-  },
-  {
-    title: "蒸汽朋克幻想住宅",
-    category: "幻想",
-    image: "/images/steam.webp",
-    link: "https://www.youtube.com/@nishikinolab"
-  },
-  {
-    title: "要塞都市幻想住宅",
-    category: "幻想",
-    image: "/images/aka.webp",
     link: "https://www.youtube.com/@nishikinolab"
   },
   {
@@ -385,17 +517,17 @@ const works = [
     category: "",
     image: "/images/12.webp",
     link: "/zh-cn/first/"
-  },
+  }
 ];
 ---
 
 <Layout
-  title="Minecraft 创作作品集（WORKS）｜锦乃官方网站"
-  description="锦乃的作品集。从江户城、熊本城等日本城郭复原，到城下町、武家宅邸、神社寺院、庭园与传统街景，以及现代、奇幻和角色立体创作。"
+  title="Minecraft 创作作品集（WORKS）｜锦乃官方网站 NISHIKINOLAB"
+  description="锦乃的创作作品集。从江户城、熊本城等日本城郭的复原与重现，到城下町、武家宅邸、神社寺院、庭园和日式街景，以及现代建筑、幻想世界与角色立体创作，展示丰富多样的作品。"
 >
   <main class="works-page">
     <section class="works-hero">
-      <picture>
+      <picture class="works-hero-picture">
         <source
           media="(max-width: 639px)"
           srcset="/images/works-bg-mobile.webp"
@@ -405,6 +537,7 @@ const works = [
           alt="作品介绍"
           class="works-bg"
           draggable="false"
+          fetchpriority="high"
         />
       </picture>
 
@@ -417,7 +550,7 @@ const works = [
 
       <a class="works-scroll" href="#works-collection" aria-label="查看全部作品">
         <span></span>
-        PICTURE - 江户城本丸西侧莲池濠 - SCROLL TO EXPLORE
+        PICTURE - 东京都千代田区 幕末江户城本丸西侧莲池濠 - SCROLL TO EXPLORE
       </a>
     </section>
 
@@ -435,11 +568,11 @@ const works = [
           <p class="works-eyebrow">WORKS</p>
           <h2>作品介绍</h2>
           <p class="works-description">
-            本页面汇总锦乃创作的作品，包括日本城郭与传统建筑，
-            以及依据真实建筑和历史考证复原的传统街景、神社、庭园等景观，
-            还涵盖奇幻世界与角色立体创作。
+            这里汇集了锦乃创作的各类作品。从日本城郭、日式建筑，
+            到日式街景、神社、庭园等以真实建筑和历史考证为基础复原的景观，
+            以及幻想世界、角色造型等丰富多样的创作。
             <br />
-            欢迎浏览并寻找自己喜欢的作品。
+            欢迎浏览，寻找自己喜欢的作品。
           </p>
         </div>
       </section>
@@ -514,8 +647,19 @@ const works = [
     background: #4a3a36;
   }
 
-  .works-hero picture,
-  .works-bg,
+  .works-hero-picture,
+  .works-hero-picture img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .works-hero-picture {
+    z-index: -1;
+    overflow: hidden;
+  }
 
   .works-bg {
     object-fit: cover;
@@ -896,6 +1040,27 @@ const works = [
 
     .works-card:hover .works-image {
       transform: none;
+    }
+  }
+
+  /* 智能手机与触摸设备 */
+  @media (hover: none) and (pointer: coarse) {
+    .works-page .works-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 13px !important;
+    }
+
+    .works-page .works-card {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .works-page .works-title {
+      font-size: 12px;
+      writing-mode: horizontal-tb;
+      word-break: normal;
+      overflow-wrap: anywhere;
     }
   }
 </style>
